@@ -1,0 +1,25 @@
+{
+  "views": [
+    "normal",
+    "takes/wing",
+    "takes/pace",
+    "takes/detail",
+    "takes/detailf"
+  ],
+  "matched_states": 480,
+  "source": "projected ROI per wheel, decoded intensity vs own first frame",
+  "front_views": 5,
+  "rear_views": 3,
+  "max_spread_deg": [
+    0.12267592150055862,
+    0.12159815651284589
+  ],
+  "p95_spread_deg": [
+    0.08108117969347858,
+    0.08492980042749422
+  ],
+  "worst_frame": [
+    169,
+    339
+  ]
+}
