@@ -1,0 +1,188 @@
+{
+  "1061": {
+    "independent": {
+      "median": 0.681406557559967,
+      "distances": [
+        0.6879463195800781,
+        0.5646752119064331,
+        0.6761910915374756,
+        0.6866220235824585,
+        0.8246687054634094,
+        0.34451884031295776
+      ]
+    },
+    "shared": {
+      "median": 0.03601357340812683,
+      "distances": [
+        0.007411479949951172,
+        0.04706621170043945,
+        0.05024921894073486,
+        0.021091103553771973,
+        0.06506752967834473,
+        0.02496093511581421
+      ]
+    },
+    "boundary_checks": [
+      {
+        "view": 1,
+        "outer_mae": 5.391019344329834,
+        "changed_outside_original": 7206,
+        "permitted": 32954
+      },
+      {
+        "view": 2,
+        "outer_mae": 5.229623317718506,
+        "changed_outside_original": 11806,
+        "permitted": 48964
+      },
+      {
+        "view": 3,
+        "outer_mae": 6.8241047859191895,
+        "changed_outside_original": 12653,
+        "permitted": 62784
+      },
+      {
+        "view": 4,
+        "outer_mae": 4.812431812286377,
+        "changed_outside_original": 9540,
+        "permitted": 30692
+      },
+      {
+        "view": 5,
+        "outer_mae": 4.988266944885254,
+        "changed_outside_original": 7179,
+        "permitted": 31936
+      },
+      {
+        "view": 6,
+        "outer_mae": 6.990928649902344,
+        "changed_outside_original": 11892,
+        "permitted": 62883
+      }
+    ]
+  },
+  "1062": {
+    "independent": {
+      "median": 0.6810564398765564,
+      "distances": [
+        0.688621997833252,
+        0.5671629309654236,
+        0.6760973930358887,
+        0.6860154867172241,
+        0.82561856508255,
+        0.34549200534820557
+      ]
+    },
+    "shared": {
+      "median": 0.03615424036979675,
+      "distances": [
+        0.007465660572052002,
+        0.047145307064056396,
+        0.05035310983657837,
+        0.021071314811706543,
+        0.06525546312332153,
+        0.02516317367553711
+      ]
+    },
+    "boundary_checks": [
+      {
+        "view": 1,
+        "outer_mae": 5.391932487487793,
+        "changed_outside_original": 7207,
+        "permitted": 32954
+      },
+      {
+        "view": 2,
+        "outer_mae": 5.235592842102051,
+        "changed_outside_original": 11811,
+        "permitted": 48964
+      },
+      {
+        "view": 3,
+        "outer_mae": 6.831631660461426,
+        "changed_outside_original": 12661,
+        "permitted": 62784
+      },
+      {
+        "view": 4,
+        "outer_mae": 4.813589096069336,
+        "changed_outside_original": 9538,
+        "permitted": 30692
+      },
+      {
+        "view": 5,
+        "outer_mae": 4.993155479431152,
+        "changed_outside_original": 7180,
+        "permitted": 31936
+      },
+      {
+        "view": 6,
+        "outer_mae": 6.994802474975586,
+        "changed_outside_original": 11892,
+        "permitted": 62883
+      }
+    ]
+  },
+  "1063": {
+    "independent": {
+      "median": 0.6814790964126587,
+      "distances": [
+        0.6873071789741516,
+        0.5644838213920593,
+        0.6771979331970215,
+        0.6857602596282959,
+        0.8254475593566895,
+        0.34453409910202026
+      ]
+    },
+    "shared": {
+      "median": 0.03606134653091431,
+      "distances": [
+        0.007365226745605469,
+        0.04715371131896973,
+        0.049991726875305176,
+        0.021053791046142578,
+        0.06490063667297363,
+        0.024968981742858887
+      ]
+    },
+    "boundary_checks": [
+      {
+        "view": 1,
+        "outer_mae": 5.391019344329834,
+        "changed_outside_original": 7196,
+        "permitted": 32954
+      },
+      {
+        "view": 2,
+        "outer_mae": 5.231966495513916,
+        "changed_outside_original": 11793,
+        "permitted": 48964
+      },
+      {
+        "view": 3,
+        "outer_mae": 6.827939987182617,
+        "changed_outside_original": 12646,
+        "permitted": 62784
+      },
+      {
+        "view": 4,
+        "outer_mae": 4.80855131149292,
+        "changed_outside_original": 9537,
+        "permitted": 30692
+      },
+      {
+        "view": 5,
+        "outer_mae": 4.9900593757629395,
+        "changed_outside_original": 7164,
+        "permitted": 31936
+      },
+      {
+        "view": 6,
+        "outer_mae": 6.993870735168457,
+        "changed_outside_original": 11882,
+        "permitted": 62883
+      }
+    ]
+  }
+}
