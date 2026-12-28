@@ -1,0 +1,59 @@
+{
+  "frames": 144,
+  "size": [
+    960,
+    540
+  ],
+  "cut_threshold": 32.0,
+  "freeze_threshold": 0.05,
+  "crop_rows_each_side": 0,
+  "expected_cuts": [],
+  "top_luma_changes": [
+    [
+      19,
+      12.863
+    ],
+    [
+      20,
+      12.82
+    ],
+    [
+      21,
+      12.806
+    ],
+    [
+      18,
+      12.725
+    ],
+    [
+      17,
+      12.494
+    ],
+    [
+      22,
+      12.494
+    ],
+    [
+      23,
+      12.248
+    ],
+    [
+      16,
+      12.18
+    ],
+    [
+      29,
+      12.104
+    ],
+    [
+      30,
+      12.062
+    ]
+  ],
+  "cut_candidates": [],
+  "unexpected_cut_candidates": [],
+  "single_frame_flash_candidates": [],
+  "near_static_runs_inclusive": [],
+  "median_luma_change": 9.415,
+  "video_sha256": "51c3c5e97cb45793a5eb76603a103b1a407e1bf5e4edefca1438814dde0a8290"
+}
