@@ -1,0 +1,812 @@
+{
+  "question": "Does Angular preserve the registered guide appearance when its own view is withheld from color supervision?",
+  "error_metric": "RGB mean absolute guide error scaled to 0–255 over m > 0.84, uncomposited RGB, no real same-car street truth",
+  "preserved_background": "Decoded RGB pixels outside original guide box with two pixels of padding, compared separately with R82/R84 plates and between variants",
+  "image_size": [
+    800,
+    600
+  ],
+  "distill_py_sha256": "90f9baea7e509033924c08991dd9faf7e0cefaf3b1e93d007980256b329db6aa",
+  "streets": {
+    "arc": {
+      "plate_dir": "frames/r82",
+      "angular_run": {
+        "job": "angulararc",
+        "report": "out/report-angulararc.json",
+        "rc_file": "log/angulararc.rc",
+        "exit_code": 0,
+        "shell_seconds": 29,
+        "script_seconds": 16.47672128677368,
+        "gpu": 1,
+        "seed": 891,
+        "steps": 360,
+        "train_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "logged_train_views": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          6
+        ]
+      },
+      "mean_angular_error": 5.818758686383565,
+      "mean_omit_error": 24.038569450378418,
+      "mean_error_delta": 18.219810763994854,
+      "worsened_views": 6,
+      "outside_pixels_checked_per_comparison": 2561793,
+      "new_train_runs": false,
+      "views": [
+        {
+          "view": 1,
+          "azimuth_degrees": 0,
+          "run": {
+            "job": "omit1arc",
+            "report": "out/report-omit1arc.json",
+            "rc_file": "log/omit1arc.rc",
+            "exit_code": 0,
+            "shell_seconds": 19,
+            "script_seconds": 10.683220148086548,
+            "gpu": 2,
+            "seed": 891,
+            "steps": 300,
+            "train_indices": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "logged_train_views": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              6
+            ]
+          },
+          "angular_error": 3.625164747238159,
+          "omit_error": 26.19557762145996,
+          "error_delta": 22.5704128742218,
+          "bbox_xyxy": [
+            323,
+            397,
+            504,
+            547
+          ],
+          "mask_id_threshold_0_5": "9a79d48f66f03adee66cfd72c315c05e38fa4167584c42dd00ee3843f467a03e",
+          "mask_area_px": 22805,
+          "outside_expanded_box_angular_vs_plate": {
+            "checked_pixels": 451170,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "outside_expanded_box_omit_vs_plate": {
+            "checked_pixels": 451170,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "outside_expanded_box_omit_vs_angular": {
+            "checked_pixels": 451170,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "plate_sha256": "75e91c75905e2851767db92e1303d69a842ebc02fdf89b21421bc56e4d3dab26",
+          "angular_png_sha256": "f1c5541d96ccd07784d29e9018e7a5353d93bd6905e585619ec97686c65ac90e",
+          "omit_png_sha256": "d73694e444b3414f8b9a3f83743c731937c11b5a3f36ea047990f58110c4db47",
+          "composition_omit_vs_angular_mean_abs_rgb_inside_expanded_box": 19.546005318533936
+        },
+        {
+          "view": 2,
+          "azimuth_degrees": 45,
+          "run": {
+            "job": "omit2arc",
+            "report": "out/report-omit2arc.json",
+            "rc_file": "log/omit2arc.rc",
+            "exit_code": 0,
+            "shell_seconds": 20,
+            "script_seconds": 10.735967874526978,
+            "gpu": 3,
+            "seed": 891,
+            "steps": 300,
+            "train_indices": [
+              1,
+              3,
+              4,
+              5,
+              6
+            ],
+            "logged_train_views": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              6
+            ]
+          },
+          "angular_error": 6.101950645446777,
+          "omit_error": 20.962169647216797,
+          "error_delta": 14.86021900177002,
+          "bbox_xyxy": [
+            232,
+            395,
+            554,
+            542
+          ],
+          "mask_id_threshold_0_5": "0ddd3973bfb65cf3f926a27ea6196548b7c14679720eb3fd3d61d1a0bda67a80",
+          "mask_area_px": 32515,
+          "outside_expanded_box_angular_vs_plate": {
+            "checked_pixels": 430296,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "outside_expanded_box_omit_vs_plate": {
+            "checked_pixels": 430296,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "outside_expanded_box_omit_vs_angular": {
+            "checked_pixels": 430296,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "plate_sha256": "303d6bdc813d8d26958ed00b58e2f3a468cd569a1f80eaa358e92a908e8324cf",
+          "angular_png_sha256": "afe70aa6744f48ba35ba3e7b73783a78593cfd46ec19e501f0efecfaa26d5913",
+          "omit_png_sha256": "10c4b79a97727b825ce3109d2c49a01bb8265cf2c4483b09e623621abd44b118",
+          "composition_omit_vs_angular_mean_abs_rgb_inside_expanded_box": 11.41549975857074
+        },
+        {
+          "view": 3,
+          "azimuth_degrees": 90,
+          "run": {
+            "job": "omit3arc",
+            "report": "out/report-omit3arc.json",
+            "rc_file": "log/omit3arc.rc",
+            "exit_code": 0,
+            "shell_seconds": 20,
+            "script_seconds": 10.747227907180786,
+            "gpu": 4,
+            "seed": 891,
+            "steps": 300,
+            "train_indices": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ],
+            "logged_train_views": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              6
+            ]
+          },
+          "angular_error": 7.260262966156006,
+          "omit_error": 18.89103126525879,
+          "error_delta": 11.630768299102783,
+          "bbox_xyxy": [
+            179,
+            401,
+            654,
+            567
+          ],
+          "mask_id_threshold_0_5": "96e206857f80699cb1eaec03395a03a384a8ce3072192bbabfd1c433f76007bd",
+          "mask_area_px": 55323,
+          "outside_expanded_box_angular_vs_plate": {
+            "checked_pixels": 397920,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "outside_expanded_box_omit_vs_plate": {
+            "checked_pixels": 397920,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "outside_expanded_box_omit_vs_angular": {
+            "checked_pixels": 397920,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "plate_sha256": "ab94a10bed02db6be217ae77596df2150e1d91f5d49d09c8d4ea4515643c680a",
+          "angular_png_sha256": "e61aaeee8dc8b939f59b782a62e08d94f74a72c3f13fd75ed3e7a1e8107f86dc",
+          "omit_png_sha256": "3aadfd5f0e4e35d1b788c6998fbb8dcefff51e3eb06d4b5944b0d02d06ed9e78",
+          "composition_omit_vs_angular_mean_abs_rgb_inside_expanded_box": 9.778646848602989
+        },
+        {
+          "view": 4,
+          "azimuth_degrees": 135,
+          "run": {
+            "job": "omit4arc",
+            "report": "out/report-omit4arc.json",
+            "rc_file": "log/omit4arc.rc",
+            "exit_code": 0,
+            "shell_seconds": 21,
+            "script_seconds": 10.740940570831299,
+            "gpu": 5,
+            "seed": 891,
+            "steps": 300,
+            "train_indices": [
+              1,
+              2,
+              3,
+              5,
+              6
+            ],
+            "logged_train_views": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              6
+            ]
+          },
+          "angular_error": 6.531725883483887,
+          "omit_error": 20.456737518310547,
+          "error_delta": 13.92501163482666,
+          "bbox_xyxy": [
+            267,
+            402,
+            600,
+            546
+          ],
+          "mask_id_threshold_0_5": "54041875793ec7782d5f73369c4cd73e5fed1c659d05a6d5cbc9669a9887079a",
+          "mask_area_px": 33447,
+          "outside_expanded_box_angular_vs_plate": {
+            "checked_pixels": 429638,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "outside_expanded_box_omit_vs_plate": {
+            "checked_pixels": 429638,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "outside_expanded_box_omit_vs_angular": {
+            "checked_pixels": 429638,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "plate_sha256": "09f108cf54738751ea295d564520776ee9f6511688cbf69ce6ab2df548580dcd",
+          "angular_png_sha256": "b3b48ad20059cbddac3b5ad47a76790757e36c4fde134567ae72e493c7d0fc4b",
+          "omit_png_sha256": "ff2b7d1c9fd7e23338cc2e369258d9d1e305773ccebce260a1f155d160711aff",
+          "composition_omit_vs_angular_mean_abs_rgb_inside_expanded_box": 10.908720860966602
+        },
+        {
+          "view": 5,
+          "azimuth_degrees": 180,
+          "run": {
+            "job": "omit5arc",
+            "report": "out/report-omit5arc.json",
+            "rc_file": "log/omit5arc.rc",
+            "exit_code": 0,
+            "shell_seconds": 20,
+            "script_seconds": 10.733418941497803,
+            "gpu": 6,
+            "seed": 891,
+            "steps": 300,
+            "train_indices": [
+              1,
+              2,
+              3,
+              4,
+              6
+            ],
+            "logged_train_views": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              6
+            ]
+          },
+          "angular_error": 5.629579544067383,
+          "omit_error": 22.48874855041504,
+          "error_delta": 16.859169006347656,
+          "bbox_xyxy": [
+            316,
+            403,
+            500,
+            543
+          ],
+          "mask_id_threshold_0_5": "002bc586265e25c1d037605d75867dbcc80d24ed1530477982b70be8b0187d46",
+          "mask_area_px": 21544,
+          "outside_expanded_box_angular_vs_plate": {
+            "checked_pixels": 452595,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "outside_expanded_box_omit_vs_plate": {
+            "checked_pixels": 452595,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "outside_expanded_box_omit_vs_angular": {
+            "checked_pixels": 452595,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "plate_sha256": "386ffac4d44474c268b1bf54e5d4dd60b85d3cc3dd4beba89150f637f9fe9c4e",
+          "angular_png_sha256": "4424ed2a6eb7689a61d29dad539e6f79d8ef38d8f3ad55f2a7ab46615f7e2941",
+          "omit_png_sha256": "2ae72ed6ac5abddb786af5de79a328bb814f12f89935312607bfd4af3bcf3334",
+          "composition_omit_vs_angular_mean_abs_rgb_inside_expanded_box": 16.289959253177646
+        },
+        {
+          "view": 6,
+          "azimuth_degrees": -90,
+          "run": {
+            "job": "omit6arc",
+            "report": "out/report-omit6arc.json",
+            "rc_file": "log/omit6arc.rc",
+            "exit_code": 0,
+            "shell_seconds": 18,
+            "script_seconds": 10.365401983261108,
+            "gpu": 7,
+            "seed": 891,
+            "steps": 300,
+            "train_indices": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "logged_train_views": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              5
+            ]
+          },
+          "angular_error": 5.76386833190918,
+          "omit_error": 35.237152099609375,
+          "error_delta": 29.473283767700195,
+          "bbox_xyxy": [
+            165,
+            400,
+            638,
+            562
+          ],
+          "mask_id_threshold_0_5": "08131647dcdf5c8aeb4ca729de6747345a72daf07aeeea32e8602c34b0d725fe",
+          "mask_area_px": 56189,
+          "outside_expanded_box_angular_vs_plate": {
+            "checked_pixels": 400174,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "outside_expanded_box_omit_vs_plate": {
+            "checked_pixels": 400174,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "outside_expanded_box_omit_vs_angular": {
+            "checked_pixels": 400174,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "plate_sha256": "80399ef16d88f42fa3c31fb18e6c10202b2a5422d7e46bd2d1e0d3b575ca06a1",
+          "angular_png_sha256": "ec3d51a7b0655362e98003645952a7a732e2b21ff09f47662786af4361c6e6e7",
+          "omit_png_sha256": "5092dac71c7a98605375d0792ae239908440cb5087d11fa65d477d7d25c4434a",
+          "composition_omit_vs_angular_mean_abs_rgb_inside_expanded_box": 21.884724275298776
+        }
+      ]
+    },
+    "lane": {
+      "plate_dir": "frames/r84-lane",
+      "angular_run": {
+        "job": "angularlane",
+        "report": "out/report-angularlane.json",
+        "rc_file": "log/angularlane.rc",
+        "exit_code": 0,
+        "shell_seconds": 29,
+        "script_seconds": 16.51341724395752,
+        "gpu": 3,
+        "seed": 891,
+        "steps": 360,
+        "train_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "logged_train_views": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          6
+        ]
+      },
+      "mean_angular_error": 4.572541395823161,
+      "mean_omit_error": 19.429335912068684,
+      "mean_error_delta": 14.856794516245523,
+      "worsened_views": 6,
+      "outside_pixels_checked_per_comparison": 2592470,
+      "new_train_runs": true,
+      "views": [
+        {
+          "view": 1,
+          "azimuth_degrees": 0,
+          "run": {
+            "job": "omit1lane",
+            "report": "out/report-omit1lane.json",
+            "rc_file": "log/omit1lane.rc",
+            "exit_code": 0,
+            "shell_seconds": 23,
+            "script_seconds": 8.53141164779663,
+            "gpu": 0,
+            "seed": 891,
+            "steps": 300,
+            "train_indices": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "logged_train_views": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              6
+            ]
+          },
+          "angular_error": 2.839585304260254,
+          "omit_error": 16.699432373046875,
+          "error_delta": 13.859847068786621,
+          "bbox_xyxy": [
+            176,
+            405,
+            364,
+            558
+          ],
+          "mask_id_threshold_0_5": "aa72dcc09a64f5244b6295d3d54a0c0307f3dc6c1e6a6592917447f9da33b8fa",
+          "mask_area_px": 24022,
+          "outside_expanded_box_angular_vs_plate": {
+            "checked_pixels": 449506,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "outside_expanded_box_omit_vs_plate": {
+            "checked_pixels": 449506,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "outside_expanded_box_omit_vs_angular": {
+            "checked_pixels": 449506,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "plate_sha256": "87867e5e8223b2c4ca0e3cf6564281b9fe1719097c90bf438d752a27f87f562f",
+          "angular_png_sha256": "f187866fefecf93c81c39232e0dfec4f89d9075e69ec2d1b5dd91316d43706d8",
+          "omit_png_sha256": "fee491955bd19d4ebe5ffa686c3d227e9f8dd15897e6505d409a3d4c91fffa6c",
+          "composition_omit_vs_angular_mean_abs_rgb_inside_expanded_box": 11.780350232832689
+        },
+        {
+          "view": 2,
+          "azimuth_degrees": 45,
+          "run": {
+            "job": "omit2lane",
+            "report": "out/report-omit2lane.json",
+            "rc_file": "log/omit2lane.rc",
+            "exit_code": 0,
+            "shell_seconds": 22,
+            "script_seconds": 8.548372030258179,
+            "gpu": 1,
+            "seed": 891,
+            "steps": 300,
+            "train_indices": [
+              1,
+              3,
+              4,
+              5,
+              6
+            ],
+            "logged_train_views": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              6
+            ]
+          },
+          "angular_error": 4.934439659118652,
+          "omit_error": 15.46053695678711,
+          "error_delta": 10.526097297668457,
+          "bbox_xyxy": [
+            72,
+            402,
+            417,
+            555
+          ],
+          "mask_id_threshold_0_5": "767a30bd21f2162cf00682bf7241338c38829e7a282b2cb9ddd5d55bb2d11039",
+          "mask_area_px": 35642,
+          "outside_expanded_box_angular_vs_plate": {
+            "checked_pixels": 424700,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "outside_expanded_box_omit_vs_plate": {
+            "checked_pixels": 424700,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "outside_expanded_box_omit_vs_angular": {
+            "checked_pixels": 424700,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "plate_sha256": "e16d5cd5ffebcaa3647af3530064987953a82e0388fd86fbaf4d160eb199186c",
+          "angular_png_sha256": "687291fb4553ff81cc01f136afda64398db1ac418186022e1db185484b7b5f0d",
+          "omit_png_sha256": "5c91ee8e66c1860f8d16ed6a20f23b1d059d02f250b27b9e0cef8d1eda3d610c",
+          "composition_omit_vs_angular_mean_abs_rgb_inside_expanded_box": 8.019843279083785
+        },
+        {
+          "view": 3,
+          "azimuth_degrees": 90,
+          "run": {
+            "job": "omit3lane",
+            "report": "out/report-omit3lane.json",
+            "rc_file": "log/omit3lane.rc",
+            "exit_code": 0,
+            "shell_seconds": 22,
+            "script_seconds": 8.569230794906616,
+            "gpu": 2,
+            "seed": 891,
+            "steps": 300,
+            "train_indices": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ],
+            "logged_train_views": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              6
+            ]
+          },
+          "angular_error": 5.2818708419799805,
+          "omit_error": 12.45711612701416,
+          "error_delta": 7.17524528503418,
+          "bbox_xyxy": [
+            40,
+            398,
+            484,
+            554
+          ],
+          "mask_id_threshold_0_5": "9e498e58099a954df61ff44ea5d002e8e93181379d60547c67bc5548b2b393ed",
+          "mask_area_px": 46285,
+          "outside_expanded_box_angular_vs_plate": {
+            "checked_pixels": 407711,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "outside_expanded_box_omit_vs_plate": {
+            "checked_pixels": 407711,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "outside_expanded_box_omit_vs_angular": {
+            "checked_pixels": 407711,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "plate_sha256": "cf777fe36c44630e81d3fb634eef708cc6c0c279d38cd25791bf5e6bf6e20d8d",
+          "angular_png_sha256": "d65f72daedae08875eb0a58247cec26273b1954652afaa76674bf630951bad4c",
+          "omit_png_sha256": "c375927c2326748ba062754279b453c2cd3b6f0f6172cd7346361f66b414756b",
+          "composition_omit_vs_angular_mean_abs_rgb_inside_expanded_box": 6.3907049020828435
+        },
+        {
+          "view": 4,
+          "azimuth_degrees": 135,
+          "run": {
+            "job": "omit4lane",
+            "report": "out/report-omit4lane.json",
+            "rc_file": "log/omit4lane.rc",
+            "exit_code": 0,
+            "shell_seconds": 22,
+            "script_seconds": 8.548713445663452,
+            "gpu": 3,
+            "seed": 891,
+            "steps": 300,
+            "train_indices": [
+              1,
+              2,
+              3,
+              5,
+              6
+            ],
+            "logged_train_views": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              6
+            ]
+          },
+          "angular_error": 5.357820987701416,
+          "omit_error": 15.574202537536621,
+          "error_delta": 10.216381549835205,
+          "bbox_xyxy": [
+            148,
+            393,
+            414,
+            501
+          ],
+          "mask_id_threshold_0_5": "e6e7244642c80c9f90c7e78eec515412b407e832dd70f21b83e8be6665bcb92a",
+          "mask_area_px": 20447,
+          "outside_expanded_box_angular_vs_plate": {
+            "checked_pixels": 449377,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "outside_expanded_box_omit_vs_plate": {
+            "checked_pixels": 449377,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "outside_expanded_box_omit_vs_angular": {
+            "checked_pixels": 449377,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "plate_sha256": "ddf5faffadb6492131110b6ed3ea69d9f2c235b160ef5f8665fdd467b294482a",
+          "angular_png_sha256": "ceb50785f55305bbba58eb15d39b46d46744e03c99b16bb15e66b5b79121c347",
+          "omit_png_sha256": "0051387b5db24dc18a9e62359f343d8238181751bb16f4513cc69d6964598cb5",
+          "composition_omit_vs_angular_mean_abs_rgb_inside_expanded_box": 7.670900956797179
+        },
+        {
+          "view": 5,
+          "azimuth_degrees": 180,
+          "run": {
+            "job": "omit5lane",
+            "report": "out/report-omit5lane.json",
+            "rc_file": "log/omit5lane.rc",
+            "exit_code": 0,
+            "shell_seconds": 22,
+            "script_seconds": 8.526965379714966,
+            "gpu": 4,
+            "seed": 891,
+            "steps": 300,
+            "train_indices": [
+              1,
+              2,
+              3,
+              4,
+              6
+            ],
+            "logged_train_views": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              6
+            ]
+          },
+          "angular_error": 4.019552230834961,
+          "omit_error": 16.973316192626953,
+          "error_delta": 12.953763961791992,
+          "bbox_xyxy": [
+            175,
+            400,
+            366,
+            549
+          ],
+          "mask_id_threshold_0_5": "6052eb71abe957b17ebf130ab45533ebfb4d7a1e20ca7259064b596b9539db89",
+          "mask_area_px": 23048,
+          "outside_expanded_box_angular_vs_plate": {
+            "checked_pixels": 449816,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "outside_expanded_box_omit_vs_plate": {
+            "checked_pixels": 449816,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "outside_expanded_box_omit_vs_angular": {
+            "checked_pixels": 449816,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "plate_sha256": "1340adcf1f9479025944e72abcc0ae44e11c1172deea0023009ddd84ba297855",
+          "angular_png_sha256": "992400d6e58a74279542a88efbac073f718263c5045707a579ba88ca3fa5d710",
+          "omit_png_sha256": "d173029bdfd1bef066ad0295dfa2d76b45b1f4839fbfa2ebb71b938d7f6767d5",
+          "composition_omit_vs_angular_mean_abs_rgb_inside_expanded_box": 11.326022616838943
+        },
+        {
+          "view": 6,
+          "azimuth_degrees": -90,
+          "run": {
+            "job": "omit6lane",
+            "report": "out/report-omit6lane.json",
+            "rc_file": "log/omit6lane.rc",
+            "exit_code": 0,
+            "shell_seconds": 21,
+            "script_seconds": 8.558278560638428,
+            "gpu": 5,
+            "seed": 891,
+            "steps": 300,
+            "train_indices": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "logged_train_views": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              5
+            ]
+          },
+          "angular_error": 5.001979351043701,
+          "omit_error": 39.41141128540039,
+          "error_delta": 34.40943193435669,
+          "bbox_xyxy": [
+            73,
+            400,
+            508,
+            551
+          ],
+          "mask_id_threshold_0_5": "52a740c4d6c00b66bb4069f5c11baac3c4b7e576b99d2734c2169fd2a3fd5dea",
+          "mask_area_px": 46780,
+          "outside_expanded_box_angular_vs_plate": {
+            "checked_pixels": 411360,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "outside_expanded_box_omit_vs_plate": {
+            "checked_pixels": 411360,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "outside_expanded_box_omit_vs_angular": {
+            "checked_pixels": 411360,
+            "changed_pixels": 0,
+            "max_abs_channel_delta": 0
+          },
+          "plate_sha256": "37af7e39591414da446d71849dc5344e35875444f34a7ede89b59313e951a2fa",
+          "angular_png_sha256": "a0576254662889ab21e289482d1cca1512120e571fa3f6e40334e4bfafcc8456",
+          "omit_png_sha256": "687f5d609b32fb79930459bd81c66d6972cee746b4e7253a9c3688a65956240d",
+          "composition_omit_vs_angular_mean_abs_rgb_inside_expanded_box": 23.77349941724942
+        }
+      ]
+    }
+  },
+  "new_run_failures": [],
+  "new_run_retries": []
+}
