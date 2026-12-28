@@ -1,0 +1,315 @@
+{
+  "views": [
+    {
+      "angle": 1,
+      "pixels_W_O_overlap_union": [
+        0,
+        6411,
+        0,
+        6411
+      ],
+      "sha256": [
+        "32538cf1f5ce652e24104bbce2ba3acc2f9890e9f29a7347ee6aae5ecad63f25",
+        "32538cf1f5ce652e24104bbce2ba3acc2f9890e9f29a7347ee6aae5ecad63f25",
+        "a73274976379fe83ffaad54e2e1fc0faa71538a7192d12f56be8be517d38b08d",
+        "6598b7194394abb1e3bf4a907116f5c1f9082d3b6ae28288c17477b639d29c06"
+      ]
+    },
+    {
+      "angle": 2,
+      "pixels_W_O_overlap_union": [
+        1823,
+        6530,
+        0,
+        8353
+      ],
+      "sha256": [
+        "8e7dc820f89c75387ffd2fbfa23986ec91855f4a8eecfb06d30d0942be758a61",
+        "46339cc8a917f2705a2c50b350f57032fd57620d1609422638d4d402f4200802",
+        "35f97ebd3c633f5d638efbe652672628ccfa9a8a329315f7ab1e58eb7bf6bfcf",
+        "da8383a6376348ee4735f6708e7a04a3b364a62cf4d4c2ca58d6480208039712"
+      ]
+    },
+    {
+      "angle": 3,
+      "pixels_W_O_overlap_union": [
+        3402,
+        9544,
+        0,
+        12946
+      ],
+      "sha256": [
+        "b08059e480d9cc5e5761232d67aff5ba8bb062307cb482b00e07e2ff83f925a1",
+        "58e0cce9589906781e1f93256910786966081e4f9203356ed6beb7dbacefe07a",
+        "d6c494f3e33131f3f68a1a57aa023e46b1c3c4b08d320e1d748d04e15d5e5893",
+        "06e2be721eb2d4012dca24b96b5f09d550873a4c32f8905be778d9fced922d55"
+      ]
+    },
+    {
+      "angle": 4,
+      "pixels_W_O_overlap_union": [
+        1071,
+        2544,
+        0,
+        3615
+      ],
+      "sha256": [
+        "614ffe4443927fbc49dd28e1336d7a0d602494d2f5d6c50c4d009bcd8c33f1f6",
+        "08fdd869e48f8c1ed715ba3a58d1aaef2a09fe43e736cdc2ea89fb7168054b5c",
+        "c01bed09664a1a5ae8781a22c85f2c9ffb305fa1129974e0feed00d6eacddb18",
+        "e92d95b25d0cd2b134c25f97c09074f8af2fd0697ff176b18331205443bf720c"
+      ]
+    },
+    {
+      "angle": 5,
+      "pixels_W_O_overlap_union": [
+        0,
+        4186,
+        0,
+        4186
+      ],
+      "sha256": [
+        "8a44ed4d78fc53df980c25f5b2e1a0988d2aa842f78f02e93122ba0d3bd92baa",
+        "8a44ed4d78fc53df980c25f5b2e1a0988d2aa842f78f02e93122ba0d3bd92baa",
+        "f66767b9df68bc11aa5fcc70daa8412efa0a9fece8644ea0c8809c18015ef82f",
+        "d1b369eeedf47a311c10caeb589f4f8413897c740bb63511bc691eeeb6a6051e"
+      ]
+    },
+    {
+      "angle": 6,
+      "pixels_W_O_overlap_union": [
+        3257,
+        11206,
+        0,
+        14463
+      ],
+      "sha256": [
+        "3a6bd92d1a560c4b65e84014dbb7ac84a058bb29458d205191cd2d554db465d8",
+        "c76b1a37e69e409025f17c95834c59c4f311d5400c46219873e0c68850086899",
+        "dc7a53ffef90038f2b6f3b22a3362cafad408b7c07cdc62f7f1741b351a335b0",
+        "e5f98181f1f3a36df5f152b167d6b6e035b45cd6946ab9222bd5e0f3f4301d5a"
+      ]
+    }
+  ],
+  "series": [
+    "reference",
+    "wheel",
+    "optics",
+    "joint"
+  ],
+  "phase": {
+    "reference": {
+      "pairs": [
+        {
+          "wheel": 0,
+          "views": [
+            2,
+            3
+          ],
+          "distance": 0.007402360439300537
+        },
+        {
+          "wheel": 0,
+          "views": [
+            2,
+            4
+          ],
+          "distance": 0.04706215858459473
+        },
+        {
+          "wheel": 1,
+          "views": [
+            2,
+            3
+          ],
+          "distance": 0.05033278465270996
+        },
+        {
+          "wheel": 1,
+          "views": [
+            2,
+            4
+          ],
+          "distance": 0.02112823724746704
+        },
+        {
+          "wheel": 0,
+          "views": [
+            3,
+            4
+          ],
+          "distance": 0.06506484746932983
+        },
+        {
+          "wheel": 1,
+          "views": [
+            3,
+            4
+          ],
+          "distance": 0.02498173713684082
+        }
+      ],
+      "median": 0.03602194786071777
+    },
+    "wheel": {
+      "pairs": [
+        {
+          "wheel": 0,
+          "views": [
+            2,
+            3
+          ],
+          "distance": 0.030628859996795654
+        },
+        {
+          "wheel": 0,
+          "views": [
+            2,
+            4
+          ],
+          "distance": 0.12527036666870117
+        },
+        {
+          "wheel": 1,
+          "views": [
+            2,
+            3
+          ],
+          "distance": 0.0816461443901062
+        },
+        {
+          "wheel": 1,
+          "views": [
+            2,
+            4
+          ],
+          "distance": 0.06866997480392456
+        },
+        {
+          "wheel": 0,
+          "views": [
+            3,
+            4
+          ],
+          "distance": 0.11561548709869385
+        },
+        {
+          "wheel": 1,
+          "views": [
+            3,
+            4
+          ],
+          "distance": 0.051592350006103516
+        }
+      ],
+      "median": 0.07515805959701538
+    },
+    "optics": {
+      "pairs": [
+        {
+          "wheel": 0,
+          "views": [
+            2,
+            3
+          ],
+          "distance": 0.007402360439300537
+        },
+        {
+          "wheel": 0,
+          "views": [
+            2,
+            4
+          ],
+          "distance": 0.04706215858459473
+        },
+        {
+          "wheel": 1,
+          "views": [
+            2,
+            3
+          ],
+          "distance": 0.05033278465270996
+        },
+        {
+          "wheel": 1,
+          "views": [
+            2,
+            4
+          ],
+          "distance": 0.02112823724746704
+        },
+        {
+          "wheel": 0,
+          "views": [
+            3,
+            4
+          ],
+          "distance": 0.06506484746932983
+        },
+        {
+          "wheel": 1,
+          "views": [
+            3,
+            4
+          ],
+          "distance": 0.02498173713684082
+        }
+      ],
+      "median": 0.03602194786071777
+    },
+    "joint": {
+      "pairs": [
+        {
+          "wheel": 0,
+          "views": [
+            2,
+            3
+          ],
+          "distance": 0.030628859996795654
+        },
+        {
+          "wheel": 0,
+          "views": [
+            2,
+            4
+          ],
+          "distance": 0.12527036666870117
+        },
+        {
+          "wheel": 1,
+          "views": [
+            2,
+            3
+          ],
+          "distance": 0.0816461443901062
+        },
+        {
+          "wheel": 1,
+          "views": [
+            2,
+            4
+          ],
+          "distance": 0.06866997480392456
+        },
+        {
+          "wheel": 0,
+          "views": [
+            3,
+            4
+          ],
+          "distance": 0.11561548709869385
+        },
+        {
+          "wheel": 1,
+          "views": [
+            3,
+            4
+          ],
+          "distance": 0.051592350006103516
+        }
+      ],
+      "median": 0.07515805959701538
+    }
+  },
+  "elapsed": 0.37887862499337643
+}
