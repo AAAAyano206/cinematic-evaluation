@@ -1,0 +1,51 @@
+{
+  "set vs replay": {
+    "before": 0.0,
+    "loaded": 0.1663,
+    "early": 0.17451,
+    "middle": 0.16657,
+    "late": 0.13538
+  },
+  "undo vs replay": {
+    "before": 0.0,
+    "loaded": 0.16621,
+    "early": 0.19232,
+    "middle": 0.17857,
+    "late": 0.16011
+  },
+  "drift vs replay": {
+    "before": 0.0,
+    "loaded": 0.1663,
+    "early": 0.17571,
+    "middle": 0.18106,
+    "late": 0.18217
+  },
+  "hero vs bare": {
+    "before": 0.0,
+    "loaded": 0.32004,
+    "early": 0.33749,
+    "middle": 0.28119,
+    "late": 0.26643
+  },
+  "load vs bare": {
+    "before": 0.0,
+    "loaded": 0.31626,
+    "early": 0.34422,
+    "middle": 0.29051,
+    "late": 0.27178
+  },
+  "evade vs nearbase": {
+    "before": 0.0,
+    "loaded": 0.0,
+    "early": 0.0,
+    "middle": 0.0,
+    "late": 0.0
+  },
+  "miss vs nearbase": {
+    "before": 0.0,
+    "loaded": 0.0,
+    "early": 0.0,
+    "middle": 0.0,
+    "late": 0.0
+  }
+}
