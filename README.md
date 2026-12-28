@@ -51,3 +51,7 @@ python3 -m unittest -v
 安装 NumPy、Pillow 和 opencv-python-headless，执行 `python -m unittest test_plate_guard`。五项合成测试涵盖一致图像、只改车框、三像素整体平移、无纹理和非法尺寸。接口 `plate_guard.evaluate(a,b,box,rings)` 输入两张 BGR 图、含端点的车框和可选的轮圈椭圆列表，每个椭圆依次填中心横纵坐标和两个半轴。所有坐标都在基准图上。只做同宽高比采样，不先配准。审计车框外加 32 像素以外的背景、双向光流和轮辐角向波形。无纹理记为空值。位置偏差和照明都影响相关性，相关性无法单独确认车辆身份。
 
 跨节点验证可用 `python check-host.py BASE REPEAT`，BASE 下有 final.json 和 final/{arc,lane}，REPEAT 下有 report.json 和同结构的 final。两节点种子 91741 的 12 张 800×600 输出逐像素相同。只验证一套输入与实现，未验证泛化或实拍感。
+
+## R98 · 同车跨角度审计
+
+[六角投影对照与复算](gap98/README.md)。固定外壳后，着色源最小间隔从 0° 增至 25°，误差由 31.94 升至 38.48。局部平面和宽角融合将其降到 36.83，仍有可辨认的结构错误。
