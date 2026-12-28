@@ -1,0 +1,1100 @@
+{
+  "strike": {
+    "path": "p6-1/normal.mp4",
+    "solver": "../2026-12-28-crush/contact",
+    "group": 11,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "repeat": {
+    "path": "p6-1/takes/repeat.mp4",
+    "solver": "../2026-12-28-crush/contact",
+    "group": 11,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "calm": {
+    "path": "p6-1/takes/calm.mp4",
+    "solver": "../2026-12-28-crush/contact",
+    "group": 11,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "sharp": {
+    "path": "p6-1/takes/sharp.mp4",
+    "solver": "../2026-12-28-crush/contact",
+    "group": 11,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "low": {
+    "path": "p6-1/takes/low.mp4",
+    "solver": "../2026-12-28-crush/contact",
+    "group": 11,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "iris": {
+    "path": "p6-1/takes/iris.mp4",
+    "solver": "../2026-12-28-crush/contact",
+    "group": 11,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "tail": {
+    "path": "p6-1/takes/tail.mp4",
+    "solver": "../2026-12-28-crush/contact",
+    "group": 11,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "chase": {
+    "path": "p6-1/takes/chase.mp4",
+    "solver": "../2026-12-28-crush/contact",
+    "group": 11,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "miss": {
+    "path": "p6-1/takes/miss.mp4",
+    "solver": "../2026-12-28-tandem/motion",
+    "group": 4,
+    "max_error": [
+      0.0,
+      1.1102230246251565e-16
+    ]
+  },
+  "sideref": {
+    "path": "p6-1/takes/sideref.mp4",
+    "solver": "../2026-12-28-crush/strike",
+    "group": 15,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "sidetop": {
+    "path": "p6-1/takes/sidetop.mp4",
+    "solver": "../2026-12-28-crush/strike",
+    "group": 15,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "sidehead": {
+    "path": "p6-1/takes/sidehead.mp4",
+    "solver": "../2026-12-28-crush/strike",
+    "group": 15,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "left": {
+    "path": "p6-1/takes/left.mp4",
+    "solver": "../2026-12-28-crush/strike",
+    "group": 15,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "renewed": {
+    "path": "p6-2/normal.mp4",
+    "solver": "load",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "solid": {
+    "path": "p6-2/takes/solid.mp4",
+    "solver": "load",
+    "group": 19,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "rail": {
+    "path": "p6-2/takes/rail.mp4",
+    "solver": "load-first",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "fixed": {
+    "path": "p6-2/takes/fixed.mp4",
+    "solver": "load-first",
+    "group": 19,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "railnose": {
+    "path": "p6-2/takes/railnose.mp4",
+    "solver": "load-first",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "dry": {
+    "path": "p6-2/takes/dry.mp4",
+    "solver": "load-first",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "shoulder": {
+    "path": "p6-2/takes/shoulder.mp4",
+    "solver": "load-first",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "joints": {
+    "path": "p6-3/normal.mp4",
+    "solver": "load",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "release": {
+    "path": "p6-3/takes/release.mp4",
+    "solver": "load",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "repair": {
+    "path": "p6-3/takes/repair.mp4",
+    "solver": "load",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "fold": {
+    "path": "p6-3/takes/fold.mp4",
+    "solver": "load-first",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "hang": {
+    "path": "p6-3/takes/hang.mp4",
+    "solver": "load-first",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "drop": {
+    "path": "p6-3/takes/drop.mp4",
+    "solver": "load-first",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "flank": {
+    "path": "p6-3/takes/flank.mp4",
+    "solver": "load-first",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "fling": {
+    "path": "p6-3/takes/fling.mp4",
+    "solver": "load-first",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "smooth": {
+    "path": "p6-3/takes/smooth.mp4",
+    "solver": "load-first",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "hook": {
+    "path": "p6-3/takes/hook.mp4",
+    "solver": "load-first",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "free": {
+    "path": "p6-3/takes/free.mp4",
+    "solver": "load-first",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "lenslow": {
+    "path": "p6-3/takes/lenslow.mp4",
+    "solver": "load-first",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "skirt": {
+    "path": "p6-3/takes/skirt.mp4",
+    "solver": "load-first",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "brace": {
+    "path": "p6-3/takes/brace.mp4",
+    "solver": "load-first",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "baseclip": {
+    "path": "p6-3/takes/baseclip.mp4",
+    "solver": "load-first",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "catch": {
+    "path": "p6-3/takes/catch.mp4",
+    "solver": "load-first",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "hinge": {
+    "path": "p6-4/normal.mp4",
+    "solver": "side",
+    "group": 16,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "hard": {
+    "path": "p6-4/takes/hard.mp4",
+    "solver": "side",
+    "group": 17,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "near": {
+    "path": "p6-4/takes/near.mp4",
+    "solver": "side",
+    "group": 16,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "top": {
+    "path": "p6-4/takes/top.mp4",
+    "solver": "side",
+    "group": 16,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "stress": {
+    "path": "p6-4/takes/stress.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "cross": {
+    "path": "p6-4/takes/cross.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "window": {
+    "path": "p6-4/takes/window.mp4",
+    "solver": "side",
+    "group": 16,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "far": {
+    "path": "p6-4/takes/far.mp4",
+    "solver": "side",
+    "group": 16,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "beam": {
+    "path": "p6-4/takes/beam.mp4",
+    "solver": "side-first",
+    "group": 16,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "block": {
+    "path": "p6-4/takes/block.mp4",
+    "solver": "side-first",
+    "group": 17,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "latch": {
+    "path": "p6-4/takes/latch.mp4",
+    "solver": "side-first",
+    "group": 16,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "distance": {
+    "path": "p6-4/takes/distance.mp4",
+    "solver": "side-first",
+    "group": 16,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "wide": {
+    "path": "p6-4/takes/wide.mp4",
+    "solver": "side-first",
+    "group": 16,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "ahead": {
+    "path": "p6-4/takes/ahead.mp4",
+    "solver": "side-first",
+    "group": 16,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "unhurt": {
+    "path": "p6-4/takes/unhurt.mp4",
+    "solver": "side-first",
+    "group": 16,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "beside": {
+    "path": "p6-4/takes/beside.mp4",
+    "solver": "side-first",
+    "group": 16,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "breach": {
+    "path": "p6-5/normal.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "safe": {
+    "path": "p6-5/takes/safe.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "vanish": {
+    "path": "p6-5/takes/vanish.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "local": {
+    "path": "p6-5/takes/local.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "remain": {
+    "path": "p6-5/takes/remain.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "normal": {
+    "path": "p6-5/takes/normal.mp4",
+    "solver": "side",
+    "group": 16,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "brittle": {
+    "path": "p6-5/takes/brittle.mp4",
+    "solver": "side",
+    "group": 16,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "closeup": {
+    "path": "p6-5/takes/closeup.mp4",
+    "solver": "side",
+    "group": 16,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "parallel": {
+    "path": "p6-5/takes/parallel.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "witness": {
+    "path": "p6-5/takes/witness.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "level": {
+    "path": "p6-5/takes/level.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "lowglass": {
+    "path": "p6-5/takes/lowglass.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "street": {
+    "path": "p6-5/takes/street.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "grain": {
+    "path": "p6-5b/normal.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "prime": {
+    "path": "p6-5b/takes/prime.mp4",
+    "solver": "load",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "lip": {
+    "path": "p6-5b/takes/lip.mp4",
+    "solver": "load",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "shear": {
+    "path": "p6-5b/takes/shear.mp4",
+    "solver": "load",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "snap": {
+    "path": "p6-5b/takes/snap.mp4",
+    "solver": "load",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "inspect": {
+    "path": "p6-5b/takes/inspect.mp4",
+    "solver": "load",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "dust": {
+    "path": "p6-5b/takes/dust.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "micro": {
+    "path": "p6-5b/takes/micro.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "coarse": {
+    "path": "p6-5b/takes/coarse.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "lateralview": {
+    "path": "p6-5b/takes/lateralview.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "driver": {
+    "path": "p6-5b/takes/driver.mp4",
+    "solver": "load",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "trail": {
+    "path": "p6-5b/takes/trail.mp4",
+    "solver": "load",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "force": {
+    "path": "p6-5b/takes/force.mp4",
+    "solver": "load",
+    "group": 19,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "detach": {
+    "path": "p6-5c/normal.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "follow": {
+    "path": "p6-5c/takes/follow.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "spring": {
+    "path": "p6-5c/takes/spring.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "angle": {
+    "path": "p6-5c/takes/angle.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "profile": {
+    "path": "p6-5c/takes/profile.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "tied": {
+    "path": "p6-5c/takes/tied.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "pitch": {
+    "path": "p6-5c/takes/pitch.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "approach": {
+    "path": "p6-5c/takes/approach.mp4",
+    "solver": "impact",
+    "group": 21,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "blocklip": {
+    "path": "p6-5c/takes/blocklip.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "followhigh": {
+    "path": "p6-5c/takes/followhigh.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "eye": {
+    "path": "p6-5c/takes/eye.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "flankcam": {
+    "path": "p6-5c/takes/flankcam.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "anglecam": {
+    "path": "p6-5c/takes/anglecam.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "clear-1": {
+    "path": "p6-5r/normal.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "clear-0": {
+    "path": "p6-5r/takes/clear-0.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "open-0": {
+    "path": "p6-5r/takes/open-0.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "field-0": {
+    "path": "p6-5r/takes/field-0.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "field-1": {
+    "path": "p6-5r/takes/field-1.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "field-2": {
+    "path": "p6-5r/takes/field-2.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "yaw-0": {
+    "path": "p6-5r/takes/yaw-0.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "yaw-1": {
+    "path": "p6-5r/takes/yaw-1.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "yaw-2": {
+    "path": "p6-5r/takes/yaw-2.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "runoff": {
+    "path": "p6-5r/takes/runoff.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "under": {
+    "path": "p6-5r/takes/under.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "heel": {
+    "path": "p6-5r/takes/heel.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "out": {
+    "path": "p6-5r/takes/out.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "rim": {
+    "path": "p6-5r/takes/rim.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "quarter": {
+    "path": "p6-5r/takes/quarter.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "holdout": {
+    "path": "p6-5r/takes/holdout.mp4",
+    "solver": "side",
+    "group": 16,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "intact": {
+    "path": "p6-5r/takes/intact.mp4",
+    "solver": "search",
+    "group": 20,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "mount": {
+    "path": "p6-5r/takes/mount.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "newyaw-0": {
+    "path": "p6-6/normal.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "slate": {
+    "path": "p6-6/takes/slate.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "detailer": {
+    "path": "p6-6/takes/detailer.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "liftoff": {
+    "path": "p6-6/takes/liftoff.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "tower": {
+    "path": "p6-6/takes/tower.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "corridor": {
+    "path": "p6-6/takes/corridor.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "standard": {
+    "path": "p6-6/takes/standard.mp4",
+    "solver": "load",
+    "group": 18,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "rigid": {
+    "path": "p6-6/takes/rigid.mp4",
+    "solver": "load",
+    "group": 19,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "lowshot": {
+    "path": "p6-6/takes/lowshot.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "still": {
+    "path": "p6-6/takes/still.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "springwide": {
+    "path": "p6-6/takes/springwide.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  },
+  "avoid": {
+    "path": "p6-6/takes/avoid.mp4",
+    "solver": "../2026-12-28-tandem/motion",
+    "group": 4,
+    "max_error": [
+      0.0,
+      1.1102230246251565e-16
+    ]
+  },
+  "newfield-0": {
+    "path": "p6-6/takes/newfield-0.mp4",
+    "solver": "impact",
+    "group": 22,
+    "max_error": [
+      0.0,
+      0.0
+    ]
+  }
+}

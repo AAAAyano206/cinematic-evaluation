@@ -1,4 +1,4 @@
-# P6.6 双车运动与损伤视觉复验
+# P6.6 独立视觉与逐帧数值复核
 
 [原速、慢放、样本参数及失败对照](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-28-rupture/p6-6) · [复验入口及数据来源](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-28-rupture)
 
