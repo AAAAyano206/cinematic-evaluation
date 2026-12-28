@@ -1,0 +1,27 @@
+{
+  "name": "fiver",
+  "sha256": "4c16cafbb90b73f084d1f2b6770d789a43d4dc69a6b47bc9a1c756fa772094ff",
+  "stage": 5,
+  "driver": "NVIDIA GeForce RTX 5090",
+  "torch": "2.14.1+cu130",
+  "seconds": 12.89028082601726,
+  "view": 4,
+  "gain": 1.0,
+  "exposure": 0.0017,
+  "min_corr": 0.9668961934731157,
+  "mean_corr": [
+    0.981055075197752,
+    0.9834806890374999
+  ],
+  "rms": 38.81209007782992,
+  "foot_p95": 7.932142857142854,
+  "max_cond": 1.7410600196414294,
+  "border_px": 88.90013710037842,
+  "reverse": 0,
+  "max_err": 0.06837946561322969,
+  "worst": 115,
+  "min_delta": 3.322251519097222,
+  "max_delta": 7.273236762152778,
+  "frames": 480,
+  "valid": true
+}
