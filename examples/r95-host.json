@@ -1,0 +1,101 @@
+{
+  "seed": 91741,
+  "changed_fields": [
+    "fit_seconds",
+    "total_seconds"
+  ],
+  "mae": 28.21633307139079,
+  "seconds": 37.12595789297484,
+  "accelerator": "NVIDIA GeForce RTX 5090",
+  "torch": "2.14.1+cu130",
+  "inputs": {
+    "shell": "18b38137fde3a3d7fc7b715cd5172cb81fe5762d3c4cc74a0b513fa64b2a1bf0",
+    "rays": "83fc076f17c1e7e22c15a770173c5f75149dbece08c73b5036a8bb4aa664fca7"
+  },
+  "views": [
+    {
+      "path": "arc/01.png",
+      "base": "be58e12e8927ee3cef34efa929e26bfe0168ef74cc4b810e0e3f6b439792b6a5",
+      "repeat": "be58e12e8927ee3cef34efa929e26bfe0168ef74cc4b810e0e3f6b439792b6a5",
+      "changed": 0,
+      "max": 0
+    },
+    {
+      "path": "arc/02.png",
+      "base": "81b7fd2cabc1bd58a834e720f12df0901bf7c88a31380e8709278011fd984824",
+      "repeat": "81b7fd2cabc1bd58a834e720f12df0901bf7c88a31380e8709278011fd984824",
+      "changed": 0,
+      "max": 0
+    },
+    {
+      "path": "arc/03.png",
+      "base": "1a79ff8a26ceecf2db605b87673f9ea68f001617789bd29b6a3fd3d53f8607f9",
+      "repeat": "1a79ff8a26ceecf2db605b87673f9ea68f001617789bd29b6a3fd3d53f8607f9",
+      "changed": 0,
+      "max": 0
+    },
+    {
+      "path": "arc/04.png",
+      "base": "1b11b54660d7bd1a40b302fc81bb76f0fb15232bdb07694fd7064fef5e0dfa2e",
+      "repeat": "1b11b54660d7bd1a40b302fc81bb76f0fb15232bdb07694fd7064fef5e0dfa2e",
+      "changed": 0,
+      "max": 0
+    },
+    {
+      "path": "arc/05.png",
+      "base": "ea247e70b758d8e71ae489d3b633ba52ecbcddfe363c7be0ba8bec58681298e3",
+      "repeat": "ea247e70b758d8e71ae489d3b633ba52ecbcddfe363c7be0ba8bec58681298e3",
+      "changed": 0,
+      "max": 0
+    },
+    {
+      "path": "arc/06.png",
+      "base": "b716da7870a7c14ca5d63403236dd4595f18c4f14b4f5e961582e5b399e24d15",
+      "repeat": "b716da7870a7c14ca5d63403236dd4595f18c4f14b4f5e961582e5b399e24d15",
+      "changed": 0,
+      "max": 0
+    },
+    {
+      "path": "lane/01.png",
+      "base": "d456f3de430a1e001e1396ba9b18e6003cb3cf3472de7c4294d7d52ba3b379f6",
+      "repeat": "d456f3de430a1e001e1396ba9b18e6003cb3cf3472de7c4294d7d52ba3b379f6",
+      "changed": 0,
+      "max": 0
+    },
+    {
+      "path": "lane/02.png",
+      "base": "c72b71769f949c8647c01bcd849c70451df05c46115235a79bb69ae8fa86cb8b",
+      "repeat": "c72b71769f949c8647c01bcd849c70451df05c46115235a79bb69ae8fa86cb8b",
+      "changed": 0,
+      "max": 0
+    },
+    {
+      "path": "lane/03.png",
+      "base": "46234f4b343a4d50685fa67f46317c4438c2e4aa65f3c50c9f02e7df26a77ca2",
+      "repeat": "46234f4b343a4d50685fa67f46317c4438c2e4aa65f3c50c9f02e7df26a77ca2",
+      "changed": 0,
+      "max": 0
+    },
+    {
+      "path": "lane/04.png",
+      "base": "48e1d7953073f103e2c975a4cb84274e2e7fdcef424c81c84316f3bf111c6208",
+      "repeat": "48e1d7953073f103e2c975a4cb84274e2e7fdcef424c81c84316f3bf111c6208",
+      "changed": 0,
+      "max": 0
+    },
+    {
+      "path": "lane/05.png",
+      "base": "4a81bf72d49ee76d74c767bec36fdcf95f02eef342966a924de21db657d7750a",
+      "repeat": "4a81bf72d49ee76d74c767bec36fdcf95f02eef342966a924de21db657d7750a",
+      "changed": 0,
+      "max": 0
+    },
+    {
+      "path": "lane/06.png",
+      "base": "a358849979741f7764dae12456ef1c415d19e3cfd043cf8adb3ec09795f33abd",
+      "repeat": "a358849979741f7764dae12456ef1c415d19e3cfd043cf8adb3ec09795f33abd",
+      "changed": 0,
+      "max": 0
+    }
+  ]
+}

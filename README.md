@@ -43,3 +43,11 @@ python3 -m unittest -v
 |15|99.26%|65.59%|21.56|
 
 表格从归档逐行值重算再取整，与先合并原始浮点再取整可能相差 0.01 个百分点。新增来源也能新增遮挡错误。00686 的实测深度范围只有 4,780 像素。这个范围内覆盖达到 100% 时，整辆车仍有重要缺口。第二次观察使用相同目标，属于开发复验。
+
+## R95 · 同种子跨节点与画面漂移
+
+[主仓输入和核验](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-28-relight95/audit) · [跨节点结果](examples/r95-host.json)
+
+安装 NumPy、Pillow 和 opencv-python-headless，执行 `python -m unittest test_plate_guard`。五项合成测试涵盖一致图像、只改车框、三像素整体平移、无纹理和非法尺寸。接口 `plate_guard.evaluate(a,b,box,rings)` 输入两张 BGR 图、含端点的车框和可选的轮圈椭圆列表，每个椭圆依次填中心横纵坐标和两个半轴。所有坐标都在基准图上。只做同宽高比采样，不先配准。审计车框外加 32 像素以外的背景、双向光流和轮辐角向波形。无纹理记为空值。位置偏差和照明都影响相关性，相关性无法单独确认车辆身份。
+
+跨节点验证可用 `python check-host.py BASE REPEAT`，BASE 下有 final.json 和 final/{arc,lane}，REPEAT 下有 report.json 和同结构的 final。两节点种子 91741 的 12 张 800×600 输出逐像素相同。只验证一套输入与实现，未验证泛化或实拍感。
