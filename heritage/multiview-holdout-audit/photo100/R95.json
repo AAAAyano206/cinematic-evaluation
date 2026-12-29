@@ -1,0 +1,201 @@
+{
+  "views": [
+    {
+      "view": 1,
+      "size": [
+        1448,
+        1086
+      ],
+      "sha256": "8ca8ec3fe998aeda207d6fcc03e52d3b9588ad339cc355322841f331d3818610",
+      "reference": "61e9e1d6b4d080d074a379110ecc9abc73cfc0f0b0e3078c4a94307ae66a80e0",
+      "outside_pixels": 427110,
+      "outside_changed": 427022,
+      "outside_mae": 11.98068,
+      "outside_gt16": 0.363436,
+      "background_flow": {
+        "tracked": 646,
+        "attempted": 674,
+        "median_px": 0.9823,
+        "p90_px": 1.8067
+      },
+      "box_mae": 9.8466,
+      "wheel_profiles": []
+    },
+    {
+      "view": 2,
+      "size": [
+        1448,
+        1086
+      ],
+      "sha256": "d96067cbb1f219bdef3c7453d36fe9b7717d74e257707a7a36b2915af0b6e931",
+      "reference": "8bac24b30ea1a7b9eb6dd984b429e759a7c269f00d4a70964819c30c39f9f22b",
+      "outside_pixels": 397956,
+      "outside_changed": 397733,
+      "outside_mae": 7.67613,
+      "outside_gt16": 0.143021,
+      "background_flow": {
+        "tracked": 692,
+        "attempted": 700,
+        "median_px": 1.2366,
+        "p90_px": 2.1169
+      },
+      "box_mae": 12.094,
+      "wheel_profiles": [
+        {
+          "center": [
+            379.389,
+            507.519
+          ],
+          "correlation": 0.43595,
+          "rms_ratio": 0.8908
+        },
+        {
+          "center": [
+            530.937,
+            474.524
+          ],
+          "correlation": -0.27244,
+          "rms_ratio": 0.9447
+        }
+      ]
+    },
+    {
+      "view": 3,
+      "size": [
+        1448,
+        1086
+      ],
+      "sha256": "b8f757b2e64dc2d5373dbd7336cd7c1851825514252f62334d927cd347d7248c",
+      "reference": "e81466a5c2808998216920728c32758f7f1d2d4d07aec641be2df0d98316bf9f",
+      "outside_pixels": 355260,
+      "outside_changed": 354726,
+      "outside_mae": 5.02341,
+      "outside_gt16": 0.06424,
+      "background_flow": {
+        "tracked": 694,
+        "attempted": 700,
+        "median_px": 0.2763,
+        "p90_px": 0.6198
+      },
+      "box_mae": 9.3708,
+      "wheel_profiles": [
+        {
+          "center": [
+            260.888,
+            530.249
+          ],
+          "correlation": 0.94961,
+          "rms_ratio": 0.8213
+        },
+        {
+          "center": [
+            560.457,
+            520.531
+          ],
+          "correlation": 0.87176,
+          "rms_ratio": 0.8081
+        }
+      ]
+    },
+    {
+      "view": 4,
+      "size": [
+        1448,
+        1086
+      ],
+      "sha256": "72876b21f6b4bb9306f6e63316cc02092072f9e8b5e726d1227a3af71f4dc42f",
+      "reference": "05308307e20e78f7e0e7e43d261d6ff8fcecb640406db9a7f1211af5c2a01930",
+      "outside_pixels": 396818,
+      "outside_changed": 396749,
+      "outside_mae": 20.89938,
+      "outside_gt16": 0.465498,
+      "background_flow": {
+        "tracked": 591,
+        "attempted": 627,
+        "median_px": 7.2402,
+        "p90_px": 14.0884
+      },
+      "box_mae": 25.5846,
+      "wheel_profiles": [
+        {
+          "center": [
+            288.999,
+            490.453
+          ],
+          "correlation": -0.4484,
+          "rms_ratio": 0.7695
+        },
+        {
+          "center": [
+            441.526,
+            511.715
+          ],
+          "correlation": 0.18559,
+          "rms_ratio": 0.6147
+        }
+      ]
+    },
+    {
+      "view": 5,
+      "size": [
+        1448,
+        1086
+      ],
+      "sha256": "c16a4fb31c9db00c61f7c3551a6c64288cbeb732aa065f051a49fc33b8260a22",
+      "reference": "8e9a64c4fc8fd426f1897a8e61479fc034b89b058d9d86470dd63b752a7718c7",
+      "outside_pixels": 428955,
+      "outside_changed": 428874,
+      "outside_mae": 8.3866,
+      "outside_gt16": 0.262144,
+      "background_flow": {
+        "tracked": 583,
+        "attempted": 592,
+        "median_px": 0.6613,
+        "p90_px": 1.0982
+      },
+      "box_mae": 9.6948,
+      "wheel_profiles": []
+    },
+    {
+      "view": 6,
+      "size": [
+        1448,
+        1086
+      ],
+      "sha256": "dbf098199a8a2e0f07319266b72758428d964cf1777888f82c1cfe06cf473b2b",
+      "reference": "5631126a2d9d42d6e0bf86eb71a518b6f5e3c08511cb7b7c6da5c3f35dce60fd",
+      "outside_pixels": 357874,
+      "outside_changed": 357681,
+      "outside_mae": 9.92136,
+      "outside_gt16": 0.282233,
+      "background_flow": {
+        "tracked": 471,
+        "attempted": 480,
+        "median_px": 1.3856,
+        "p90_px": 2.2423
+      },
+      "box_mae": 16.4519,
+      "wheel_profiles": [
+        {
+          "center": [
+            556.977,
+            519.319
+          ],
+          "correlation": 0.09277,
+          "rms_ratio": 1.1398
+        },
+        {
+          "center": [
+            257.393,
+            524.587
+          ],
+          "correlation": -0.08911,
+          "rms_ratio": 1.0511
+        }
+      ]
+    }
+  ],
+  "median_drift_px": 1.1094499999999998,
+  "wheel_median": 0.13918,
+  "outside_gt16": 0.26782663548272334
+}

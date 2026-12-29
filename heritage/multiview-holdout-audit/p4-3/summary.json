@@ -1,0 +1,3152 @@
+{
+  "clock": {
+    "source_hz": 1200,
+    "presentation_fps": 120,
+    "rows": 4801,
+    "duration_s": 4
+  },
+  "geometry": {
+    "radius": 0.22,
+    "length": 4.6,
+    "width": 1.86,
+    "mid_x": 0.168,
+    "wheelbase": 2.8,
+    "half_track": 0.86,
+    "rolling_radius": 0.33
+  },
+  "thresholds": {
+    "geometry_m": 1e-05,
+    "center_order_m": 0.02
+  },
+  "motion_metadata_hashes_match": true,
+  "stages": {
+    "1": {
+      "tracks": {
+        "A": {
+          "sha256": "53c299d3f0b7fabd40f0441534ebb817d8eaab905243d26a3630e37919557312",
+          "rows": 4801,
+          "start_xy_m": [
+            4.0,
+            3.4
+          ],
+          "end_xy_m": [
+            105.973590212,
+            3.4
+          ],
+          "path_length_m": 101.973590212,
+          "speed_kmh": {
+            "start": 88.2,
+            "end": 95.2844982804,
+            "min": 88.1991488484,
+            "peak": {
+              "tick": 4800,
+              "time_s": 4.0,
+              "frame_120fps": 480.0,
+              "value": 95.2844982804
+            }
+          },
+          "yaw_deg": {
+            "peak": {
+              "tick": 0,
+              "time_s": 0.0,
+              "frame_120fps": 0.0,
+              "value": 0.0
+            },
+            "end": 0.0
+          },
+          "yaw_rate_deg_s": {
+            "peak": {
+              "tick": 0,
+              "time_s": 0.0,
+              "frame_120fps": 0.0,
+              "value": 0.0
+            },
+            "end": 0.0
+          },
+          "slip_deg": {
+            "peak": {
+              "tick": 0,
+              "time_s": 0.0,
+              "frame_120fps": 0.0,
+              "value": 0.0
+            },
+            "end": -0.0
+          },
+          "peak_abs_steer_deg": {
+            "tick": 0,
+            "time_s": 0.0,
+            "frame_120fps": 0.0,
+            "value": 0.0
+          },
+          "peak_step_position_m": {
+            "tick": 4800,
+            "time_s": 4.0,
+            "frame_120fps": 480.0,
+            "value": 0.022056434000006675
+          },
+          "peak_step_yaw_deg": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "peak_position_residual_mm": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 2.214166689579189e-05
+          },
+          "peak_position_residual_away_from_contact_mm": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 2.214166689579189e-05
+          },
+          "peak_yaw_residual_deg": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "peak_yaw_residual_away_from_contact_deg": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "peak_step_world_velocity_m_s": {
+            "tick": 64,
+            "time_s": 0.053333333,
+            "frame_120fps": 6.4,
+            "value": 0.0004225690000012605
+          },
+          "peak_step_world_velocity_away_from_contact_m_s": {
+            "tick": 64,
+            "time_s": 0.053333333,
+            "frame_120fps": 6.4,
+            "value": 0.0004225690000012605
+          },
+          "peak_step_yaw_rate_deg_s": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "peak_step_yaw_rate_away_from_contact_deg_s": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "negative_forward_speed_ticks": 0,
+          "wheel_reverse_steps_by_corner": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wheel_load_range_n": [
+            3330.526569087,
+            4410.269603523
+          ]
+        },
+        "B": {
+          "sha256": "981cb0fd37275d93bd5da40b0d2ad2ff1a3e30f9f3947bb7abe223b9b224c992",
+          "rows": 4801,
+          "start_xy_m": [
+            0.0,
+            0.0
+          ],
+          "end_xy_m": [
+            100.026068812,
+            -0.0
+          ],
+          "path_length_m": 100.026068812,
+          "speed_kmh": {
+            "start": 86.4,
+            "end": 93.59949414600001,
+            "min": 86.39920029240001,
+            "peak": {
+              "tick": 4800,
+              "time_s": 4.0,
+              "frame_120fps": 480.0,
+              "value": 93.59949414600001
+            }
+          },
+          "yaw_deg": {
+            "peak": {
+              "tick": 0,
+              "time_s": 0.0,
+              "frame_120fps": 0.0,
+              "value": 0.0
+            },
+            "end": 0.0
+          },
+          "yaw_rate_deg_s": {
+            "peak": {
+              "tick": 0,
+              "time_s": 0.0,
+              "frame_120fps": 0.0,
+              "value": 0.0
+            },
+            "end": -0.0
+          },
+          "slip_deg": {
+            "peak": {
+              "tick": 0,
+              "time_s": 0.0,
+              "frame_120fps": 0.0,
+              "value": 0.0
+            },
+            "end": 0.0
+          },
+          "peak_abs_steer_deg": {
+            "tick": 0,
+            "time_s": 0.0,
+            "frame_120fps": 0.0,
+            "value": 0.0
+          },
+          "peak_step_position_m": {
+            "tick": 4800,
+            "time_s": 4.0,
+            "frame_120fps": 480.0,
+            "value": 0.021666379999999208
+          },
+          "peak_step_yaw_deg": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "peak_position_residual_mm": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 2.2146666663752645e-05
+          },
+          "peak_position_residual_away_from_contact_mm": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 2.2146666663752645e-05
+          },
+          "peak_yaw_residual_deg": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "peak_yaw_residual_away_from_contact_deg": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "peak_step_world_velocity_m_s": {
+            "tick": 62,
+            "time_s": 0.051666667,
+            "frame_120fps": 6.2,
+            "value": 0.0004277190000010478
+          },
+          "peak_step_world_velocity_away_from_contact_m_s": {
+            "tick": 62,
+            "time_s": 0.051666667,
+            "frame_120fps": 6.2,
+            "value": 0.0004277190000010478
+          },
+          "peak_step_yaw_rate_deg_s": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "peak_step_yaw_rate_away_from_contact_deg_s": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "negative_forward_speed_ticks": 0,
+          "wheel_reverse_steps_by_corner": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wheel_load_range_n": [
+            3327.615140108,
+            4409.635280395
+          ]
+        }
+      },
+      "center_distance_min_m": {
+        "tick": 0,
+        "time_s": 0.0,
+        "frame_120fps": 0.0,
+        "value": 5.2497618993626745
+      },
+      "signed_gap_min_m": {
+        "tick": 0,
+        "time_s": 0.0,
+        "frame_120fps": 0.0,
+        "value": 1.54,
+        "witness_world_xy_m": [
+          2.2479999999999998,
+          1.7
+        ]
+      },
+      "near_or_overlapping_by_geometry": null,
+      "penetration_beyond_tolerance": null,
+      "longitudinal_order_A_minus_B": {
+        "dx_start_m": 4.0,
+        "dx_end_m": 5.947521399999999,
+        "dx_range_m": [
+          4.0,
+          5.947521399999999
+        ],
+        "first_A_ahead": {
+          "tick": 0,
+          "time_s": 0.0,
+          "frame_120fps": 0.0
+        },
+        "first_B_ahead": null,
+        "first_A_rear_ahead_of_B_front": {
+          "tick": 1500,
+          "time_s": 1.25,
+          "frame_120fps": 150.0
+        },
+        "changes_after_center_deadband": {
+          "A_to_B": [],
+          "B_to_A": []
+        }
+      },
+      "lateral_order_A_minus_B": {
+        "dy_start_m": 3.4,
+        "dy_end_m": 3.4,
+        "dy_range_m": [
+          3.4,
+          3.4
+        ],
+        "first_center_lateral_gap_below_body_width": null,
+        "A_rear_clear_of_B_front_at_close_lateral_gap_m": null,
+        "A_first_lateral_motion_beyond_5cm": null,
+        "B_first_lateral_motion_beyond_5cm": null,
+        "first_B_left_of_A": null
+      }
+    },
+    "2": {
+      "tracks": {
+        "A": {
+          "sha256": "47d688213b7d2558b36b0b892e819c4103846e97afd29a74d2d90e3afea144df",
+          "rows": 4801,
+          "start_xy_m": [
+            -6.5,
+            3.4
+          ],
+          "end_xy_m": [
+            116.248135135,
+            3.4
+          ],
+          "path_length_m": 122.748135135,
+          "speed_kmh": {
+            "start": 106.776,
+            "end": 113.9836991256,
+            "min": 106.77444084000001,
+            "peak": {
+              "tick": 4800,
+              "time_s": 4.0,
+              "frame_120fps": 480.0,
+              "value": 113.9836991256
+            }
+          },
+          "yaw_deg": {
+            "peak": {
+              "tick": 0,
+              "time_s": 0.0,
+              "frame_120fps": 0.0,
+              "value": 0.0
+            },
+            "end": 0.0
+          },
+          "yaw_rate_deg_s": {
+            "peak": {
+              "tick": 0,
+              "time_s": 0.0,
+              "frame_120fps": 0.0,
+              "value": 0.0
+            },
+            "end": -0.0
+          },
+          "slip_deg": {
+            "peak": {
+              "tick": 0,
+              "time_s": 0.0,
+              "frame_120fps": 0.0,
+              "value": 0.0
+            },
+            "end": 0.0
+          },
+          "peak_abs_steer_deg": {
+            "tick": 0,
+            "time_s": 0.0,
+            "frame_120fps": 0.0,
+            "value": 0.0
+          },
+          "peak_step_position_m": {
+            "tick": 4800,
+            "time_s": 4.0,
+            "frame_120fps": 480.0,
+            "value": 0.026384956000001125
+          },
+          "peak_step_yaw_deg": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "peak_position_residual_mm": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 2.0347499886386178e-05
+          },
+          "peak_position_residual_away_from_contact_mm": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 2.0347499886386178e-05
+          },
+          "peak_yaw_residual_deg": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "peak_yaw_residual_away_from_contact_deg": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "peak_step_world_velocity_m_s": {
+            "tick": 66,
+            "time_s": 0.055,
+            "frame_120fps": 6.6,
+            "value": 0.0004543199999993419
+          },
+          "peak_step_world_velocity_away_from_contact_m_s": {
+            "tick": 66,
+            "time_s": 0.055,
+            "frame_120fps": 6.6,
+            "value": 0.0004543199999993419
+          },
+          "peak_step_yaw_rate_deg_s": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "peak_step_yaw_rate_away_from_contact_deg_s": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "negative_forward_speed_ticks": 0,
+          "wheel_reverse_steps_by_corner": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wheel_load_range_n": [
+            3350.198086459,
+            4448.178573204
+          ]
+        },
+        "B": {
+          "sha256": "821a0839a5be72b9813179b465cbe262cb524d504192f97584b0ebec9a13f546",
+          "rows": 4801,
+          "start_xy_m": [
+            0.0,
+            0.0
+          ],
+          "end_xy_m": [
+            108.787166365,
+            -0.0
+          ],
+          "path_length_m": 108.787166365,
+          "speed_kmh": {
+            "start": 93.60000000000001,
+            "end": 101.9790655272,
+            "min": 93.5991211788,
+            "peak": {
+              "tick": 4800,
+              "time_s": 4.0,
+              "frame_120fps": 480.0,
+              "value": 101.9790655272
+            }
+          },
+          "yaw_deg": {
+            "peak": {
+              "tick": 0,
+              "time_s": 0.0,
+              "frame_120fps": 0.0,
+              "value": 0.0
+            },
+            "end": 0.0
+          },
+          "yaw_rate_deg_s": {
+            "peak": {
+              "tick": 0,
+              "time_s": 0.0,
+              "frame_120fps": 0.0,
+              "value": 0.0
+            },
+            "end": -0.0
+          },
+          "slip_deg": {
+            "peak": {
+              "tick": 0,
+              "time_s": 0.0,
+              "frame_120fps": 0.0,
+              "value": 0.0
+            },
+            "end": 0.0
+          },
+          "peak_abs_steer_deg": {
+            "tick": 0,
+            "time_s": 0.0,
+            "frame_120fps": 0.0,
+            "value": 0.0
+          },
+          "peak_step_position_m": {
+            "tick": 4800,
+            "time_s": 4.0,
+            "frame_120fps": 480.0,
+            "value": 0.023606080000007523
+          },
+          "peak_step_yaw_deg": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "peak_position_residual_mm": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 2.3976249999280164e-05
+          },
+          "peak_position_residual_away_from_contact_mm": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 2.3976249999280164e-05
+          },
+          "peak_yaw_residual_deg": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "peak_yaw_residual_away_from_contact_deg": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "peak_step_world_velocity_m_s": {
+            "tick": 57,
+            "time_s": 0.0475,
+            "frame_120fps": 5.7,
+            "value": 0.0005311470000002316
+          },
+          "peak_step_world_velocity_away_from_contact_m_s": {
+            "tick": 57,
+            "time_s": 0.0475,
+            "frame_120fps": 5.7,
+            "value": 0.0005311470000002316
+          },
+          "peak_step_yaw_rate_deg_s": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "peak_step_yaw_rate_away_from_contact_deg_s": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "negative_forward_speed_ticks": 0,
+          "wheel_reverse_steps_by_corner": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wheel_load_range_n": [
+            3320.691538569,
+            4431.931293081
+          ]
+        }
+      },
+      "center_distance_min_m": {
+        "tick": 2179,
+        "time_s": 1.815833333,
+        "frame_120fps": 217.9,
+        "value": 3.400000143307756
+      },
+      "signed_gap_min_m": {
+        "tick": 774,
+        "time_s": 0.645,
+        "frame_120fps": 77.4,
+        "value": 1.54,
+        "witness_world_xy_m": [
+          14.986366349,
+          1.7
+        ]
+      },
+      "near_or_overlapping_by_geometry": null,
+      "penetration_beyond_tolerance": null,
+      "longitudinal_order_A_minus_B": {
+        "dx_start_m": -6.5,
+        "dx_end_m": 7.460968769999994,
+        "dx_range_m": [
+          -6.5,
+          7.460968769999994
+        ],
+        "first_A_ahead": {
+          "tick": 2187,
+          "time_s": 1.8225,
+          "frame_120fps": 218.7
+        },
+        "first_B_ahead": {
+          "tick": 0,
+          "time_s": 0.0,
+          "frame_120fps": 0.0
+        },
+        "first_A_rear_ahead_of_B_front": {
+          "tick": 3787,
+          "time_s": 3.155833333,
+          "frame_120fps": 378.7
+        },
+        "changes_after_center_deadband": {
+          "A_to_B": [],
+          "B_to_A": [
+            {
+              "tick": 2187,
+              "time_s": 1.8225,
+              "frame_120fps": 218.7
+            }
+          ]
+        }
+      },
+      "lateral_order_A_minus_B": {
+        "dy_start_m": 3.4,
+        "dy_end_m": 3.4,
+        "dy_range_m": [
+          3.4,
+          3.4
+        ],
+        "first_center_lateral_gap_below_body_width": null,
+        "A_rear_clear_of_B_front_at_close_lateral_gap_m": null,
+        "A_first_lateral_motion_beyond_5cm": null,
+        "B_first_lateral_motion_beyond_5cm": null,
+        "first_B_left_of_A": null
+      }
+    },
+    "3": {
+      "tracks": {
+        "A": {
+          "sha256": "a52a190d3adc044f3eb659a993977311f15dcf4895a752da03d109b69820796c",
+          "rows": 4801,
+          "start_xy_m": [
+            -1.6,
+            3.4
+          ],
+          "end_xy_m": [
+            125.459003593,
+            0.055044088
+          ],
+          "path_length_m": 127.19693034508173,
+          "speed_kmh": {
+            "start": 114.66000000000001,
+            "end": 111.19952770442882,
+            "min": 110.6325528704008,
+            "peak": {
+              "tick": 2400,
+              "time_s": 2.0,
+              "frame_120fps": 240.0,
+              "value": 117.74182775764815
+            }
+          },
+          "yaw_deg": {
+            "peak": {
+              "tick": 3516,
+              "time_s": 2.93,
+              "frame_120fps": 351.6,
+              "value": -8.379167073083305
+            },
+            "end": 1.4046873374743423
+          },
+          "yaw_rate_deg_s": {
+            "peak": {
+              "tick": 3949,
+              "time_s": 3.290833333,
+              "frame_120fps": 394.9,
+              "value": 16.494624763267034
+            },
+            "end": 3.879843469226402
+          },
+          "slip_deg": {
+            "peak": {
+              "tick": 3383,
+              "time_s": 2.819166667,
+              "frame_120fps": 338.3,
+              "value": 2.952163780635609
+            },
+            "end": -1.4045706973308
+          },
+          "peak_abs_steer_deg": {
+            "tick": 3816,
+            "time_s": 3.18,
+            "frame_120fps": 381.6,
+            "value": 1.7668549911005667
+          },
+          "peak_step_position_m": {
+            "tick": 2401,
+            "time_s": 2.000833333,
+            "frame_120fps": 240.1,
+            "value": 0.027255055000014208
+          },
+          "peak_step_yaw_deg": {
+            "tick": 3949,
+            "time_s": 3.290833333,
+            "frame_120fps": 394.9,
+            "value": 0.013745601279865417
+          },
+          "peak_position_residual_mm": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 1.8295833223436198e-05
+          },
+          "peak_position_residual_away_from_contact_mm": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 1.8295833223436198e-05
+          },
+          "peak_yaw_residual_deg": {
+            "tick": 3292,
+            "time_s": 2.743333333,
+            "frame_120fps": 329.2,
+            "value": 1.2254134845333948e-07
+          },
+          "peak_yaw_residual_away_from_contact_deg": {
+            "tick": 3292,
+            "time_s": 2.743333333,
+            "frame_120fps": 329.2,
+            "value": 1.2254134845333948e-07
+          },
+          "peak_step_world_velocity_m_s": {
+            "tick": 3194,
+            "time_s": 2.661666667,
+            "frame_120fps": 319.4,
+            "value": 0.005073981164568012
+          },
+          "peak_step_world_velocity_away_from_contact_m_s": {
+            "tick": 3194,
+            "time_s": 2.661666667,
+            "frame_120fps": 319.4,
+            "value": 0.005073981164568012
+          },
+          "peak_step_yaw_rate_deg_s": {
+            "tick": 3437,
+            "time_s": 2.864166667,
+            "frame_120fps": 343.7,
+            "value": 0.06929007799635116
+          },
+          "peak_step_yaw_rate_away_from_contact_deg_s": {
+            "tick": 3437,
+            "time_s": 2.864166667,
+            "frame_120fps": 343.7,
+            "value": 0.06929007799635116
+          },
+          "negative_forward_speed_ticks": 0,
+          "wheel_reverse_steps_by_corner": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wheel_load_range_n": [
+            2337.060898428,
+            5512.77568354
+          ]
+        },
+        "B": {
+          "sha256": "081c66207bbc10f30d6db330b983bbb2f4cff59d2fa93110bbc673fabae3053e",
+          "rows": 4801,
+          "start_xy_m": [
+            0.0,
+            0.0
+          ],
+          "end_xy_m": [
+            117.85573579,
+            0.0
+          ],
+          "path_length_m": 117.85573579,
+          "speed_kmh": {
+            "start": 99.72,
+            "end": 118.39137793920001,
+            "min": 99.71866701360001,
+            "peak": {
+              "tick": 4800,
+              "time_s": 4.0,
+              "frame_120fps": 480.0,
+              "value": 118.39137793920001
+            }
+          },
+          "yaw_deg": {
+            "peak": {
+              "tick": 0,
+              "time_s": 0.0,
+              "frame_120fps": 0.0,
+              "value": 0.0
+            },
+            "end": 0.0
+          },
+          "yaw_rate_deg_s": {
+            "peak": {
+              "tick": 0,
+              "time_s": 0.0,
+              "frame_120fps": 0.0,
+              "value": 0.0
+            },
+            "end": -0.0
+          },
+          "slip_deg": {
+            "peak": {
+              "tick": 0,
+              "time_s": 0.0,
+              "frame_120fps": 0.0,
+              "value": 0.0
+            },
+            "end": 0.0
+          },
+          "peak_abs_steer_deg": {
+            "tick": 0,
+            "time_s": 0.0,
+            "frame_120fps": 0.0,
+            "value": 0.0
+          },
+          "peak_step_position_m": {
+            "tick": 4800,
+            "time_s": 4.0,
+            "frame_120fps": 480.0,
+            "value": 0.02740471199999206
+          },
+          "peak_step_yaw_deg": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "peak_position_residual_mm": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 1.9884999997304975e-05
+          },
+          "peak_position_residual_away_from_contact_mm": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 1.9884999997304975e-05
+          },
+          "peak_yaw_residual_deg": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "peak_yaw_residual_away_from_contact_deg": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "peak_step_world_velocity_m_s": {
+            "tick": 2711,
+            "time_s": 2.259166667,
+            "frame_120fps": 271.1,
+            "value": 0.0019897570000004805
+          },
+          "peak_step_world_velocity_away_from_contact_m_s": {
+            "tick": 2711,
+            "time_s": 2.259166667,
+            "frame_120fps": 271.1,
+            "value": 0.0019897570000004805
+          },
+          "peak_step_yaw_rate_deg_s": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "peak_step_yaw_rate_away_from_contact_deg_s": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 0.0
+          },
+          "negative_forward_speed_ticks": 0,
+          "wheel_reverse_steps_by_corner": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wheel_load_range_n": [
+            3107.547999523,
+            4681.858601753
+          ]
+        }
+      },
+      "center_distance_min_m": {
+        "tick": 464,
+        "time_s": 0.386666667,
+        "frame_120fps": 46.4,
+        "value": 3.4000001046188073
+      },
+      "signed_gap_min_m": {
+        "tick": 0,
+        "time_s": 0.0,
+        "frame_120fps": 0.0,
+        "value": 1.54,
+        "witness_world_xy_m": [
+          -1.9119999999999997,
+          1.7
+        ]
+      },
+      "near_or_overlapping_by_geometry": null,
+      "penetration_beyond_tolerance": null,
+      "longitudinal_order_A_minus_B": {
+        "dx_start_m": -1.6,
+        "dx_end_m": 7.6032678030000085,
+        "dx_range_m": [
+          -1.6,
+          8.735420446000006
+        ],
+        "first_A_ahead": {
+          "tick": 470,
+          "time_s": 0.391666667,
+          "frame_120fps": 47.0
+        },
+        "first_B_ahead": {
+          "tick": 0,
+          "time_s": 0.0,
+          "frame_120fps": 0.0
+        },
+        "first_A_rear_ahead_of_B_front": {
+          "tick": 1815,
+          "time_s": 1.5125,
+          "frame_120fps": 181.5
+        },
+        "changes_after_center_deadband": {
+          "A_to_B": [],
+          "B_to_A": [
+            {
+              "tick": 470,
+              "time_s": 0.391666667,
+              "frame_120fps": 47.0
+            }
+          ]
+        }
+      },
+      "lateral_order_A_minus_B": {
+        "dy_start_m": 3.4,
+        "dy_end_m": 0.055044088,
+        "dy_range_m": [
+          0.055044088,
+          3.4
+        ],
+        "first_center_lateral_gap_below_body_width": {
+          "tick": 3686,
+          "time_s": 3.071666667,
+          "frame_120fps": 368.6
+        },
+        "A_rear_clear_of_B_front_at_close_lateral_gap_m": 4.0336545937525985,
+        "A_first_lateral_motion_beyond_5cm": {
+          "tick": 2827,
+          "time_s": 2.355833333,
+          "frame_120fps": 282.7
+        },
+        "B_first_lateral_motion_beyond_5cm": null,
+        "first_B_left_of_A": null
+      }
+    },
+    "4": {
+      "tracks": {
+        "A": {
+          "sha256": "7c2c0d44ebf445961965ec07a6e61e9886dbda4be3ed38de87f72c1ca18bec62",
+          "rows": 4801,
+          "start_xy_m": [
+            2.4,
+            3.45
+          ],
+          "end_xy_m": [
+            102.504615765,
+            5.385200216
+          ],
+          "path_length_m": 100.39853408210232,
+          "speed_kmh": {
+            "start": 87.48,
+            "end": 92.71608940009953,
+            "min": 87.47913797279999,
+            "peak": {
+              "tick": 4800,
+              "time_s": 4.0,
+              "frame_120fps": 480.0,
+              "value": 92.71608940009953
+            }
+          },
+          "yaw_deg": {
+            "peak": {
+              "tick": 3355,
+              "time_s": 2.795833333,
+              "frame_120fps": 335.5,
+              "value": 9.746600293647784
+            },
+            "end": -3.7241168063692762
+          },
+          "yaw_rate_deg_s": {
+            "peak": {
+              "tick": 2941,
+              "time_s": 2.450833333,
+              "frame_120fps": 294.1,
+              "value": 13.948315581247758
+            },
+            "end": -13.676365460972375
+          },
+          "slip_deg": {
+            "peak": {
+              "tick": 3111,
+              "time_s": 2.5925,
+              "frame_120fps": 311.1,
+              "value": -2.357618673833253
+            },
+            "end": 2.307032314744973
+          },
+          "peak_abs_steer_deg": {
+            "tick": 1611,
+            "time_s": 1.3425,
+            "frame_120fps": 161.1,
+            "value": 1.4502616610061974
+          },
+          "peak_step_position_m": {
+            "tick": 4800,
+            "time_s": 4.0,
+            "frame_120fps": 480.0,
+            "value": 0.021461989741972994
+          },
+          "peak_step_yaw_deg": {
+            "tick": 2943,
+            "time_s": 2.4525,
+            "frame_120fps": 294.3,
+            "value": 0.011623594789819456
+          },
+          "peak_position_residual_mm": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 2.088333318425728e-05
+          },
+          "peak_position_residual_away_from_contact_mm": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 2.088333318425728e-05
+          },
+          "peak_yaw_residual_deg": {
+            "tick": 651,
+            "time_s": 0.5425,
+            "frame_120fps": 65.1,
+            "value": 1.1473479847404388e-07
+          },
+          "peak_yaw_residual_away_from_contact_deg": {
+            "tick": 651,
+            "time_s": 0.5425,
+            "frame_120fps": 65.1,
+            "value": 1.1473479847404388e-07
+          },
+          "peak_step_world_velocity_m_s": {
+            "tick": 4800,
+            "time_s": 4.0,
+            "frame_120fps": 480.0,
+            "value": 0.0048821831978037656
+          },
+          "peak_step_world_velocity_away_from_contact_m_s": {
+            "tick": 4800,
+            "time_s": 4.0,
+            "frame_120fps": 480.0,
+            "value": 0.0048821831978037656
+          },
+          "peak_step_yaw_rate_deg_s": {
+            "tick": 1538,
+            "time_s": 1.281666667,
+            "frame_120fps": 153.8,
+            "value": 0.0694509645452239
+          },
+          "peak_step_yaw_rate_away_from_contact_deg_s": {
+            "tick": 1538,
+            "time_s": 1.281666667,
+            "frame_120fps": 153.8,
+            "value": 0.0694509645452239
+          },
+          "negative_forward_speed_ticks": 0,
+          "wheel_reverse_steps_by_corner": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wheel_load_range_n": [
+            2117.061753732,
+            5676.182687837
+          ]
+        },
+        "B": {
+          "sha256": "cc3ba83337776abafbd7afe1665fc8c9d63eb9e96ed3d7417314686d0c65e1c3",
+          "rows": 4801,
+          "start_xy_m": [
+            0.0,
+            0.0
+          ],
+          "end_xy_m": [
+            99.276964644,
+            -0.345024135
+          ],
+          "path_length_m": 99.40989236247496,
+          "speed_kmh": {
+            "start": 86.4,
+            "end": 92.1139640343194,
+            "min": 86.399164908,
+            "peak": {
+              "tick": 4800,
+              "time_s": 4.0,
+              "frame_120fps": 480.0,
+              "value": 92.1139640343194
+            }
+          },
+          "yaw_deg": {
+            "peak": {
+              "tick": 2354,
+              "time_s": 1.961666667,
+              "frame_120fps": 235.4,
+              "value": -6.7234662380127945
+            },
+            "end": -1.5949009602739668
+          },
+          "yaw_rate_deg_s": {
+            "peak": {
+              "tick": 3438,
+              "time_s": 2.865,
+              "frame_120fps": 343.8,
+              "value": 13.724209098443405
+            },
+            "end": -13.207004680441171
+          },
+          "slip_deg": {
+            "peak": {
+              "tick": 3618,
+              "time_s": 3.015,
+              "frame_120fps": 361.8,
+              "value": -2.1947690232317814
+            },
+            "end": 1.8674721513714228
+          },
+          "peak_abs_steer_deg": {
+            "tick": 2372,
+            "time_s": 1.976666667,
+            "frame_120fps": 237.2,
+            "value": 1.4728663357143756
+          },
+          "peak_step_position_m": {
+            "tick": 4800,
+            "time_s": 4.0,
+            "frame_120fps": 480.0,
+            "value": 0.02132258890199679
+          },
+          "peak_step_yaw_deg": {
+            "tick": 3439,
+            "time_s": 2.865833333,
+            "frame_120fps": 343.9,
+            "value": 0.011436867844386009
+          },
+          "peak_position_residual_mm": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 2.1138749996957307e-05
+          },
+          "peak_position_residual_away_from_contact_mm": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 2.1138749996957307e-05
+          },
+          "peak_yaw_residual_deg": {
+            "tick": 1431,
+            "time_s": 1.1925,
+            "frame_120fps": 143.1,
+            "value": 1.347167015801196e-07
+          },
+          "peak_yaw_residual_away_from_contact_deg": {
+            "tick": 1431,
+            "time_s": 1.1925,
+            "frame_120fps": 143.1,
+            "value": 1.347167015801196e-07
+          },
+          "peak_step_world_velocity_m_s": {
+            "tick": 3433,
+            "time_s": 2.860833333,
+            "frame_120fps": 343.3,
+            "value": 0.004582492193029686
+          },
+          "peak_step_world_velocity_away_from_contact_m_s": {
+            "tick": 3433,
+            "time_s": 2.860833333,
+            "frame_120fps": 343.3,
+            "value": 0.004582492193029686
+          },
+          "peak_step_yaw_rate_deg_s": {
+            "tick": 2298,
+            "time_s": 1.915,
+            "frame_120fps": 229.8,
+            "value": 0.07579876395747866
+          },
+          "peak_step_yaw_rate_away_from_contact_deg_s": {
+            "tick": 2298,
+            "time_s": 1.915,
+            "frame_120fps": 229.8,
+            "value": 0.07579876395747866
+          },
+          "negative_forward_speed_ticks": 0,
+          "wheel_reverse_steps_by_corner": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wheel_load_range_n": [
+            2195.144324221,
+            5590.962169227
+          ]
+        }
+      },
+      "center_distance_min_m": {
+        "tick": 2079,
+        "time_s": 1.7325,
+        "frame_120fps": 207.9,
+        "value": 3.5373600519265485
+      },
+      "signed_gap_min_m": {
+        "tick": 2163,
+        "time_s": 1.8025,
+        "frame_120fps": 216.3,
+        "value": 0.40492046390730657,
+        "witness_world_xy_m": [
+          44.88662419172219,
+          0.6518914955825053
+        ]
+      },
+      "near_or_overlapping_by_geometry": null,
+      "penetration_beyond_tolerance": null,
+      "longitudinal_order_A_minus_B": {
+        "dx_start_m": 2.4,
+        "dx_end_m": 3.227651120999994,
+        "dx_range_m": [
+          2.4,
+          3.227651120999994
+        ],
+        "first_A_ahead": {
+          "tick": 0,
+          "time_s": 0.0,
+          "frame_120fps": 0.0
+        },
+        "first_B_ahead": null,
+        "first_A_rear_ahead_of_B_front": null,
+        "changes_after_center_deadband": {
+          "A_to_B": [],
+          "B_to_A": []
+        }
+      },
+      "lateral_order_A_minus_B": {
+        "dy_start_m": 3.45,
+        "dy_end_m": 5.730224351,
+        "dy_range_m": [
+          2.102615981,
+          5.964340277
+        ],
+        "first_center_lateral_gap_below_body_width": null,
+        "A_rear_clear_of_B_front_at_close_lateral_gap_m": null,
+        "A_first_lateral_motion_beyond_5cm": {
+          "tick": 988,
+          "time_s": 0.823333333,
+          "frame_120fps": 98.8
+        },
+        "B_first_lateral_motion_beyond_5cm": {
+          "tick": 1767,
+          "time_s": 1.4725,
+          "frame_120fps": 176.7
+        },
+        "first_B_left_of_A": null
+      }
+    },
+    "5": {
+      "tracks": {
+        "A": {
+          "sha256": "41e197430be6979cca60087762efec9fe07dafe5d465bf7c4643aa76e4988ed1",
+          "rows": 4801,
+          "start_xy_m": [
+            3.75,
+            3.5
+          ],
+          "end_xy_m": [
+            103.803498692,
+            3.238485607
+          ],
+          "path_length_m": 100.12027393463268,
+          "speed_kmh": {
+            "start": 87.3,
+            "end": 92.95395649651768,
+            "min": 87.2989672032,
+            "peak": {
+              "tick": 4800,
+              "time_s": 4.0,
+              "frame_120fps": 480.0,
+              "value": 92.95395649651768
+            }
+          },
+          "yaw_deg": {
+            "peak": {
+              "tick": 1834,
+              "time_s": 1.528333333,
+              "frame_120fps": 183.4,
+              "value": -7.513277557810968
+            },
+            "end": 1.835156258534081
+          },
+          "yaw_rate_deg_s": {
+            "peak": {
+              "tick": 2243,
+              "time_s": 1.869166667,
+              "frame_120fps": 224.3,
+              "value": 29.006369968389485
+            },
+            "end": 0.01756447957597149
+          },
+          "slip_deg": {
+            "peak": {
+              "tick": 1799,
+              "time_s": 1.499166667,
+              "frame_120fps": 179.9,
+              "value": 2.332867594571955
+            },
+            "end": -0.006732489637634512
+          },
+          "peak_abs_steer_deg": {
+            "tick": 2161,
+            "time_s": 1.800833333,
+            "frame_120fps": 216.1,
+            "value": 3.5498298632882417
+          },
+          "peak_step_position_m": {
+            "tick": 4800,
+            "time_s": 4.0,
+            "frame_120fps": 480.0,
+            "value": 0.021516990080308093
+          },
+          "peak_step_yaw_deg": {
+            "tick": 2243,
+            "time_s": 1.869166667,
+            "frame_120fps": 224.3,
+            "value": 0.02416655765770496
+          },
+          "peak_position_residual_mm": {
+            "tick": 2244,
+            "time_s": 1.87,
+            "frame_120fps": 224.4,
+            "value": 0.12973065470211603
+          },
+          "peak_position_residual_away_from_contact_mm": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 1.882249993367946e-05
+          },
+          "peak_yaw_residual_deg": {
+            "tick": 2244,
+            "time_s": 1.87,
+            "frame_120fps": 224.4,
+            "value": 0.006193732159312837
+          },
+          "peak_yaw_residual_away_from_contact_deg": {
+            "tick": 2248,
+            "time_s": 1.873333333,
+            "frame_120fps": 224.8,
+            "value": 1.426115825314334e-06
+          },
+          "peak_step_world_velocity_m_s": {
+            "tick": 2244,
+            "time_s": 1.87,
+            "frame_120fps": 224.4,
+            "value": 0.7451824104797573
+          },
+          "peak_step_world_velocity_away_from_contact_m_s": {
+            "tick": 2241,
+            "time_s": 1.8675,
+            "frame_120fps": 224.1,
+            "value": 0.005684435797684043
+          },
+          "peak_step_yaw_rate_deg_s": {
+            "tick": 2244,
+            "time_s": 1.87,
+            "frame_120fps": 224.4,
+            "value": 35.31701341140432
+          },
+          "peak_step_yaw_rate_away_from_contact_deg_s": {
+            "tick": 2248,
+            "time_s": 1.873333333,
+            "frame_120fps": 224.8,
+            "value": 0.20467524943606544
+          },
+          "negative_forward_speed_ticks": 0,
+          "wheel_reverse_steps_by_corner": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wheel_load_range_n": [
+            2129.866380379,
+            5656.937473757
+          ]
+        },
+        "B": {
+          "sha256": "99ee1713010c62b33f885d2846a403d66df72ad754b9c21958711a1d8904f83e",
+          "rows": 4801,
+          "start_xy_m": [
+            0.0,
+            0.0
+          ],
+          "end_xy_m": [
+            99.707884067,
+            -1.397067675
+          ],
+          "path_length_m": 99.74006458913541,
+          "speed_kmh": {
+            "start": 86.4,
+            "end": 93.14810836022275,
+            "min": 86.3992323288,
+            "peak": {
+              "tick": 4800,
+              "time_s": 4.0,
+              "frame_120fps": 480.0,
+              "value": 93.14810836022275
+            }
+          },
+          "yaw_deg": {
+            "peak": {
+              "tick": 2243,
+              "time_s": 1.869166667,
+              "frame_120fps": 224.3,
+              "value": 2.5478688877291833
+            },
+            "end": -2.2016603432327533
+          },
+          "yaw_rate_deg_s": {
+            "peak": {
+              "tick": 2244,
+              "time_s": 1.87,
+              "frame_120fps": 224.4,
+              "value": -43.85592186261523
+            },
+            "end": -0.004863609539747506
+          },
+          "slip_deg": {
+            "peak": {
+              "tick": 2244,
+              "time_s": 1.87,
+              "frame_120fps": 224.4,
+              "value": -2.2093315160687585
+            },
+            "end": 0.0018512725347664912
+          },
+          "peak_abs_steer_deg": {
+            "tick": 2546,
+            "time_s": 2.121666667,
+            "frame_120fps": 254.6,
+            "value": 0.8398831328386872
+          },
+          "peak_step_position_m": {
+            "tick": 4800,
+            "time_s": 4.0,
+            "frame_120fps": 480.0,
+            "value": 0.0215618790915183
+          },
+          "peak_step_yaw_deg": {
+            "tick": 2245,
+            "time_s": 1.870833333,
+            "frame_120fps": 224.5,
+            "value": -0.03642235407867137
+          },
+          "peak_position_residual_mm": {
+            "tick": 2244,
+            "time_s": 1.87,
+            "frame_120fps": 224.4,
+            "value": 0.12982241194709235
+          },
+          "peak_position_residual_away_from_contact_mm": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 2.315458333401743e-05
+          },
+          "peak_yaw_residual_deg": {
+            "tick": 2244,
+            "time_s": 1.87,
+            "frame_120fps": 224.4,
+            "value": 0.008672071296025504
+          },
+          "peak_yaw_residual_away_from_contact_deg": {
+            "tick": 2248,
+            "time_s": 1.873333333,
+            "frame_120fps": 224.8,
+            "value": 1.5275771013841731e-06
+          },
+          "peak_step_world_velocity_m_s": {
+            "tick": 2244,
+            "time_s": 1.87,
+            "frame_120fps": 224.4,
+            "value": 0.7381136368083137
+          },
+          "peak_step_world_velocity_away_from_contact_m_s": {
+            "tick": 2248,
+            "time_s": 1.873333333,
+            "frame_120fps": 224.8,
+            "value": 0.0035202438006529248
+          },
+          "peak_step_yaw_rate_deg_s": {
+            "tick": 2244,
+            "time_s": 1.87,
+            "frame_120fps": 224.4,
+            "value": 49.451757713552844
+          },
+          "peak_step_yaw_rate_away_from_contact_deg_s": {
+            "tick": 2248,
+            "time_s": 1.873333333,
+            "frame_120fps": 224.8,
+            "value": 0.26971684538152263
+          },
+          "negative_forward_speed_ticks": 0,
+          "wheel_reverse_steps_by_corner": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wheel_load_range_n": [
+            2703.98247802,
+            5057.45008099
+          ]
+        }
+      },
+      "center_distance_min_m": {
+        "tick": 2399,
+        "time_s": 1.999166667,
+        "frame_120fps": 239.9,
+        "value": 4.302695029029251
+      },
+      "signed_gap_min_m": {
+        "tick": 2244,
+        "time_s": 1.87,
+        "frame_120fps": 224.4,
+        "value": 0.00026934609836398726,
+        "witness_world_xy_m": [
+          48.038049619150044,
+          1.251068359837491
+        ]
+      },
+      "near_or_overlapping_by_geometry": null,
+      "penetration_beyond_tolerance": null,
+      "longitudinal_order_A_minus_B": {
+        "dx_start_m": 3.75,
+        "dx_end_m": 4.09561462500001,
+        "dx_range_m": [
+          3.75,
+          4.1032629210000096
+        ],
+        "first_A_ahead": {
+          "tick": 0,
+          "time_s": 0.0,
+          "frame_120fps": 0.0
+        },
+        "first_B_ahead": null,
+        "first_A_rear_ahead_of_B_front": null,
+        "changes_after_center_deadband": {
+          "A_to_B": [],
+          "B_to_A": []
+        }
+      },
+      "lateral_order_A_minus_B": {
+        "dy_start_m": 3.5,
+        "dy_end_m": 4.635553282,
+        "dy_range_m": [
+          1.8152125300000002,
+          4.635553282
+        ],
+        "first_center_lateral_gap_below_body_width": {
+          "tick": 2365,
+          "time_s": 1.970833333,
+          "frame_120fps": 236.5
+        },
+        "A_rear_clear_of_B_front_at_close_lateral_gap_m": -0.7356794826867579,
+        "A_first_lateral_motion_beyond_5cm": {
+          "tick": 1326,
+          "time_s": 1.105,
+          "frame_120fps": 132.6
+        },
+        "B_first_lateral_motion_beyond_5cm": {
+          "tick": 1878,
+          "time_s": 1.565,
+          "frame_120fps": 187.8
+        },
+        "first_B_left_of_A": null
+      }
+    },
+    "6": {
+      "tracks": {
+        "A": {
+          "sha256": "41e197430be6979cca60087762efec9fe07dafe5d465bf7c4643aa76e4988ed1",
+          "rows": 4801,
+          "start_xy_m": [
+            3.75,
+            3.5
+          ],
+          "end_xy_m": [
+            103.803498692,
+            3.238485607
+          ],
+          "path_length_m": 100.12027393463268,
+          "speed_kmh": {
+            "start": 87.3,
+            "end": 92.95395649651768,
+            "min": 87.2989672032,
+            "peak": {
+              "tick": 4800,
+              "time_s": 4.0,
+              "frame_120fps": 480.0,
+              "value": 92.95395649651768
+            }
+          },
+          "yaw_deg": {
+            "peak": {
+              "tick": 1834,
+              "time_s": 1.528333333,
+              "frame_120fps": 183.4,
+              "value": -7.513277557810968
+            },
+            "end": 1.835156258534081
+          },
+          "yaw_rate_deg_s": {
+            "peak": {
+              "tick": 2243,
+              "time_s": 1.869166667,
+              "frame_120fps": 224.3,
+              "value": 29.006369968389485
+            },
+            "end": 0.01756447957597149
+          },
+          "slip_deg": {
+            "peak": {
+              "tick": 1799,
+              "time_s": 1.499166667,
+              "frame_120fps": 179.9,
+              "value": 2.332867594571955
+            },
+            "end": -0.006732489637634512
+          },
+          "peak_abs_steer_deg": {
+            "tick": 2161,
+            "time_s": 1.800833333,
+            "frame_120fps": 216.1,
+            "value": 3.5498298632882417
+          },
+          "peak_step_position_m": {
+            "tick": 4800,
+            "time_s": 4.0,
+            "frame_120fps": 480.0,
+            "value": 0.021516990080308093
+          },
+          "peak_step_yaw_deg": {
+            "tick": 2243,
+            "time_s": 1.869166667,
+            "frame_120fps": 224.3,
+            "value": 0.02416655765770496
+          },
+          "peak_position_residual_mm": {
+            "tick": 2244,
+            "time_s": 1.87,
+            "frame_120fps": 224.4,
+            "value": 0.12973065470211603
+          },
+          "peak_position_residual_away_from_contact_mm": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 1.882249993367946e-05
+          },
+          "peak_yaw_residual_deg": {
+            "tick": 2244,
+            "time_s": 1.87,
+            "frame_120fps": 224.4,
+            "value": 0.006193732159312837
+          },
+          "peak_yaw_residual_away_from_contact_deg": {
+            "tick": 2248,
+            "time_s": 1.873333333,
+            "frame_120fps": 224.8,
+            "value": 1.426115825314334e-06
+          },
+          "peak_step_world_velocity_m_s": {
+            "tick": 2244,
+            "time_s": 1.87,
+            "frame_120fps": 224.4,
+            "value": 0.7451824104797573
+          },
+          "peak_step_world_velocity_away_from_contact_m_s": {
+            "tick": 2241,
+            "time_s": 1.8675,
+            "frame_120fps": 224.1,
+            "value": 0.005684435797684043
+          },
+          "peak_step_yaw_rate_deg_s": {
+            "tick": 2244,
+            "time_s": 1.87,
+            "frame_120fps": 224.4,
+            "value": 35.31701341140432
+          },
+          "peak_step_yaw_rate_away_from_contact_deg_s": {
+            "tick": 2248,
+            "time_s": 1.873333333,
+            "frame_120fps": 224.8,
+            "value": 0.20467524943606544
+          },
+          "negative_forward_speed_ticks": 0,
+          "wheel_reverse_steps_by_corner": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wheel_load_range_n": [
+            2129.866380379,
+            5656.937473757
+          ]
+        },
+        "B": {
+          "sha256": "99ee1713010c62b33f885d2846a403d66df72ad754b9c21958711a1d8904f83e",
+          "rows": 4801,
+          "start_xy_m": [
+            0.0,
+            0.0
+          ],
+          "end_xy_m": [
+            99.707884067,
+            -1.397067675
+          ],
+          "path_length_m": 99.74006458913541,
+          "speed_kmh": {
+            "start": 86.4,
+            "end": 93.14810836022275,
+            "min": 86.3992323288,
+            "peak": {
+              "tick": 4800,
+              "time_s": 4.0,
+              "frame_120fps": 480.0,
+              "value": 93.14810836022275
+            }
+          },
+          "yaw_deg": {
+            "peak": {
+              "tick": 2243,
+              "time_s": 1.869166667,
+              "frame_120fps": 224.3,
+              "value": 2.5478688877291833
+            },
+            "end": -2.2016603432327533
+          },
+          "yaw_rate_deg_s": {
+            "peak": {
+              "tick": 2244,
+              "time_s": 1.87,
+              "frame_120fps": 224.4,
+              "value": -43.85592186261523
+            },
+            "end": -0.004863609539747506
+          },
+          "slip_deg": {
+            "peak": {
+              "tick": 2244,
+              "time_s": 1.87,
+              "frame_120fps": 224.4,
+              "value": -2.2093315160687585
+            },
+            "end": 0.0018512725347664912
+          },
+          "peak_abs_steer_deg": {
+            "tick": 2546,
+            "time_s": 2.121666667,
+            "frame_120fps": 254.6,
+            "value": 0.8398831328386872
+          },
+          "peak_step_position_m": {
+            "tick": 4800,
+            "time_s": 4.0,
+            "frame_120fps": 480.0,
+            "value": 0.0215618790915183
+          },
+          "peak_step_yaw_deg": {
+            "tick": 2245,
+            "time_s": 1.870833333,
+            "frame_120fps": 224.5,
+            "value": -0.03642235407867137
+          },
+          "peak_position_residual_mm": {
+            "tick": 2244,
+            "time_s": 1.87,
+            "frame_120fps": 224.4,
+            "value": 0.12982241194709235
+          },
+          "peak_position_residual_away_from_contact_mm": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 2.315458333401743e-05
+          },
+          "peak_yaw_residual_deg": {
+            "tick": 2244,
+            "time_s": 1.87,
+            "frame_120fps": 224.4,
+            "value": 0.008672071296025504
+          },
+          "peak_yaw_residual_away_from_contact_deg": {
+            "tick": 2248,
+            "time_s": 1.873333333,
+            "frame_120fps": 224.8,
+            "value": 1.5275771013841731e-06
+          },
+          "peak_step_world_velocity_m_s": {
+            "tick": 2244,
+            "time_s": 1.87,
+            "frame_120fps": 224.4,
+            "value": 0.7381136368083137
+          },
+          "peak_step_world_velocity_away_from_contact_m_s": {
+            "tick": 2248,
+            "time_s": 1.873333333,
+            "frame_120fps": 224.8,
+            "value": 0.0035202438006529248
+          },
+          "peak_step_yaw_rate_deg_s": {
+            "tick": 2244,
+            "time_s": 1.87,
+            "frame_120fps": 224.4,
+            "value": 49.451757713552844
+          },
+          "peak_step_yaw_rate_away_from_contact_deg_s": {
+            "tick": 2248,
+            "time_s": 1.873333333,
+            "frame_120fps": 224.8,
+            "value": 0.26971684538152263
+          },
+          "negative_forward_speed_ticks": 0,
+          "wheel_reverse_steps_by_corner": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wheel_load_range_n": [
+            2703.98247802,
+            5057.45008099
+          ]
+        }
+      },
+      "center_distance_min_m": {
+        "tick": 2399,
+        "time_s": 1.999166667,
+        "frame_120fps": 239.9,
+        "value": 4.302695029029251
+      },
+      "signed_gap_min_m": {
+        "tick": 2244,
+        "time_s": 1.87,
+        "frame_120fps": 224.4,
+        "value": 0.00026934609836398726,
+        "witness_world_xy_m": [
+          48.038049619150044,
+          1.251068359837491
+        ]
+      },
+      "near_or_overlapping_by_geometry": null,
+      "penetration_beyond_tolerance": null,
+      "longitudinal_order_A_minus_B": {
+        "dx_start_m": 3.75,
+        "dx_end_m": 4.09561462500001,
+        "dx_range_m": [
+          3.75,
+          4.1032629210000096
+        ],
+        "first_A_ahead": {
+          "tick": 0,
+          "time_s": 0.0,
+          "frame_120fps": 0.0
+        },
+        "first_B_ahead": null,
+        "first_A_rear_ahead_of_B_front": null,
+        "changes_after_center_deadband": {
+          "A_to_B": [],
+          "B_to_A": []
+        }
+      },
+      "lateral_order_A_minus_B": {
+        "dy_start_m": 3.5,
+        "dy_end_m": 4.635553282,
+        "dy_range_m": [
+          1.8152125300000002,
+          4.635553282
+        ],
+        "first_center_lateral_gap_below_body_width": {
+          "tick": 2365,
+          "time_s": 1.970833333,
+          "frame_120fps": 236.5
+        },
+        "A_rear_clear_of_B_front_at_close_lateral_gap_m": -0.7356794826867579,
+        "A_first_lateral_motion_beyond_5cm": {
+          "tick": 1326,
+          "time_s": 1.105,
+          "frame_120fps": 132.6
+        },
+        "B_first_lateral_motion_beyond_5cm": {
+          "tick": 1878,
+          "time_s": 1.565,
+          "frame_120fps": 187.8
+        },
+        "first_B_left_of_A": null
+      }
+    },
+    "6-off": {
+      "tracks": {
+        "A": {
+          "sha256": "97287a513fc7af146f2f098ee364563bea303724477b7b5ef572fa4e4058c855",
+          "rows": 4801,
+          "start_xy_m": [
+            3.75,
+            3.5
+          ],
+          "end_xy_m": [
+            101.695073245,
+            11.346674421
+          ],
+          "path_length_m": 99.04313054913312,
+          "speed_kmh": {
+            "start": 87.3,
+            "end": 90.85375440673539,
+            "min": 87.2989672032,
+            "peak": {
+              "tick": 4800,
+              "time_s": 4.0,
+              "frame_120fps": 480.0,
+              "value": 90.85375440673539
+            }
+          },
+          "yaw_deg": {
+            "peak": {
+              "tick": 4800,
+              "time_s": 4.0,
+              "frame_120fps": 480.0,
+              "value": 14.960544132382896
+            },
+            "end": 14.960544132382896
+          },
+          "yaw_rate_deg_s": {
+            "peak": {
+              "tick": 2285,
+              "time_s": 1.904166667,
+              "frame_120fps": 228.5,
+              "value": 29.28502300731854
+            },
+            "end": 0.14790195013636237
+          },
+          "slip_deg": {
+            "peak": {
+              "tick": 2644,
+              "time_s": 2.203333333,
+              "frame_120fps": 264.4,
+              "value": -4.644937984288066
+            },
+            "end": -0.0569777251390065
+          },
+          "peak_abs_steer_deg": {
+            "tick": 2161,
+            "time_s": 1.800833333,
+            "frame_120fps": 216.1,
+            "value": 3.5498298632882417
+          },
+          "peak_step_position_m": {
+            "tick": 4800,
+            "time_s": 4.0,
+            "frame_120fps": 480.0,
+            "value": 0.021030829356070646
+          },
+          "peak_step_yaw_deg": {
+            "tick": 2286,
+            "time_s": 1.905,
+            "frame_120fps": 228.6,
+            "value": 0.02440422055112521
+          },
+          "peak_position_residual_mm": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 1.882249993367946e-05
+          },
+          "peak_position_residual_away_from_contact_mm": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 1.882249993367946e-05
+          },
+          "peak_yaw_residual_deg": {
+            "tick": 1715,
+            "time_s": 1.429166667,
+            "frame_120fps": 171.5,
+            "value": 2.8733833365351235e-07
+          },
+          "peak_yaw_residual_away_from_contact_deg": {
+            "tick": 1715,
+            "time_s": 1.429166667,
+            "frame_120fps": 171.5,
+            "value": 2.8733833365351235e-07
+          },
+          "peak_step_world_velocity_m_s": {
+            "tick": 2651,
+            "time_s": 2.209166667,
+            "frame_120fps": 265.1,
+            "value": 0.006467281073085394
+          },
+          "peak_step_world_velocity_away_from_contact_m_s": {
+            "tick": 2651,
+            "time_s": 2.209166667,
+            "frame_120fps": 265.1,
+            "value": 0.006467281073085394
+          },
+          "peak_step_yaw_rate_deg_s": {
+            "tick": 1819,
+            "time_s": 1.515833333,
+            "frame_120fps": 181.9,
+            "value": 0.14963010543803618
+          },
+          "peak_step_yaw_rate_away_from_contact_deg_s": {
+            "tick": 1819,
+            "time_s": 1.515833333,
+            "frame_120fps": 181.9,
+            "value": 0.14963010543803618
+          },
+          "negative_forward_speed_ticks": 0,
+          "wheel_reverse_steps_by_corner": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wheel_load_range_n": [
+            1709.483074718,
+            6092.046336082
+          ]
+        },
+        "B": {
+          "sha256": "edf689b8b449fda70a26b8612767d7241049578343362256724ea4dac6fd9983",
+          "rows": 4801,
+          "start_xy_m": [
+            0.0,
+            0.0
+          ],
+          "end_xy_m": [
+            99.819873093,
+            6.410188679
+          ],
+          "path_length_m": 100.20404076067044,
+          "speed_kmh": {
+            "start": 86.4,
+            "end": 93.89964256492237,
+            "min": 86.3992323288,
+            "peak": {
+              "tick": 4800,
+              "time_s": 4.0,
+              "frame_120fps": 480.0,
+              "value": 93.89964256492237
+            }
+          },
+          "yaw_deg": {
+            "peak": {
+              "tick": 4800,
+              "time_s": 4.0,
+              "frame_120fps": 480.0,
+              "value": 8.11906898587066
+            },
+            "end": 8.11906898587066
+          },
+          "yaw_rate_deg_s": {
+            "peak": {
+              "tick": 2631,
+              "time_s": 2.1925,
+              "frame_120fps": 263.1,
+              "value": 8.7757426184763
+            },
+            "end": 0.05064196334244856
+          },
+          "slip_deg": {
+            "peak": {
+              "tick": 2818,
+              "time_s": 2.348333333,
+              "frame_120fps": 281.8,
+              "value": -1.1920161806537608
+            },
+            "end": -0.019241346568731485
+          },
+          "peak_abs_steer_deg": {
+            "tick": 2546,
+            "time_s": 2.121666667,
+            "frame_120fps": 254.6,
+            "value": 0.8398831328386872
+          },
+          "peak_step_position_m": {
+            "tick": 4800,
+            "time_s": 4.0,
+            "frame_120fps": 480.0,
+            "value": 0.02173584875807589
+          },
+          "peak_step_yaw_deg": {
+            "tick": 2632,
+            "time_s": 2.193333333,
+            "frame_120fps": 263.2,
+            "value": 0.0073131187054915605
+          },
+          "peak_position_residual_mm": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 2.315458333401743e-05
+          },
+          "peak_position_residual_away_from_contact_mm": {
+            "tick": 1,
+            "time_s": 0.000833333,
+            "frame_120fps": 0.1,
+            "value": 2.315458333401743e-05
+          },
+          "peak_yaw_residual_deg": {
+            "tick": 2708,
+            "time_s": 2.256666667,
+            "frame_120fps": 270.8,
+            "value": 8.317437259565067e-08
+          },
+          "peak_yaw_residual_away_from_contact_deg": {
+            "tick": 2708,
+            "time_s": 2.256666667,
+            "frame_120fps": 270.8,
+            "value": 8.317437259565067e-08
+          },
+          "peak_step_world_velocity_m_s": {
+            "tick": 2634,
+            "time_s": 2.195,
+            "frame_120fps": 263.4,
+            "value": 0.002683029066008846
+          },
+          "peak_step_world_velocity_away_from_contact_m_s": {
+            "tick": 2634,
+            "time_s": 2.195,
+            "frame_120fps": 263.4,
+            "value": 0.002683029066008846
+          },
+          "peak_step_yaw_rate_deg_s": {
+            "tick": 2817,
+            "time_s": 2.3475,
+            "frame_120fps": 281.7,
+            "value": 0.020626595216268556
+          },
+          "peak_step_yaw_rate_away_from_contact_deg_s": {
+            "tick": 2817,
+            "time_s": 2.3475,
+            "frame_120fps": 281.7,
+            "value": 0.020626595216268556
+          },
+          "negative_forward_speed_ticks": 0,
+          "wheel_reverse_steps_by_corner": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "wheel_load_range_n": [
+            2669.388093286,
+            5096.684323064
+          ]
+        }
+      },
+      "center_distance_min_m": {
+        "tick": 3336,
+        "time_s": 2.78,
+        "frame_120fps": 333.6,
+        "value": 3.880407767387637
+      },
+      "signed_gap_min_m": {
+        "tick": 3181,
+        "time_s": 2.650833333,
+        "frame_120fps": 318.1,
+        "value": -0.8533206263247188,
+        "witness_world_xy_m": [
+          67.35988126254685,
+          2.677984477385313
+        ]
+      },
+      "near_or_overlapping_by_geometry": {
+        "first": {
+          "tick": 2244,
+          "time_s": 1.87,
+          "frame_120fps": 224.4
+        },
+        "last": {
+          "tick": 3718,
+          "time_s": 3.098333333,
+          "frame_120fps": 371.8
+        },
+        "ticks": 1475,
+        "runs": 1
+      },
+      "penetration_beyond_tolerance": {
+        "first": {
+          "tick": 2244,
+          "time_s": 1.87,
+          "frame_120fps": 224.4
+        },
+        "last": {
+          "tick": 3718,
+          "time_s": 3.098333333,
+          "frame_120fps": 371.8
+        },
+        "ticks": 1475,
+        "runs": 1
+      },
+      "longitudinal_order_A_minus_B": {
+        "dx_start_m": 3.75,
+        "dx_end_m": 1.875200152000005,
+        "dx_range_m": [
+          1.875200152000005,
+          3.9383997099999988
+        ],
+        "first_A_ahead": {
+          "tick": 0,
+          "time_s": 0.0,
+          "frame_120fps": 0.0
+        },
+        "first_B_ahead": null,
+        "first_A_rear_ahead_of_B_front": null,
+        "changes_after_center_deadband": {
+          "A_to_B": [],
+          "B_to_A": []
+        }
+      },
+      "lateral_order_A_minus_B": {
+        "dy_start_m": 3.5,
+        "dy_end_m": 4.9364857419999995,
+        "dy_range_m": [
+          1.428334393,
+          4.9364857419999995
+        ],
+        "first_center_lateral_gap_below_body_width": {
+          "tick": 2285,
+          "time_s": 1.904166667,
+          "frame_120fps": 228.5
+        },
+        "A_rear_clear_of_B_front_at_close_lateral_gap_m": -0.782519537100415,
+        "A_first_lateral_motion_beyond_5cm": {
+          "tick": 1326,
+          "time_s": 1.105,
+          "frame_120fps": 132.6
+        },
+        "B_first_lateral_motion_beyond_5cm": {
+          "tick": 1878,
+          "time_s": 1.565,
+          "frame_120fps": 187.8
+        },
+        "first_B_left_of_A": null
+      },
+      "at_geometry_onset": {
+        "minus_100ms": {
+          "tick": 2124,
+          "time_s": 1.77,
+          "frame_120fps": 212.4,
+          "A": {
+            "yaw_deg": -3.736692657014603,
+            "yaw_rate_deg_s": 25.76580994595403,
+            "speed_kmh": 89.41180755803362,
+            "vx_body_m_s": 24.834785026,
+            "vy_body_m_s": -0.30134446,
+            "slip_deg": -0.6951909762876755,
+            "steer_deg": 3.5495909971834516
+          },
+          "B": {
+            "yaw_deg": 2.0395383254663777,
+            "yaw_rate_deg_s": 4.851428457023024,
+            "speed_kmh": 89.82104982908514,
+            "vx_body_m_s": 24.949135252,
+            "vy_body_m_s": -0.240212531,
+            "slip_deg": -0.5516319028593765,
+            "steer_deg": 0.45867454469421853
+          },
+          "signed_gap_m": 0.33379179102759987,
+          "visual_witness_world_xy_m": [
+            45.570079591048646,
+            1.3233504045516817
+          ]
+        },
+        "pre_tick": {
+          "tick": 2243,
+          "time_s": 1.869166667,
+          "frame_120fps": 224.3,
+          "A": {
+            "yaw_deg": -0.9956122021185522,
+            "yaw_rate_deg_s": 29.006369968389485,
+            "speed_kmh": 89.43752587400395,
+            "vx_body_m_s": 24.827882966,
+            "vy_body_m_s": -0.887974439,
+            "slip_deg": -2.048322492310368,
+            "steer_deg": 3.273154789259534
+          },
+          "B": {
+            "yaw_deg": 2.5478688877291833,
+            "yaw_rate_deg_s": 5.595835850937616,
+            "speed_kmh": 90.00244577948699,
+            "vx_body_m_s": 24.999273079,
+            "vy_body_m_s": -0.265170026,
+            "slip_deg": -0.6077198139702679,
+            "steer_deg": 0.6986544221422134
+          },
+          "signed_gap_m": 0.0018966412803623212,
+          "visual_witness_world_xy_m": [
+            48.01725330301409,
+            1.2516257599392469
+          ]
+        },
+        "onset": {
+          "tick": 2244,
+          "time_s": 1.87,
+          "frame_120fps": 224.4,
+          "A": {
+            "yaw_deg": -0.9714348155585194,
+            "yaw_rate_deg_s": 29.019215796747872,
+            "speed_kmh": 89.43746562126813,
+            "vx_body_m_s": 24.827695007,
+            "vy_body_m_s": -0.892748679,
+            "slip_deg": -2.059341523004104,
+            "steer_deg": 3.2649220732928583
+          },
+          "B": {
+            "yaw_deg": 2.5525367748861143,
+            "yaw_rate_deg_s": 5.607177894266907,
+            "speed_kmh": 90.00394830047352,
+            "vx_body_m_s": 24.999688293,
+            "vy_body_m_s": -0.265375135,
+            "slip_deg": -0.6081797493907387,
+            "steer_deg": 0.7011113224635139
+          },
+          "signed_gap_m": -0.0007723456752944391,
+          "visual_witness_world_xy_m": [
+            48.03789362580013,
+            1.2511795600640518
+          ]
+        },
+        "plus_1_tick": {
+          "tick": 2245,
+          "time_s": 1.870833333,
+          "frame_120fps": 224.5,
+          "A": {
+            "yaw_deg": -0.9472468292792765,
+            "yaw_rate_deg_s": 29.031769072856076,
+            "speed_kmh": 89.43740185075828,
+            "vx_body_m_s": 24.827505236,
+            "vy_body_m_s": -0.89752056,
+            "slip_deg": -2.0703552822208353,
+            "steer_deg": 3.2565669735411427
+          },
+          "B": {
+            "yaw_deg": 2.5572141731424445,
+            "yaw_rate_deg_s": 5.6185897811514245,
+            "speed_kmh": 90.00545041977112,
+            "vx_body_m_s": 25.000103382,
+            "vy_body_m_s": -0.265581355,
+            "slip_deg": -0.6086422184247188,
+            "steer_deg": 0.7035540707272747
+          },
+          "signed_gap_m": -0.003438948550788412,
+          "visual_witness_world_xy_m": [
+            48.058535200249146,
+            1.2507363997053673
+          ]
+        },
+        "plus_100ms": {
+          "tick": 2364,
+          "time_s": 1.97,
+          "frame_120fps": 236.4,
+          "A": {
+            "yaw_deg": 1.9324189955254116,
+            "yaw_rate_deg_s": 28.301533904595605,
+            "speed_kmh": 89.4126724584402,
+            "vx_body_m_s": 24.795316841,
+            "vy_body_m_s": -1.435810775,
+            "slip_deg": -3.314098878239568,
+            "steer_deg": 1.649229563253405
+          },
+          "B": {
+            "yaw_deg": 3.1879437611225443,
+            "yaw_rate_deg_s": 7.077128562353421,
+            "speed_kmh": 90.1817946707657,
+            "vx_body_m_s": 25.048642421,
+            "vy_body_m_s": -0.304940893,
+            "slip_deg": -0.6974814369352531,
+            "steer_deg": 0.8312488880491837
+          },
+          "signed_gap_m": -0.3010373097005628,
+          "visual_witness_world_xy_m": [
+            50.52343167636478,
+            1.2221089498497055
+          ]
+        },
+        "plus_250ms": {
+          "tick": 2544,
+          "time_s": 2.12,
+          "frame_120fps": 254.4,
+          "A": {
+            "yaw_deg": 5.685399295669536,
+            "yaw_rate_deg_s": 21.342461978125957,
+            "speed_kmh": 89.33808551921494,
+            "vx_body_m_s": 24.739646589,
+            "vy_body_m_s": -1.946904302,
+            "slip_deg": -4.499659094236468,
+            "steer_deg": 0.05086043214973194
+          },
+          "B": {
+            "yaw_deg": 4.366142199984601,
+            "yaw_rate_deg_s": 8.470892459463593,
+            "speed_kmh": 90.44026233294461,
+            "vx_body_m_s": 25.119051423,
+            "vy_body_m_s": -0.403690875,
+            "slip_deg": -0.9207271389961638,
+            "steer_deg": 0.8398795232045779
+          },
+          "signed_gap_m": -0.6603129465117816,
+          "visual_witness_world_xy_m": [
+            54.04079772077688,
+            1.2640675952584048
+          ]
+        },
+        "plus_500ms": {
+          "tick": 2844,
+          "time_s": 2.37,
+          "frame_120fps": 284.4,
+          "A": {
+            "yaw_deg": 9.846271458730946,
+            "yaw_rate_deg_s": 12.735445575441611,
+            "speed_kmh": 89.16164647436652,
+            "vx_body_m_s": 24.699765419,
+            "vy_body_m_s": -1.825382289,
+            "slip_deg": -4.226636018994425,
+            "steer_deg": 4.022163721818379e-05
+          },
+          "B": {
+            "yaw_deg": 6.372886082835296,
+            "yaw_rate_deg_s": 5.955192172550471,
+            "speed_kmh": 90.86017211030287,
+            "vx_body_m_s": 25.233516169,
+            "vy_body_m_s": -0.52305579,
+            "slip_deg": -1.1874919779047295,
+            "steer_deg": 0.04597373241084066
+          },
+          "signed_gap_m": -0.7379113897019516,
+          "visual_witness_world_xy_m": [
+            60.364079973708044,
+            1.9178870313551233
+          ]
+        },
+        "end": {
+          "tick": 4800,
+          "time_s": 4.0,
+          "frame_120fps": 480.0,
+          "A": {
+            "yaw_deg": 14.960544132382896,
+            "yaw_rate_deg_s": 0.14790195013636237,
+            "speed_kmh": 90.85375440673539,
+            "vx_body_m_s": 25.237141523,
+            "vy_body_m_s": -0.025097056,
+            "slip_deg": -0.0569777251390065,
+            "steer_deg": 0.0
+          },
+          "B": {
+            "yaw_deg": 8.11906898587066,
+            "yaw_rate_deg_s": 0.05064196334244856,
+            "speed_kmh": 93.89964256492237,
+            "vx_body_m_s": 26.083232575,
+            "vy_body_m_s": -0.008759398,
+            "slip_deg": -0.019241346568731485,
+            "steer_deg": 0.0
+          },
+          "signed_gap_m": 2.539462920337681,
+          "visual_witness_world_xy_m": [
+            100.2415677789124,
+            8.692351163014937
+          ]
+        }
+      }
+    }
+  },
+  "stages_5_and_6_byte_identical": {
+    "A": true,
+    "B": true
+  },
+  "stage_6_contact_evidence": {
+    "first_csv_response": {
+      "tick": 2244,
+      "time_s": 1.87,
+      "frame_120fps": 224.4
+    },
+    "logged_impact_count_by_stage": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 1,
+      "6": 1,
+      "6-off": 0
+    },
+    "pre_tick": {
+      "tick": 2243,
+      "time_s": 1.869166667,
+      "frame_120fps": 224.3
+    },
+    "bracket_signed_gap_m": {
+      "on": [
+        0.0018966412803623212,
+        0.00026934609836398726
+      ],
+      "off": [
+        0.0018966412803623212,
+        -0.0007723456752944391
+      ]
+    },
+    "off_pose_zero_gap_interpolation": {
+      "time_s": 1.8697588568925858,
+      "world_xy_m": [
+        48.031920785848705,
+        1.2513086924127381
+      ],
+      "frame_120fps": 224.3710628271103
+    },
+    "log_first_impact_crosscheck": {
+      "time_s": 1.8697588602701825,
+      "world_xy_m": [
+        48.03192085438788,
+        1.251308364840806
+      ],
+      "time_difference_us": 0.0033775966468141405,
+      "point_difference_m": 3.346654879503613e-07,
+      "logged_yaw_rate_step_deg_s": [
+        -35.39355802951891,
+        -49.54644358872131
+      ]
+    }
+  },
+  "stage_6_on_minus_off": {
+    "A": {
+      "exact_csv_prefix_match_through_pre_tick": true,
+      "first_difference_over_5e-8_any_column": {
+        "tick": 2244,
+        "time_s": 1.87,
+        "frame_120fps": 224.4
+      },
+      "first_position_difference_over_1mm": {
+        "tick": 2246,
+        "time_s": 1.871666667,
+        "frame_120fps": 224.6
+      },
+      "first_yaw_difference_over_0p01deg": {
+        "tick": 2245,
+        "time_s": 1.870833333,
+        "frame_120fps": 224.5
+      },
+      "first_speed_difference_over_0p01kmh": {
+        "tick": 2244,
+        "time_s": 1.87,
+        "frame_120fps": 224.4
+      },
+      "peak_on_minus_off": {
+        "position_m": {
+          "tick": 4800,
+          "time_s": 4.0,
+          "frame_120fps": 480.0,
+          "value": 8.377838844775656
+        },
+        "yaw_deg": {
+          "tick": 4800,
+          "time_s": 4.0,
+          "frame_120fps": 480.0,
+          "value": -13.125387873848815
+        },
+        "yaw_rate_deg_s": {
+          "tick": 2244,
+          "time_s": 1.87,
+          "frame_120fps": 224.4,
+          "value": -35.32985923976271
+        },
+        "speed_kmh": {
+          "tick": 3959,
+          "time_s": 3.299166667,
+          "frame_120fps": 395.9,
+          "value": 2.114701139574359
+        },
+        "steer_deg": {
+          "tick": 2246,
+          "time_s": 1.871666667,
+          "frame_120fps": 224.6,
+          "value": 1.718873388463424e-07
+        }
+      },
+      "on_minus_off_at_times": {
+        "end": {
+          "tick": 4800,
+          "time_s": 4.0,
+          "frame_120fps": 480.0,
+          "position_m": 8.377838844775656,
+          "yaw_deg": -13.125387873848815,
+          "yaw_rate_deg_s": -0.13033747056039088,
+          "speed_kmh": 2.100202089782293,
+          "steer_deg": 0.0,
+          "on": {
+            "yaw_deg": 1.835156258534081,
+            "yaw_rate_deg_s": 0.01756447957597149,
+            "speed_kmh": 92.95395649651768,
+            "vx_body_m_s": 25.820543293,
+            "vy_body_m_s": -0.00303402,
+            "slip_deg": -0.006732489637634512,
+            "steer_deg": 0.0
+          },
+          "off": {
+            "yaw_deg": 14.960544132382896,
+            "yaw_rate_deg_s": 0.14790195013636237,
+            "speed_kmh": 90.85375440673539,
+            "vx_body_m_s": 25.237141523,
+            "vy_body_m_s": -0.025097056,
+            "slip_deg": -0.0569777251390065,
+            "steer_deg": 0.0
+          }
+        },
+        "minus_100ms": {
+          "tick": 2124,
+          "time_s": 1.77,
+          "frame_120fps": 212.4,
+          "position_m": 0.0,
+          "yaw_deg": 0.0,
+          "yaw_rate_deg_s": 0.0,
+          "speed_kmh": 0.0,
+          "steer_deg": 0.0,
+          "on": {
+            "yaw_deg": -3.736692657014603,
+            "yaw_rate_deg_s": 25.76580994595403,
+            "speed_kmh": 89.41180755803362,
+            "vx_body_m_s": 24.834785026,
+            "vy_body_m_s": -0.30134446,
+            "slip_deg": -0.6951909762876755,
+            "steer_deg": 3.5495909971834516
+          },
+          "off": {
+            "yaw_deg": -3.736692657014603,
+            "yaw_rate_deg_s": 25.76580994595403,
+            "speed_kmh": 89.41180755803362,
+            "vx_body_m_s": 24.834785026,
+            "vy_body_m_s": -0.30134446,
+            "slip_deg": -0.6951909762876755,
+            "steer_deg": 3.5495909971834516
+          }
+        },
+        "pre_tick": {
+          "tick": 2243,
+          "time_s": 1.869166667,
+          "frame_120fps": 224.3,
+          "position_m": 0.0,
+          "yaw_deg": 0.0,
+          "yaw_rate_deg_s": 0.0,
+          "speed_kmh": 0.0,
+          "steer_deg": 0.0,
+          "on": {
+            "yaw_deg": -0.9956122021185522,
+            "yaw_rate_deg_s": 29.006369968389485,
+            "speed_kmh": 89.43752587400395,
+            "vx_body_m_s": 24.827882966,
+            "vy_body_m_s": -0.887974439,
+            "slip_deg": -2.048322492310368,
+            "steer_deg": 3.273154789259534
+          },
+          "off": {
+            "yaw_deg": -0.9956122021185522,
+            "yaw_rate_deg_s": 29.006369968389485,
+            "speed_kmh": 89.43752587400395,
+            "vx_body_m_s": 24.827882966,
+            "vy_body_m_s": -0.887974439,
+            "slip_deg": -2.048322492310368,
+            "steer_deg": 3.273154789259534
+          }
+        },
+        "response_tick": {
+          "tick": 2244,
+          "time_s": 1.87,
+          "frame_120fps": 224.4,
+          "position_m": 0.0001784650467083013,
+          "yaw_deg": -0.00852710168181386,
+          "yaw_rate_deg_s": -35.32985923976271,
+          "speed_kmh": 0.7103137979629637,
+          "steer_deg": 1.7188733844877305e-07,
+          "on": {
+            "yaw_deg": -0.9799619172403333,
+            "yaw_rate_deg_s": -6.3106434430148335,
+            "speed_kmh": 90.14777941923109,
+            "vx_body_m_s": 25.04039863,
+            "vy_body_m_s": -0.180592009,
+            "slip_deg": -0.41321149440386623,
+            "steer_deg": 3.264922245180197
+          },
+          "off": {
+            "yaw_deg": -0.9714348155585194,
+            "yaw_rate_deg_s": 29.019215796747872,
+            "speed_kmh": 89.43746562126813,
+            "vx_body_m_s": 24.827695007,
+            "vy_body_m_s": -0.892748679,
+            "slip_deg": -2.059341523004104,
+            "steer_deg": 3.2649220732928583
+          }
+        },
+        "plus_1_tick": {
+          "tick": 2245,
+          "time_s": 1.870833333,
+          "frame_120fps": 224.5,
+          "position_m": 0.0007936340010586008,
+          "yaw_deg": -0.03787743769518544,
+          "yaw_rate_deg_s": -35.115383661832496,
+          "speed_kmh": 0.7086519646894501,
+          "steer_deg": 1.7188733844877305e-07,
+          "on": {
+            "yaw_deg": -0.985124266974462,
+            "yaw_rate_deg_s": -6.083614588976417,
+            "speed_kmh": 90.14605381544773,
+            "vx_body_m_s": 25.039955636,
+            "vy_body_m_s": -0.175479137,
+            "slip_deg": -0.4015202543062642,
+            "steer_deg": 3.2565671454284812
+          },
+          "off": {
+            "yaw_deg": -0.9472468292792765,
+            "yaw_rate_deg_s": 29.031769072856076,
+            "speed_kmh": 89.43740185075828,
+            "vx_body_m_s": 24.827505236,
+            "vy_body_m_s": -0.89752056,
+            "slip_deg": -2.0703552822208353,
+            "steer_deg": 3.2565669735411427
+          }
+        },
+        "plus_100ms": {
+          "tick": 2364,
+          "time_s": 1.97,
+          "frame_120fps": 236.4,
+          "position_m": 0.054672491924723045,
+          "yaw_deg": -2.714745423871114,
+          "yaw_rate_deg_s": -20.881299249614823,
+          "speed_kmh": 0.8045550925012037,
+          "steer_deg": 0.0,
+          "on": {
+            "yaw_deg": -0.7823264283457022,
+            "yaw_rate_deg_s": 7.420234654980777,
+            "speed_kmh": 90.2172275509414,
+            "vx_body_m_s": 25.060340922,
+            "vy_body_m_s": -0.001796218,
+            "slip_deg": -0.0041067162904732035,
+            "steer_deg": 1.649229563253405
+          },
+          "off": {
+            "yaw_deg": 1.9324189955254116,
+            "yaw_rate_deg_s": 28.301533904595605,
+            "speed_kmh": 89.4126724584402,
+            "vx_body_m_s": 24.795316841,
+            "vy_body_m_s": -1.435810775,
+            "slip_deg": -3.314098878239568,
+            "steer_deg": 1.649229563253405
+          }
+        },
+        "plus_250ms": {
+          "tick": 2544,
+          "time_s": 2.12,
+          "frame_120fps": 254.4,
+          "position_m": 0.0650681111221188,
+          "yaw_deg": -5.318356458756103,
+          "yaw_rate_deg_s": -15.495198724880975,
+          "speed_kmh": 1.0775123337549204,
+          "steer_deg": 0.0,
+          "on": {
+            "yaw_deg": 0.36704283691343376,
+            "yaw_rate_deg_s": 5.847263253244985,
+            "speed_kmh": 90.41559785296985,
+            "vx_body_m_s": 25.113792275,
+            "vy_body_m_s": -0.288023007,
+            "slip_deg": -0.6570803424349514,
+            "steer_deg": 0.05086043214973194
+          },
+          "off": {
+            "yaw_deg": 5.685399295669536,
+            "yaw_rate_deg_s": 21.342461978125957,
+            "speed_kmh": 89.33808551921494,
+            "vx_body_m_s": 24.739646589,
+            "vy_body_m_s": -1.946904302,
+            "slip_deg": -4.499659094236468,
+            "steer_deg": 0.05086043214973194
+          }
+        },
+        "plus_500ms": {
+          "tick": 2844,
+          "time_s": 2.37,
+          "frame_120fps": 284.4,
+          "position_m": 0.3661610781731508,
+          "yaw_deg": -8.624467608504224,
+          "yaw_rate_deg_s": -10.808719946934856,
+          "speed_kmh": 1.5816495561532946,
+          "steer_deg": 0.0,
+          "on": {
+            "yaw_deg": 1.2218038502267239,
+            "yaw_rate_deg_s": 1.9267256285067555,
+            "speed_kmh": 90.74329603051982,
+            "vx_body_m_s": 25.205160778,
+            "vy_body_m_s": -0.257014509,
+            "slip_deg": -0.5842190977813722,
+            "steer_deg": 4.022163721818379e-05
+          },
+          "off": {
+            "yaw_deg": 9.846271458730946,
+            "yaw_rate_deg_s": 12.735445575441611,
+            "speed_kmh": 89.16164647436652,
+            "vx_body_m_s": 24.699765419,
+            "vy_body_m_s": -1.825382289,
+            "slip_deg": -4.226636018994425,
+            "steer_deg": 4.022163721818379e-05
+          }
+        }
+      }
+    },
+    "B": {
+      "exact_csv_prefix_match_through_pre_tick": true,
+      "first_difference_over_5e-8_any_column": {
+        "tick": 2244,
+        "time_s": 1.87,
+        "frame_120fps": 224.4
+      },
+      "first_position_difference_over_1mm": {
+        "tick": 2246,
+        "time_s": 1.871666667,
+        "frame_120fps": 224.6
+      },
+      "first_yaw_difference_over_0p01deg": {
+        "tick": 2244,
+        "time_s": 1.87,
+        "frame_120fps": 224.4
+      },
+      "first_speed_difference_over_0p01kmh": {
+        "tick": 2244,
+        "time_s": 1.87,
+        "frame_120fps": 224.4
+      },
+      "peak_on_minus_off": {
+        "position_m": {
+          "tick": 4800,
+          "time_s": 4.0,
+          "frame_120fps": 480.0,
+          "value": 7.808059510468513
+        },
+        "yaw_deg": {
+          "tick": 4800,
+          "time_s": 4.0,
+          "frame_120fps": 480.0,
+          "value": -10.320729329103415
+        },
+        "yaw_rate_deg_s": {
+          "tick": 2244,
+          "time_s": 1.87,
+          "frame_120fps": 224.4,
+          "value": -49.46309975688214
+        },
+        "speed_kmh": {
+          "tick": 2244,
+          "time_s": 1.87,
+          "frame_120fps": 224.4,
+          "value": -0.8587050977049714
+        },
+        "steer_deg": {
+          "tick": 2245,
+          "time_s": 1.870833333,
+          "frame_120fps": 224.5,
+          "value": -5.7295779582316687e-08
+        }
+      },
+      "on_minus_off_at_times": {
+        "end": {
+          "tick": 4800,
+          "time_s": 4.0,
+          "frame_120fps": 480.0,
+          "position_m": 7.808059510468513,
+          "yaw_deg": -10.320729329103415,
+          "yaw_rate_deg_s": -0.05550557288219606,
+          "speed_kmh": -0.7515342046996238,
+          "steer_deg": 0.0,
+          "on": {
+            "yaw_deg": -2.2016603432327533,
+            "yaw_rate_deg_s": -0.004863609539747506,
+            "speed_kmh": 93.14810836022275,
+            "vx_body_m_s": 25.874474531,
+            "vy_body_m_s": 0.000836025,
+            "slip_deg": 0.0018512725347664912,
+            "steer_deg": 0.0
+          },
+          "off": {
+            "yaw_deg": 8.11906898587066,
+            "yaw_rate_deg_s": 0.05064196334244856,
+            "speed_kmh": 93.89964256492237,
+            "vx_body_m_s": 26.083232575,
+            "vy_body_m_s": -0.008759398,
+            "slip_deg": -0.019241346568731485,
+            "steer_deg": 0.0
+          }
+        },
+        "minus_100ms": {
+          "tick": 2124,
+          "time_s": 1.77,
+          "frame_120fps": 212.4,
+          "position_m": 0.0,
+          "yaw_deg": 0.0,
+          "yaw_rate_deg_s": 0.0,
+          "speed_kmh": 0.0,
+          "steer_deg": 0.0,
+          "on": {
+            "yaw_deg": 2.0395383254663777,
+            "yaw_rate_deg_s": 4.851428457023024,
+            "speed_kmh": 89.82104982908514,
+            "vx_body_m_s": 24.949135252,
+            "vy_body_m_s": -0.240212531,
+            "slip_deg": -0.5516319028593765,
+            "steer_deg": 0.45867454469421853
+          },
+          "off": {
+            "yaw_deg": 2.0395383254663777,
+            "yaw_rate_deg_s": 4.851428457023024,
+            "speed_kmh": 89.82104982908514,
+            "vx_body_m_s": 24.949135252,
+            "vy_body_m_s": -0.240212531,
+            "slip_deg": -0.5516319028593765,
+            "steer_deg": 0.45867454469421853
+          }
+        },
+        "pre_tick": {
+          "tick": 2243,
+          "time_s": 1.869166667,
+          "frame_120fps": 224.3,
+          "position_m": 0.0,
+          "yaw_deg": 0.0,
+          "yaw_rate_deg_s": 0.0,
+          "speed_kmh": 0.0,
+          "steer_deg": 0.0,
+          "on": {
+            "yaw_deg": 2.5478688877291833,
+            "yaw_rate_deg_s": 5.595835850937616,
+            "speed_kmh": 90.00244577948699,
+            "vx_body_m_s": 24.999273079,
+            "vy_body_m_s": -0.265170026,
+            "slip_deg": -0.6077198139702679,
+            "steer_deg": 0.6986544221422134
+          },
+          "off": {
+            "yaw_deg": 2.5478688877291833,
+            "yaw_rate_deg_s": 5.595835850937616,
+            "speed_kmh": 90.00244577948699,
+            "vx_body_m_s": 24.999273079,
+            "vy_body_m_s": -0.265170026,
+            "slip_deg": -0.6077198139702679,
+            "steer_deg": 0.6986544221422134
+          }
+        },
+        "response_tick": {
+          "tick": 2244,
+          "time_s": 1.87,
+          "frame_120fps": 224.4,
+          "position_m": 0.00017850302237211422,
+          "yaw_deg": -0.011937518365770993,
+          "yaw_rate_deg_s": -49.46309975688214,
+          "speed_kmh": -0.8587050977049714,
+          "steer_deg": -5.729577948292435e-08,
+          "on": {
+            "yaw_deg": 2.540599256520343,
+            "yaw_rate_deg_s": -43.85592186261523,
+            "speed_kmh": 89.14524320276855,
+            "vx_body_m_s": 24.744160329,
+            "vy_body_m_s": -0.954610703,
+            "slip_deg": -2.2093315160687585,
+            "steer_deg": 0.7011112651677345
+          },
+          "off": {
+            "yaw_deg": 2.5525367748861143,
+            "yaw_rate_deg_s": 5.607177894266907,
+            "speed_kmh": 90.00394830047352,
+            "vx_body_m_s": 24.999688293,
+            "vy_body_m_s": -0.265375135,
+            "slip_deg": -0.6081797493907387,
+            "steer_deg": 0.7011113224635139
+          }
+        },
+        "plus_1_tick": {
+          "tick": 2245,
+          "time_s": 1.870833333,
+          "frame_120fps": 224.5,
+          "position_m": 0.0007943963975615048,
+          "yaw_deg": -0.05303727070077253,
+          "yaw_rate_deg_s": -49.18101057546412,
+          "speed_kmh": -0.8551177008526508,
+          "steer_deg": -5.7295779582316687e-08,
+          "on": {
+            "yaw_deg": 2.504176902441672,
+            "yaw_rate_deg_s": -43.56242079431269,
+            "speed_kmh": 89.15033271891846,
+            "vx_body_m_s": 24.746303714,
+            "vy_body_m_s": -0.935533461,
+            "slip_deg": -2.1650346274812593,
+            "steer_deg": 0.7035540134314952
+          },
+          "off": {
+            "yaw_deg": 2.5572141731424445,
+            "yaw_rate_deg_s": 5.6185897811514245,
+            "speed_kmh": 90.00545041977112,
+            "vx_body_m_s": 25.000103382,
+            "vy_body_m_s": -0.265581355,
+            "slip_deg": -0.6086422184247188,
+            "steer_deg": 0.7035540707272747
+          }
+        },
+        "plus_100ms": {
+          "tick": 2364,
+          "time_s": 1.97,
+          "frame_120fps": 236.4,
+          "position_m": 0.07490469346025747,
+          "yaw_deg": -3.7429846503376116,
+          "yaw_rate_deg_s": -27.102032723023246,
+          "speed_kmh": -0.8360159621769526,
+          "steer_deg": 0.0,
+          "on": {
+            "yaw_deg": -0.5550408892150668,
+            "yaw_rate_deg_s": -20.024904160669823,
+            "speed_kmh": 89.34577870858874,
+            "vx_body_m_s": 24.813223354,
+            "vy_body_m_s": 0.500564756,
+            "slip_deg": 1.1556885552228948,
+            "steer_deg": 0.8312488880491837
+          },
+          "off": {
+            "yaw_deg": 3.1879437611225443,
+            "yaw_rate_deg_s": 7.077128562353421,
+            "speed_kmh": 90.1817946707657,
+            "vx_body_m_s": 25.048642421,
+            "vy_body_m_s": -0.304940893,
+            "slip_deg": -0.6974814369352531,
+            "steer_deg": 0.8312488880491837
+          }
+        },
+        "plus_250ms": {
+          "tick": 2544,
+          "time_s": 2.12,
+          "frame_120fps": 254.4,
+          "position_m": 0.2610955051907842,
+          "yaw_deg": -6.531423504747996,
+          "yaw_rate_deg_s": -12.687736468460878,
+          "speed_kmh": -0.8469553464446647,
+          "steer_deg": 0.0,
+          "on": {
+            "yaw_deg": -2.165281304763394,
+            "yaw_rate_deg_s": -4.216844008997284,
+            "speed_kmh": 89.59330698649994,
+            "vx_body_m_s": 24.875069742,
+            "vy_body_m_s": 0.771461949,
+            "slip_deg": 1.776370914666347,
+            "steer_deg": 0.8398795232045779
+          },
+          "off": {
+            "yaw_deg": 4.366142199984601,
+            "yaw_rate_deg_s": 8.470892459463593,
+            "speed_kmh": 90.44026233294461,
+            "vx_body_m_s": 25.119051423,
+            "vy_body_m_s": -0.403690875,
+            "slip_deg": -0.9207271389961638,
+            "steer_deg": 0.8398795232045779
+          }
+        },
+        "plus_500ms": {
+          "tick": 2844,
+          "time_s": 2.37,
+          "frame_120fps": 284.4,
+          "position_m": 0.8578182009627091,
+          "yaw_deg": -8.558777939996695,
+          "yaw_rate_deg_s": -5.121958214924277,
+          "speed_kmh": -0.8199553869751739,
+          "steer_deg": 0.0,
+          "on": {
+            "yaw_deg": -2.185891857161399,
+            "yaw_rate_deg_s": 0.8332339576261939,
+            "speed_kmh": 90.04021672332769,
+            "vx_body_m_s": 25.010085792,
+            "vy_body_m_s": 0.233021623,
+            "slip_deg": 0.5338154108399287,
+            "steer_deg": 0.04597373241084066
+          },
+          "off": {
+            "yaw_deg": 6.372886082835296,
+            "yaw_rate_deg_s": 5.955192172550471,
+            "speed_kmh": 90.86017211030287,
+            "vx_body_m_s": 25.233516169,
+            "vy_body_m_s": -0.52305579,
+            "slip_deg": -1.1874919779047295,
+            "steer_deg": 0.04597373241084066
+          }
+        }
+      }
+    }
+  },
+  "elapsed_s": 0.117,
+  "numpy_version": "2.5.5"
+}

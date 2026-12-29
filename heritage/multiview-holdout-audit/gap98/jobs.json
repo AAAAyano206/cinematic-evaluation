@@ -1,0 +1,86 @@
+[
+  {
+    "job": "gap98v0",
+    "node": "a",
+    "gpu": 7,
+    "exit": 0,
+    "seconds": 20
+  },
+  {
+    "job": "gap98v1",
+    "node": "a",
+    "gpu": 6,
+    "exit": 0,
+    "seconds": 12
+  },
+  {
+    "job": "gap98v2",
+    "node": "a",
+    "gpu": 7,
+    "exit": 0,
+    "seconds": 12
+  },
+  {
+    "job": "gap98v3",
+    "node": "b",
+    "gpu": 7,
+    "exit": 0,
+    "seconds": 10
+  },
+  {
+    "job": "gap98v4",
+    "node": "b",
+    "gpu": 5,
+    "exit": 0,
+    "seconds": 14
+  },
+  {
+    "job": "gap98v5",
+    "node": "b",
+    "gpu": 6,
+    "exit": 0,
+    "seconds": 14
+  },
+  {
+    "job": "gap98bv0",
+    "node": "a",
+    "gpu": 2,
+    "exit": 0,
+    "seconds": 21
+  },
+  {
+    "job": "gap98bv1",
+    "node": "a",
+    "gpu": 6,
+    "exit": 0,
+    "seconds": 21
+  },
+  {
+    "job": "gap98bv2",
+    "node": "a",
+    "gpu": 7,
+    "exit": 0,
+    "seconds": 21
+  },
+  {
+    "job": "gap98bv3",
+    "node": "b",
+    "gpu": 7,
+    "exit": 0,
+    "seconds": 15
+  },
+  {
+    "job": "gap98bv4",
+    "node": "b",
+    "gpu": 5,
+    "exit": 0,
+    "seconds": 16
+  },
+  {
+    "job": "gap98bv5",
+    "node": "b",
+    "gpu": 6,
+    "exit": 0,
+    "seconds": 16
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "seed": 110602,
+  "deck": [
+    [
+      "wheel",
+      "reference",
+      "joint",
+      "optics"
+    ],
+    [
+      "joint",
+      "wheel",
+      "reference",
+      "optics"
+    ],
+    [
+      "optics",
+      "joint",
+      "wheel",
+      "reference"
+    ],
+    [
+      "optics",
+      "wheel",
+      "joint",
+      "reference"
+    ],
+    [
+      "optics",
+      "reference",
+      "joint",
+      "wheel"
+    ],
+    [
+      "optics",
+      "reference",
+      "wheel",
+      "joint"
+    ]
+  ]
+}
