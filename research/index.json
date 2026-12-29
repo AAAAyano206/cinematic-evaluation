@@ -67,6 +67,13 @@
       "limitation": "轮辋净空成立，柔性胎面与路面仍重叠 44.72 毫米。",
       "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/evidence/contact-geometry.json",
       "release": false
+    },
+    "coupled_pressure": {
+      "report": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled",
+      "experiment": "加入柔性胎面与顶框独立否决，核查原速慢放、媒体哈希和回执前缀",
+      "limitation": "物理单项不能覆盖画面退回。",
+      "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/evidence/summary.json",
+      "release": false
     }
   }
 ]

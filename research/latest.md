@@ -17,3 +17,5 @@
 [四秒轮端与顶载 · Field](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled)　独立检验三档刚性轮辋穿入和载荷变化。历史数值闸门不足，渐进胎壁仍失稳。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/evidence/combined.json)。P1 退回，跨模板待验证。
 
 [四秒轮端与顶载 · Load](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled)　把两车八轮柔性胎面和顶框节点的净空单独复测。轮辋净空成立，柔性胎面与路面仍重叠 44.72 毫米。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/evidence/contact-geometry.json)。P1 退回，跨模板待验证。
+
+[四秒轮端与顶载 · Pressure](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled)　加入柔性胎面与顶框独立否决，核查原速慢放、媒体哈希和回执前缀。物理单项不能覆盖画面退回。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/evidence/summary.json)。P1 退回，跨模板待验证。
