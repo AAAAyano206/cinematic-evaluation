@@ -1,0 +1,24 @@
+{
+  "kind": "EvaluationReport",
+  "version": "1.0.0",
+  "id": "state-comparison",
+  "policy": "cpu-previs-v1",
+  "status": "fail",
+  "metrics": {
+    "mean_position_error_m": 0.55,
+    "max_position_error_m": 1.1,
+    "mean_orientation_error_deg": 0.0,
+    "max_orientation_error_deg": 0.0,
+    "reference_final_roll_deg": 0.0,
+    "candidate_final_roll_deg": 0.0
+  },
+  "issues": [
+    {
+      "code": "pose-divergence",
+      "stage": "world-model",
+      "first_frame": 1,
+      "detail": "position 1.100 m; orientation 0.00 deg"
+    }
+  ],
+  "visual_acceptance": "not-reviewed"
+}

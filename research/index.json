@@ -1,0 +1,18 @@
+[
+  {
+    "date": "2026-12-29",
+    "timezone": "Asia/Shanghai",
+    "engine": "cinematic-evaluation",
+    "goal": "解码、检查帧序和成对慢放，CPU 演示触发一次构图返工。",
+    "limitations": "帧数与可解码性不能判定接触和摄影真实感。",
+    "next": "新盲片加入接触点、阴影和驾驶舱的逐帧否决项。",
+    "source": {
+      "video-continuity-audit": "a3d89c9d22d3c8c137c5f85a21415f0fdf19ed9b",
+      "multiview-holdout-audit": "56d65b66657fd6e3a9d729fd2154d2afb44955e2"
+    },
+    "media": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-refit/shot",
+    "film_sha256": "af996991719919b53877d19893ce9d3bf59dddb5035d86bcb402a470e975e463",
+    "stage": "P1",
+    "passed": false
+  }
+]

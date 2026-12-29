@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cinematic-evaluation"
+version = "0.1.0"
+description = "Independent vehicle previs checks"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "LicenseRef-Project-Rights"
+license-files = ["LICENSE"]
+dependencies = ['numpy>=1.26,<3']
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+cev = "cinematic_evaluation.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

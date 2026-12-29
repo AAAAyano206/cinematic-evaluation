@@ -1,0 +1,55 @@
+# 电影独立评价引擎
+
+**定位机械状态、画面时钟和构图缺陷。** [五引擎四秒预演与实跑记录](https://github.com/AAAAyano206/epic-scene-replication/tree/main/contracts) · [宽机位画面](https://github.com/AAAAyano206/epic-scene-replication/blob/main/contracts/evidence/wide/preview.mp4)
+
+## 架构
+
+```mermaid
+flowchart LR
+    A["解码视频、投影回执与独立参考"] --> B["固定阈值"] --> C["EvaluationReport 与帧定位"]
+```
+
+## 安装与快速开始
+
+Python 3.10+、NumPy。视频评价及其集成测试需要系统 FFmpeg 和 FFprobe。
+
+```bash
+python -m pip install ".[test]"
+cev examples/input.json --out output
+python -m pytest -q
+python examples/reproduce.py --out output
+```
+
+独立样例比较两组姿态，返回首个越界帧。SDK 也直接解码 MP4，检查帧数、尺寸、帧率、亮度突变、冻结区间和覆盖回执。 [输入示例](examples/input.json) · [实际输出示例](examples/output.json)
+
+## Python SDK
+
+`evaluate(video, coverage, expected, instance_id, reference=None, candidate=None)` 和 `compare_states(reference, candidate, instance_id)`。 输入输出字段及坐标轴遵循[主仓协议](https://github.com/AAAAyano206/epic-scene-replication/tree/main/contracts)。命令执行失败时返回退出码 2，评价结果中的 fail 是实验结论，仍会写出报告。
+
+## 技术边界
+
+主车投影点入画阈值为 90%。跨帧亮度差大于 32 标记疑似切镜，连续四次低于 0.05 标记冻结。姿态对比使用 1 m、25° 两个门槛，末态以滚角绝对值超过 150° 判倒扣。报告的自动门禁独立于人工接受。身份、重影、遮挡真值和实拍多视角留出均待接入。
+
+## 来源与研究迁移
+
+沿用原仓逐帧亮度差思路，改用独立 FFmpeg 灰度解码，并新增几何、时间及姿态对照。 历史由项目归档入口管理。 [可追溯来源](docs/sources.md) · [许可证状态](LICENSE)
+
+## 同工程仓库
+
+[项目主仓](https://github.com/AAAAyano206/epic-scene-replication) · [车辆动力学](https://github.com/AAAAyano206/cinematic-vehicle-dynamics) · [神经渲染](https://github.com/AAAAyano206/cinematic-neural-rendering) · [制作](https://github.com/AAAAyano206/cinematic-production-engine) · [世界模型](https://github.com/AAAAyano206/cinematic-world-model) · [评价](https://github.com/AAAAyano206/cinematic-evaluation)
+
+## 研究交接 · 2026-12-29
+[日报](research/2026/12/29) · [知识库](knowledge) · [接力计划](roadmap) · [验收基准](baselines) · [同刻视频、慢放与消融](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-refit/shot)
+
+解码、检查帧序和成对慢放，CPU 演示触发一次构图返工。帧数与可解码性不能判定接触和摄影真实感。 [五引擎集成验证](https://github.com/AAAAyano206/epic-scene-replication/tree/main/contracts)。下图来自主仓实跑的对照镜头，独立 CPU 示例的能力见上文。
+
+![四秒抽帧](research/2026/12/29/eight.jpg)
+
+### 保留原提交的研究来源
+
+- [video-continuity-audit](heritage/video-continuity-audit) · a3d89c9d22d3c8c137c5f85a21415f0fdf19ed9b
+- [multiview-holdout-audit](heritage/multiview-holdout-audit) · 56d65b66657fd6e3a9d729fd2154d2afb44955e2
+
+旧脚本按当时环境保存，不随 SDK 执行。原路径和失效引用用[跨仓映射](https://github.com/AAAAyano206/epic-scene-replication/tree/main/docs/refit/migration)查找。原文件许可没有改变。
+
+[epic-scene-replication](https://github.com/AAAAyano206/epic-scene-replication) · [cinematic-neural-rendering](https://github.com/AAAAyano206/cinematic-neural-rendering) · [cinematic-production-engine](https://github.com/AAAAyano206/cinematic-production-engine) · [cinematic-vehicle-dynamics](https://github.com/AAAAyano206/cinematic-vehicle-dynamics) · [cinematic-world-model](https://github.com/AAAAyano206/cinematic-world-model)
