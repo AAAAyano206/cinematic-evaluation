@@ -73,5 +73,11 @@
     "limitation": "物理单项不能覆盖画面退回。",
     "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/evidence/summary.json",
     "release": false
+  },
+  "recursion": {
+    "report": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-recursion",
+    "local": "research/2026/12/29/recursion",
+    "result": "逐题检查亲代关系、样本数、错误重算、最差题及命中退步、固定回归和共同祖先移植对照。任一半组失败就退回。",
+    "release": false
   }
 }
