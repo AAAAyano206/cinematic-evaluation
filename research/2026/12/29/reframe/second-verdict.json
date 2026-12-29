@@ -1,0 +1,1118 @@
+{
+  "schema": "reframe-readonly-regression-v1",
+  "decision": "reject",
+  "grants_release": false,
+  "thresholds": {
+    "carrier_from_nominal_m": 0.21,
+    "carrier_step_m": 0.1,
+    "secondary_top_axis_tilt_deg": 12.0,
+    "stable_net_progress_m": 17.088894118352364
+  },
+  "auditor_sha256": "b97c4eda7f55755f19ec540f9a9e04ded211bb3aeee96a16a2cf31edcf625dcb",
+  "inherited_audit_sha256": "a55ed3b6b14b527f48f8b2c299e804f93eeffa9de10ee17e1b95225f550e7f3b",
+  "spring_replay_sha256": "9835f7bf500401040b85144c8633ba95f9df1019c747ab45b709d454efffcc58",
+  "recorded_config_same": true,
+  "failed": [
+    "prior.hz4800.roof_contact_and_slide",
+    "prior.hz9600.roof_contact_and_slide",
+    "prior.hz19200.roof_contact_and_slide",
+    "prior.4800_vs_9600.loads",
+    "prior.4800_vs_9600.damage",
+    "prior.4800_vs_19200.loads",
+    "prior.4800_vs_19200.damage",
+    "hz4800.both_wheel_center_travel_within_limit",
+    "hz4800.both_wheel_frame_steps_within_limit",
+    "hz4800.roof_inverted_supported_net_progress",
+    "hz9600.both_wheel_center_travel_within_limit",
+    "hz9600.both_wheel_frame_steps_within_limit",
+    "hz9600.roof_inverted_supported_net_progress",
+    "hz19200.both_wheel_center_travel_within_limit",
+    "hz19200.both_wheel_frame_steps_within_limit",
+    "hz19200.roof_inverted_supported_net_progress"
+  ],
+  "inherited": {
+    "schema": "register-dynamics-regression-v1",
+    "decision": "reject",
+    "grants_release": false,
+    "thresholds": {
+      "head_position_m": 0.001,
+      "head_rotation_deg": 0.1,
+      "a_tail_position_m": 0.0096,
+      "b_tail_position_m": 0.033,
+      "tail_rotation_deg": 0.5,
+      "a_all_position_m": 0.0096,
+      "b_all_position_m": 0.033,
+      "all_rotation_deg": 1.0,
+      "a_all_roll_deg": 0.423,
+      "b_all_roll_deg": 1.0,
+      "end_roll_from_inverted_deg": 5.0,
+      "event_window_frames": 2,
+      "continuous_start_frames": 2,
+      "peak_load_relative": 0.15,
+      "sample_load_delta_relative": 0.3,
+      "roof_impulse_relative": 0.1,
+      "cross_roof_set_m": 0.005,
+      "door_change_m": 5e-05,
+      "roof_tail_floor_m": 18.326,
+      "inverted_slide_loss_m": 0.25,
+      "inverted_deg": 175.0
+    },
+    "spring_inverted_suffix_floor_m": 17.088894118352364,
+    "baseline": {
+      "hz": 4800,
+      "motion_sha256": "14f36eee59130b16d28dd830927654f5965df1f5aff00dfaad95b5681d97bac5",
+      "solve_sha256": "a3f70e3cff2192e8ac176d246d034caa19cf4e0f5777ad167d288874255d408d",
+      "events": {
+        "side": 105,
+        "curb": 184,
+        "roof": 309
+      },
+      "frames": 480,
+      "last_pose_s": 3.9916666666666667,
+      "last_window_end_s": 4.0,
+      "head_xyz_m": [
+        23.93157196044922,
+        -3.4270060062408447,
+        -0.0029084288980811834
+      ],
+      "tail_xyz_m": [
+        109.92639923095703,
+        12.966775894165039,
+        0.275526762008667
+      ],
+      "head_roll_deg": 0.28772297276683007,
+      "tail_roll_deg": -181.19859392526686,
+      "tail_roll_travel_deg": -181.4863168980337,
+      "tail_pitch_deg": 0.8251844487374774,
+      "tail_tilt_deg": 178.5448514034566,
+      "load_peaks_n": {
+        "side": {
+          "frame": 111,
+          "value": 13284.0888671875
+        },
+        "curb": {
+          "frame": 184,
+          "value": 206466.546875
+        },
+        "roof": {
+          "frame": 371,
+          "value": 144165.75
+        }
+      },
+      "roof_full_suffix_frame": 361,
+      "roof_full_suffix_s": 0.9916666666666667,
+      "roof_full_suffix_distance_m": 18.32619224961668,
+      "roof_inverted_suffix_frame": 367,
+      "roof_inverted_suffix_distance_m": 17.338894118352364,
+      "roof_supported_s": null,
+      "roof_impulse_ns": 19157.40781617133,
+      "roof_duty_peak_disagreement_frames": null,
+      "roof_impulse_inconsistent_frames": null,
+      "roof_first_set_frame": 371,
+      "roof_max_set_m": 0.02441798523068428,
+      "roof_shrink_frames": [],
+      "roof_growth_without_load_frames": [],
+      "door_first_set_frame": 108,
+      "door_tail_set_m": 0.029962750151753426,
+      "door_shrink_frames": [],
+      "door_growth_without_load_frames": [],
+      "door_post_contact_set_spread_m": 0.0,
+      "support_source": "prior verified spring replay, no duty array in archive"
+    },
+    "runs": [
+      {
+        "hz": 4800,
+        "motion_sha256": "d466388225f11e48ae9f50e3bc205b326c3d1fbafc39c0abbeead4306a2a489f",
+        "solve_sha256": "22dfdd70521af22f6a3c81ec63323cc7d88e7cccc86ab92370115dd9741eaf2b",
+        "events": {
+          "side": 103,
+          "curb": 184,
+          "roof": 322
+        },
+        "frames": 480,
+        "last_pose_s": 3.9916666666666667,
+        "last_window_end_s": 4.0,
+        "head_xyz_m": [
+          23.93157196044922,
+          -3.4270060062408447,
+          -0.0029084293637424707
+        ],
+        "tail_xyz_m": [
+          110.01447296142578,
+          12.021815299987793,
+          0.2851525545120239
+        ],
+        "head_roll_deg": 0.28772294608640364,
+        "tail_roll_deg": -178.35648390973284,
+        "tail_roll_travel_deg": -178.64420685581925,
+        "tail_pitch_deg": -0.07435516019226453,
+        "tail_tilt_deg": 178.3548032602858,
+        "load_peaks_n": {
+          "side": {
+            "frame": 103,
+            "value": 41876.453125
+          },
+          "curb": {
+            "frame": 184,
+            "value": 237733.28125
+          },
+          "roof": {
+            "frame": 479,
+            "value": 56992.453125
+          }
+        },
+        "roof_full_suffix_frame": 355,
+        "roof_full_suffix_s": 1.0416666666666667,
+        "roof_full_suffix_distance_m": 19.392574413129026,
+        "roof_inverted_suffix_frame": 477,
+        "roof_inverted_suffix_distance_m": 0.296649870646029,
+        "roof_supported_s": 1.1539583333333334,
+        "roof_impulse_ns": 9423.713906407756,
+        "roof_duty_peak_disagreement_frames": [],
+        "roof_impulse_inconsistent_frames": [],
+        "roof_first_set_frame": 361,
+        "roof_max_set_m": 0.042811375111341476,
+        "roof_shrink_frames": [],
+        "roof_growth_without_load_frames": [],
+        "door_first_set_frame": 104,
+        "door_tail_set_m": 0.017861412838101387,
+        "door_shrink_frames": [],
+        "door_growth_without_load_frames": [],
+        "door_post_contact_set_spread_m": 0.0,
+        "versus_spring": {
+          "A": {
+            "position_m": {
+              "head": 4.656612873077393e-10,
+              "tail": 0.9491049269853221,
+              "peak": {
+                "frame": 479,
+                "value": 0.9491049269853221
+              }
+            },
+            "rotation_deg": {
+              "head": 0.0,
+              "tail": 31.505067814710852,
+              "peak": {
+                "frame": 391,
+                "value": 40.63321170808909
+              }
+            },
+            "unwrapped_roll_travel_deg": {
+              "head": 0.0,
+              "tail": 2.8421100422144323,
+              "peak": {
+                "frame": 393,
+                "value": 36.145620661576366
+              }
+            }
+          },
+          "B": {
+            "position_m": {
+              "head": 2.3283064365386963e-10,
+              "tail": 10.24148915576,
+              "peak": {
+                "frame": 479,
+                "value": 10.24148915576
+              }
+            },
+            "rotation_deg": {
+              "head": 1.2074182697257333e-06,
+              "tail": 51.70493582417042,
+              "peak": {
+                "frame": 479,
+                "value": 51.70493582417042
+              }
+            },
+            "unwrapped_roll_travel_deg": {
+              "head": 0.0,
+              "tail": 3.2110621069026966,
+              "peak": {
+                "frame": 445,
+                "value": 4.231563018671829
+              }
+            }
+          },
+          "door_set_max_delta_m": {
+            "frame": 107,
+            "value": 0.017491761595010757
+          },
+          "roof_impulse_delta_rel": 0.5080903430759081,
+          "roll_direction_same": true
+        }
+      },
+      {
+        "hz": 9600,
+        "motion_sha256": "857ba5aa2ca355cf4502d979eae0e0b3bf9eaf1b2fa1ce7016713592255fb972",
+        "solve_sha256": "667654e50daca12eaeab2cb99f617d8931c3ce37656e1e967368b0cd69b38878",
+        "events": {
+          "side": 103,
+          "curb": 184,
+          "roof": 322
+        },
+        "frames": 480,
+        "last_pose_s": 3.9916666666666667,
+        "last_window_end_s": 4.0,
+        "head_xyz_m": [
+          23.93157196044922,
+          -3.4270060062408447,
+          -0.0029084293637424707
+        ],
+        "tail_xyz_m": [
+          110.00944519042969,
+          12.021136283874512,
+          0.28367477655410767
+        ],
+        "head_roll_deg": 0.28772294608640364,
+        "tail_roll_deg": -178.6504279308535,
+        "tail_roll_travel_deg": -178.93815087693991,
+        "tail_pitch_deg": 0.0736375234219504,
+        "tail_tilt_deg": 178.6484208303554,
+        "load_peaks_n": {
+          "side": {
+            "frame": 103,
+            "value": 41854.33203125
+          },
+          "curb": {
+            "frame": 184,
+            "value": 237233.328125
+          },
+          "roof": {
+            "frame": 479,
+            "value": 73516.2265625
+          }
+        },
+        "roof_full_suffix_frame": 355,
+        "roof_full_suffix_s": 1.0416666666666667,
+        "roof_full_suffix_distance_m": 19.389320583459227,
+        "roof_inverted_suffix_frame": 477,
+        "roof_inverted_suffix_distance_m": 0.2966425522658096,
+        "roof_supported_s": 1.1542708333333334,
+        "roof_impulse_ns": 9504.110390578386,
+        "roof_duty_peak_disagreement_frames": [],
+        "roof_impulse_inconsistent_frames": [],
+        "roof_first_set_frame": 360,
+        "roof_max_set_m": 0.04248451441526413,
+        "roof_shrink_frames": [],
+        "roof_growth_without_load_frames": [],
+        "door_first_set_frame": 104,
+        "door_tail_set_m": 0.017901115119457245,
+        "door_shrink_frames": [],
+        "door_growth_without_load_frames": [],
+        "door_post_contact_set_spread_m": 0.0,
+        "versus_spring": {
+          "A": {
+            "position_m": {
+              "head": 4.656612873077393e-10,
+              "tail": 0.94931411770614,
+              "peak": {
+                "frame": 479,
+                "value": 0.94931411770614
+              }
+            },
+            "rotation_deg": {
+              "head": 0.0,
+              "tail": 31.465601641334118,
+              "peak": {
+                "frame": 391,
+                "value": 40.72335527809074
+              }
+            },
+            "unwrapped_roll_travel_deg": {
+              "head": 0.0,
+              "tail": 2.5481660210937633,
+              "peak": {
+                "frame": 393,
+                "value": 36.189006023184284
+              }
+            }
+          },
+          "B": {
+            "position_m": {
+              "head": 2.3283064365386963e-10,
+              "tail": 10.237017774000812,
+              "peak": {
+                "frame": 479,
+                "value": 10.237017774000812
+              }
+            },
+            "rotation_deg": {
+              "head": 1.2074182697257333e-06,
+              "tail": 51.62498217382443,
+              "peak": {
+                "frame": 479,
+                "value": 51.62498217382443
+              }
+            },
+            "unwrapped_roll_travel_deg": {
+              "head": 0.0,
+              "tail": 3.2059706277632753,
+              "peak": {
+                "frame": 445,
+                "value": 4.221950381188682
+              }
+            }
+          },
+          "door_set_max_delta_m": {
+            "frame": 107,
+            "value": 0.01753130741417408
+          },
+          "roof_impulse_delta_rel": 0.5038937166355206,
+          "roll_direction_same": true
+        }
+      },
+      {
+        "hz": 19200,
+        "motion_sha256": "9e0024f34e38fe500d2ba68fafad772ae4ee2d3ac2847e105213f2191058dc47",
+        "solve_sha256": "211b07b783eaa0696268592fa9d1724112a61fed10cd3f35866d293bc3ffa0a2",
+        "events": {
+          "side": 103,
+          "curb": 184,
+          "roof": 322
+        },
+        "frames": 480,
+        "last_pose_s": 3.9916666666666667,
+        "last_window_end_s": 4.0,
+        "head_xyz_m": [
+          23.93157196044922,
+          -3.4270060062408447,
+          -0.0029084293637424707
+        ],
+        "tail_xyz_m": [
+          110.00716400146484,
+          12.02136516571045,
+          0.2832435071468353
+        ],
+        "head_roll_deg": 0.28772294608640364,
+        "tail_roll_deg": -178.74846846619988,
+        "tail_roll_travel_deg": -179.03619141228629,
+        "tail_pitch_deg": 0.13048005190187578,
+        "tail_tilt_deg": 178.7416862409465,
+        "load_peaks_n": {
+          "side": {
+            "frame": 103,
+            "value": 41840.76953125
+          },
+          "curb": {
+            "frame": 184,
+            "value": 237482.234375
+          },
+          "roof": {
+            "frame": 479,
+            "value": 78709.6015625
+          }
+        },
+        "roof_full_suffix_frame": 355,
+        "roof_full_suffix_s": 1.0416666666666667,
+        "roof_full_suffix_distance_m": 19.387854286849507,
+        "roof_inverted_suffix_frame": 477,
+        "roof_inverted_suffix_distance_m": 0.2966357349106876,
+        "roof_supported_s": 1.1544791666666667,
+        "roof_impulse_ns": 9538.614716914852,
+        "roof_duty_peak_disagreement_frames": [],
+        "roof_impulse_inconsistent_frames": [],
+        "roof_first_set_frame": 360,
+        "roof_max_set_m": 0.04232814162969589,
+        "roof_shrink_frames": [],
+        "roof_growth_without_load_frames": [],
+        "door_first_set_frame": 104,
+        "door_tail_set_m": 0.01792098954319954,
+        "door_shrink_frames": [],
+        "door_growth_without_load_frames": [],
+        "door_post_contact_set_spread_m": 0.0,
+        "versus_spring": {
+          "A": {
+            "position_m": {
+              "head": 4.656612873077393e-10,
+              "tail": 0.9488856315635438,
+              "peak": {
+                "frame": 479,
+                "value": 0.9488856315635438
+              }
+            },
+            "rotation_deg": {
+              "head": 0.0,
+              "tail": 31.466576447895136,
+              "peak": {
+                "frame": 391,
+                "value": 40.76445206735486
+              }
+            },
+            "unwrapped_roll_travel_deg": {
+              "head": 0.0,
+              "tail": 2.4501254857474004,
+              "peak": {
+                "frame": 393,
+                "value": 36.21072602474493
+              }
+            }
+          },
+          "B": {
+            "position_m": {
+              "head": 2.3283064365386963e-10,
+              "tail": 10.233780685895466,
+              "peak": {
+                "frame": 479,
+                "value": 10.233780685895466
+              }
+            },
+            "rotation_deg": {
+              "head": 1.2074182697257333e-06,
+              "tail": 51.58713710662408,
+              "peak": {
+                "frame": 479,
+                "value": 51.58713710662408
+              }
+            },
+            "unwrapped_roll_travel_deg": {
+              "head": 0.0,
+              "tail": 3.201611686412338,
+              "peak": {
+                "frame": 446,
+                "value": 4.218362824327134
+              }
+            }
+          },
+          "door_set_max_delta_m": {
+            "frame": 107,
+            "value": 0.017551274970173836
+          },
+          "roof_impulse_delta_rel": 0.5020926208574509,
+          "roll_direction_same": true
+        }
+      }
+    ],
+    "cross_frequency": [
+      {
+        "rates_hz": [
+          4800,
+          9600
+        ],
+        "A": {
+          "position_m": {
+            "head": 0.0,
+            "tail": 0.005284256973705978,
+            "peak": {
+              "frame": 305,
+              "value": 0.006319254382577791
+            }
+          },
+          "rotation_deg": {
+            "head": 0.0,
+            "tail": 0.32924405291677544,
+            "peak": {
+              "frame": 477,
+              "value": 0.329335988681303
+            }
+          },
+          "unwrapped_roll_travel_deg": {
+            "head": 0.0,
+            "tail": 0.29394402112066875,
+            "peak": {
+              "frame": 475,
+              "value": 0.29977700267185964
+            }
+          }
+        },
+        "B": {
+          "position_m": {
+            "head": 0.0,
+            "tail": 0.014676135463770614,
+            "peak": {
+              "frame": 479,
+              "value": 0.014676135463770614
+            }
+          },
+          "rotation_deg": {
+            "head": 0.0,
+            "tail": 0.08009290146517804,
+            "peak": {
+              "frame": 479,
+              "value": 0.08009290146517804
+            }
+          },
+          "unwrapped_roll_travel_deg": {
+            "head": 0.0,
+            "tail": 0.00509147913942138,
+            "peak": {
+              "frame": 360,
+              "value": 0.06434635839704388
+            }
+          }
+        },
+        "peak_load_relative_by_event": {
+          "side": 0.00052824659442788,
+          "curb": 0.002103000145252065,
+          "roof": 0.22476362308193654
+        },
+        "sample_peak_load_delta_n": {
+          "side": {
+            "frame": 304,
+            "value": 9356.7568359375
+          },
+          "curb": {
+            "frame": 200,
+            "value": 1971.1484375
+          },
+          "roof": {
+            "frame": 479,
+            "value": 16523.7734375
+          }
+        },
+        "sample_peak_load_delta_relative": {
+          "side": 0.22343718576183738,
+          "curb": 0.008291428222147589,
+          "roof": 0.22476362308193654
+        },
+        "contact_start_spread_frames": {
+          "side": 0,
+          "curb": 0,
+          "roof": 0
+        },
+        "continuous_top_start_delta_frames": 0,
+        "roof_impulse_relative": 0.008459127773844872,
+        "roof_set_max_delta_m": {
+          "frame": 361,
+          "value": 0.0006401923019438982
+        },
+        "door_set_max_delta_m": {
+          "frame": 104,
+          "value": 5.4469797760248184e-05
+        }
+      },
+      {
+        "rates_hz": [
+          4800,
+          19200
+        ],
+        "A": {
+          "position_m": {
+            "head": 0.0,
+            "tail": 0.007567560929438283,
+            "peak": {
+              "frame": 304,
+              "value": 0.009256100974651777
+            }
+          },
+          "rotation_deg": {
+            "head": 0.0,
+            "tail": 0.4422777570093117,
+            "peak": {
+              "frame": 477,
+              "value": 0.442601077803468
+            }
+          },
+          "unwrapped_roll_travel_deg": {
+            "head": 0.0,
+            "tail": 0.3919845564670318,
+            "peak": {
+              "frame": 475,
+              "value": 0.4005359533078877
+            }
+          }
+        },
+        "B": {
+          "position_m": {
+            "head": 0.0,
+            "tail": 0.021831044315896737,
+            "peak": {
+              "frame": 479,
+              "value": 0.021831044315896737
+            }
+          },
+          "rotation_deg": {
+            "head": 0.0,
+            "tail": 0.11799518553756665,
+            "peak": {
+              "frame": 479,
+              "value": 0.11799518553756665
+            }
+          },
+          "unwrapped_roll_travel_deg": {
+            "head": 0.0,
+            "tail": 0.009450420490358893,
+            "peak": {
+              "frame": 360,
+              "value": 0.09279473662038167
+            }
+          }
+        },
+        "peak_load_relative_by_event": {
+          "side": 0.0008521159526926864,
+          "curb": 0.0010560022293891593,
+          "roof": 0.27591485671865995
+        },
+        "sample_peak_load_delta_n": {
+          "side": {
+            "frame": 304,
+            "value": 12622.0673828125
+          },
+          "curb": {
+            "frame": 200,
+            "value": 2937.9140625
+          },
+          "roof": {
+            "frame": 479,
+            "value": 21717.1484375
+          }
+        },
+        "sample_peak_load_delta_relative": {
+          "side": 0.30141204521634135,
+          "curb": 0.012358025965285414,
+          "roof": 0.27591485671865995
+        },
+        "contact_start_spread_frames": {
+          "side": 0,
+          "curb": 0,
+          "roof": 0
+        },
+        "continuous_top_start_delta_frames": 0,
+        "roof_impulse_relative": 0.012045859269621333,
+        "roof_set_max_delta_m": {
+          "frame": 360,
+          "value": 0.0009233573800884187
+        },
+        "door_set_max_delta_m": {
+          "frame": 104,
+          "value": 8.377060294151306e-05
+        }
+      },
+      {
+        "rates_hz": [
+          9600,
+          19200
+        ],
+        "A": {
+          "position_m": {
+            "head": 0.0,
+            "tail": 0.002332853036476163,
+            "peak": {
+              "frame": 340,
+              "value": 0.002964235105649356
+            }
+          },
+          "rotation_deg": {
+            "head": 0.0,
+            "tail": 0.11381183771029936,
+            "peak": {
+              "frame": 477,
+              "value": 0.11396114836595644
+            }
+          },
+          "unwrapped_roll_travel_deg": {
+            "head": 0.0,
+            "tail": 0.09804053534636303,
+            "peak": {
+              "frame": 475,
+              "value": 0.1007589506360281
+            }
+          }
+        },
+        "B": {
+          "position_m": {
+            "head": 0.0,
+            "tail": 0.007214275146031679,
+            "peak": {
+              "frame": 479,
+              "value": 0.007214275146031679
+            }
+          },
+          "rotation_deg": {
+            "head": 0.0,
+            "tail": 0.03793954686484328,
+            "peak": {
+              "frame": 479,
+              "value": 0.03793954686484328
+            }
+          },
+          "unwrapped_roll_travel_deg": {
+            "head": 0.0,
+            "tail": 0.004358941350937512,
+            "peak": {
+              "frame": 360,
+              "value": 0.028448378223337796
+            }
+          }
+        },
+        "peak_load_relative_by_event": {
+          "side": 0.00032404053157206604,
+          "curb": 0.0010481047167804592,
+          "roof": 0.0659814672785017
+        },
+        "sample_peak_load_delta_n": {
+          "side": {
+            "frame": 304,
+            "value": 3265.310546875
+          },
+          "curb": {
+            "frame": 200,
+            "value": 966.765625
+          },
+          "roof": {
+            "frame": 479,
+            "value": 5193.375
+          }
+        },
+        "sample_peak_load_delta_relative": {
+          "side": 0.07801607117841465,
+          "curb": 0.004070896619043148,
+          "roof": 0.0659814672785017
+        },
+        "contact_start_spread_frames": {
+          "side": 0,
+          "curb": 0,
+          "roof": 0
+        },
+        "continuous_top_start_delta_frames": 0,
+        "roof_impulse_relative": 0.0036173309605722253,
+        "roof_set_max_delta_m": {
+          "frame": 360,
+          "value": 0.00033871940104290843
+        },
+        "door_set_max_delta_m": {
+          "frame": 104,
+          "value": 2.9300805181264877e-05
+        }
+      }
+    ],
+    "checks": {
+      "settings_equal_when_recorded": true,
+      "hz4800.events_in_order": true,
+      "hz4800.roof_count_matches_peak_windows": true,
+      "hz4800.roof_contact_and_slide": false,
+      "hz4800.one_roll_and_inverted_end": true,
+      "hz4800.roof_damage_supported": true,
+      "hz4800.door_damage_retained": true,
+      "hz4800.spring_head_retained": true,
+      "hz9600.events_in_order": true,
+      "hz9600.roof_count_matches_peak_windows": true,
+      "hz9600.roof_contact_and_slide": false,
+      "hz9600.one_roll_and_inverted_end": true,
+      "hz9600.roof_damage_supported": true,
+      "hz9600.door_damage_retained": true,
+      "hz9600.spring_head_retained": true,
+      "hz19200.events_in_order": true,
+      "hz19200.roof_count_matches_peak_windows": true,
+      "hz19200.roof_contact_and_slide": false,
+      "hz19200.one_roll_and_inverted_end": true,
+      "hz19200.roof_damage_supported": true,
+      "hz19200.door_damage_retained": true,
+      "hz19200.spring_head_retained": true,
+      "4800_vs_9600.A.motion": true,
+      "4800_vs_9600.B.motion": true,
+      "4800_vs_9600.end_roll_spread": true,
+      "4800_vs_9600.events": true,
+      "4800_vs_9600.loads": false,
+      "4800_vs_9600.damage": false,
+      "4800_vs_19200.A.motion": true,
+      "4800_vs_19200.B.motion": true,
+      "4800_vs_19200.end_roll_spread": true,
+      "4800_vs_19200.events": true,
+      "4800_vs_19200.loads": false,
+      "4800_vs_19200.damage": false,
+      "9600_vs_19200.A.motion": true,
+      "9600_vs_19200.B.motion": true,
+      "9600_vs_19200.end_roll_spread": true,
+      "9600_vs_19200.events": true,
+      "9600_vs_19200.loads": true,
+      "9600_vs_19200.damage": true
+    },
+    "failed": [
+      "hz4800.roof_contact_and_slide",
+      "hz9600.roof_contact_and_slide",
+      "hz19200.roof_contact_and_slide",
+      "4800_vs_9600.loads",
+      "4800_vs_9600.damage",
+      "4800_vs_19200.loads",
+      "4800_vs_19200.damage"
+    ],
+    "compared_settings": [
+      "arm",
+      "bending",
+      "damper",
+      "facets",
+      "friction",
+      "gain",
+      "height",
+      "limit",
+      "mass",
+      "mu",
+      "pair",
+      "pairc",
+      "pairk",
+      "pedal",
+      "rimstop",
+      "roof_c",
+      "shell",
+      "shock",
+      "speed",
+      "spring",
+      "steer",
+      "top",
+      "trip",
+      "wall",
+      "yield_n"
+    ]
+  },
+  "supplemental": [
+    {
+      "hz": 4800,
+      "max_wheel_center_offset_from_nominal": {
+        "A": {
+          "frame": 191,
+          "wheel": "FR",
+          "value_mm": 544.4901409266927,
+          "local_xyz_mm": [
+            -349.92276223286115,
+            391.43646033215475,
+            144.22576593773962
+          ]
+        },
+        "B": {
+          "frame": 414,
+          "wheel": "RL",
+          "value_mm": 103.44438750858974,
+          "local_xyz_mm": [
+            1.5589344086972545,
+            -35.52398825963932,
+            97.1409145966089
+          ]
+        }
+      },
+      "max_wheel_center_step": {
+        "A": {
+          "frame": 193,
+          "wheel": "FR",
+          "value_mm": 124.4581350030272,
+          "local_xyz_mm": [
+            77.66435300287044,
+            -91.60142704031298,
+            -32.668856809742934
+          ]
+        },
+        "B": {
+          "frame": 348,
+          "wheel": "RR",
+          "value_mm": 5.047526971329763,
+          "local_xyz_mm": [
+            -0.03684273759052559,
+            -0.7805776085737515,
+            4.986669202582172
+          ]
+        }
+      },
+      "B_peak_top_axis_tilt_deg": {
+        "frame": 442,
+        "value": 6.255509635828604
+      },
+      "stable_inverted_top_suffix": {
+        "start_frame": 477,
+        "distance_m": 0.296649870646029,
+        "net_progress_m": 0.29664987024367784,
+        "required_net_progress_m": 17.088894118352364
+      },
+      "teacher_peaks_disagree_frames": {
+        "side": [],
+        "curb": [],
+        "roof": []
+      },
+      "A_roof_window_invalid_frames": [],
+      "B_roof_window_invalid_frames": [],
+      "pair_window_invalid_frames": [],
+      "pair_impulse_by_car_ns": {
+        "A": 10910.87139186539,
+        "B": 10910.87139186539
+      },
+      "checks": {
+        "both_wheel_center_travel_within_limit": false,
+        "both_wheel_frame_steps_within_limit": false,
+        "roof_inverted_supported_net_progress": false,
+        "teacher_peaks_match_native_export": true,
+        "all_logged_force_peaks_nonnegative": true,
+        "both_roof_peak_duty_impulse_consistent": true,
+        "pair_load_reported_symmetrically": true,
+        "B_remains_upright_without_roof_load": true
+      }
+    },
+    {
+      "hz": 9600,
+      "max_wheel_center_offset_from_nominal": {
+        "A": {
+          "frame": 191,
+          "wheel": "FR",
+          "value_mm": 544.7407379045543,
+          "local_xyz_mm": [
+            -350.0288675150789,
+            391.6343726452039,
+            144.3772198156868
+          ]
+        },
+        "B": {
+          "frame": 414,
+          "wheel": "RL",
+          "value_mm": 103.51198348114785,
+          "local_xyz_mm": [
+            1.5676887459494804,
+            -35.64260330767321,
+            97.16932595036917
+          ]
+        }
+      },
+      "max_wheel_center_step": {
+        "A": {
+          "frame": 193,
+          "wheel": "FR",
+          "value_mm": 124.45473212461737,
+          "local_xyz_mm": [
+            77.62304169065447,
+            -91.59151330786148,
+            -32.7816783718744
+          ]
+        },
+        "B": {
+          "frame": 348,
+          "wheel": "RR",
+          "value_mm": 5.042845410637277,
+          "local_xyz_mm": [
+            -0.03686319382523173,
+            -0.7352008414522881,
+            4.988828586276972
+          ]
+        }
+      },
+      "B_peak_top_axis_tilt_deg": {
+        "frame": 443,
+        "value": 6.241962268704752
+      },
+      "stable_inverted_top_suffix": {
+        "start_frame": 477,
+        "distance_m": 0.2966425522658096,
+        "net_progress_m": 0.29664255191404104,
+        "required_net_progress_m": 17.088894118352364
+      },
+      "teacher_peaks_disagree_frames": {
+        "side": [],
+        "curb": [],
+        "roof": []
+      },
+      "A_roof_window_invalid_frames": [],
+      "B_roof_window_invalid_frames": [],
+      "pair_window_invalid_frames": [],
+      "pair_impulse_by_car_ns": {
+        "A": 10931.280447233203,
+        "B": 10931.280447233203
+      },
+      "checks": {
+        "both_wheel_center_travel_within_limit": false,
+        "both_wheel_frame_steps_within_limit": false,
+        "roof_inverted_supported_net_progress": false,
+        "teacher_peaks_match_native_export": true,
+        "all_logged_force_peaks_nonnegative": true,
+        "both_roof_peak_duty_impulse_consistent": true,
+        "pair_load_reported_symmetrically": true,
+        "B_remains_upright_without_roof_load": true
+      }
+    },
+    {
+      "hz": 19200,
+      "max_wheel_center_offset_from_nominal": {
+        "A": {
+          "frame": 191,
+          "wheel": "FR",
+          "value_mm": 544.85540106978,
+          "local_xyz_mm": [
+            -350.0733521925423,
+            391.72318122943426,
+            144.4610862726669
+          ]
+        },
+        "B": {
+          "frame": 414,
+          "wheel": "RL",
+          "value_mm": 103.54189116792632,
+          "local_xyz_mm": [
+            1.57135930445218,
+            -35.69513606643915,
+            97.18184664722834
+          ]
+        }
+      },
+      "max_wheel_center_step": {
+        "A": {
+          "frame": 193,
+          "wheel": "FR",
+          "value_mm": 124.44838400017456,
+          "local_xyz_mm": [
+            77.59873540688744,
+            -91.58151322409131,
+            -32.84300502530732
+          ]
+        },
+        "B": {
+          "frame": 348,
+          "wheel": "RR",
+          "value_mm": 5.03824647956088,
+          "local_xyz_mm": [
+            -0.036785046807930044,
+            -0.7150932770324525,
+            4.987104977267065
+          ]
+        }
+      },
+      "B_peak_top_axis_tilt_deg": {
+        "frame": 443,
+        "value": 6.23642936231195
+      },
+      "stable_inverted_top_suffix": {
+        "start_frame": 477,
+        "distance_m": 0.2966357349106876,
+        "net_progress_m": 0.2966357345594966,
+        "required_net_progress_m": 17.088894118352364
+      },
+      "teacher_peaks_disagree_frames": {
+        "side": [],
+        "curb": [],
+        "roof": []
+      },
+      "A_roof_window_invalid_frames": [],
+      "B_roof_window_invalid_frames": [],
+      "pair_window_invalid_frames": [],
+      "pair_impulse_by_car_ns": {
+        "A": 10940.264940464112,
+        "B": 10940.264940464112
+      },
+      "checks": {
+        "both_wheel_center_travel_within_limit": false,
+        "both_wheel_frame_steps_within_limit": false,
+        "roof_inverted_supported_net_progress": false,
+        "teacher_peaks_match_native_export": true,
+        "all_logged_force_peaks_nonnegative": true,
+        "both_roof_peak_duty_impulse_consistent": true,
+        "pair_load_reported_symmetrically": true,
+        "B_remains_upright_without_roof_load": true
+      }
+    }
+  ],
+  "cross_frequency": [
+    {
+      "rates_hz": [
+        4800,
+        9600
+      ],
+      "pair_impulse_relative": 0.001867032454828123
+    },
+    {
+      "rates_hz": [
+        4800,
+        19200
+      ],
+      "pair_impulse_relative": 0.0026867309666337245
+    },
+    {
+      "rates_hz": [
+        9600,
+        19200
+      ],
+      "pair_impulse_relative": 0.0008212317781884152
+    }
+  ]
+}

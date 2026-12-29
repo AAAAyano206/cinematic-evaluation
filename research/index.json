@@ -25,6 +25,13 @@
       "experiment": "区分持续顶载和稳定倒扣滑行，新增逐轮轮辋净空及峰载检查",
       "limitation": "低高频滚转峰差 0.401°。稳定倒扣滑行仅 0.297 米，旧门伤的跨频率误差和顶载峰差超限。",
       "release": false
+    },
+    "reframe_cosmos": {
+      "report": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe",
+      "experiment": "用 140 组历史配置复现旧筛选，重算两批三频率输入",
+      "limitation": "五个旧有入选均有轮心越界，独立抽帧盲审 0/7。",
+      "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/gate/",
+      "release": false
     }
   }
 ]

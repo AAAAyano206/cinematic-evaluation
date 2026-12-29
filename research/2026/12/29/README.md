@@ -9,3 +9,5 @@
 [四秒悬架实验](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-suspension) · 三档步长、逐步顶载与反事实否决。保留四项拒绝。代理间距、影像、人审分别记录。脚本不会自动放行。
 
 [四秒全程双车实验](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-register) · 区分持续顶载和稳定倒扣滑行，新增逐轮轮辋净空及峰载检查。低高频滚转峰差 0.401°。稳定倒扣滑行仅 0.297 米，旧门伤的跨频率误差和顶载峰差超限。 P1 退回，跨模板待验证。
+
+[四秒摄影纠偏 · Cosmos](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe)　用 140 组历史配置复现旧筛选，重算两批三频率输入。五个旧有入选均有轮心越界，独立抽帧盲审 0/7。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/gate/)。P1 退回，跨模板待验证。
