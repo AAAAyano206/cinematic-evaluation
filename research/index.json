@@ -32,6 +32,13 @@
       "limitation": "五个旧有入选均有轮心越界，独立抽帧盲审 0/7。",
       "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/gate/",
       "release": false
+    },
+    "reframe_h3": {
+      "report": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe",
+      "experiment": "新增四轮局部条件响应与 16 像素错位负对照",
+      "limitation": "Rims 翻滚阶段局部命中 96.2%，盲审整体动作弱于 Edge，两个量独立保留。",
+      "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/match/wheel.json",
+      "release": false
     }
   }
 ]

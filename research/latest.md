@@ -7,3 +7,5 @@
 [四秒全程双车实验](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-register) · 区分持续顶载和稳定倒扣滑行，新增逐轮轮辋净空及峰载检查。低高频滚转峰差 0.401°。稳定倒扣滑行仅 0.297 米，旧门伤的跨频率误差和顶载峰差超限。 P1 退回，跨模板待验证。
 
 [四秒摄影纠偏 · Cosmos](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe)　用 140 组历史配置复现旧筛选，重算两批三频率输入。五个旧有入选均有轮心越界，独立抽帧盲审 0/7。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/gate/)。P1 退回，跨模板待验证。
+
+[四秒摄影纠偏 · H3](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe)　新增四轮局部条件响应与 16 像素错位负对照。Rims 翻滚阶段局部命中 96.2%，盲审整体动作弱于 Edge，两个量独立保留。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/match/wheel.json)。P1 退回，跨模板待验证。
