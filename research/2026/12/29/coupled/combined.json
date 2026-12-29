@@ -1,0 +1,684 @@
+{
+ "air128": {
+  "phase": "P1",
+  "grants_release": false,
+  "failed": [
+   "4800.solid_intersection",
+   "9600.solid_intersection",
+   "19200.solid_intersection"
+  ],
+  "action": "reject",
+  "measurements": [
+   {
+    "hz": 4800,
+    "sha256": "3ecb190fbc1588984b0293a0af5f0c6a973f521dd097a4fc8d34dd110add9916",
+    "solid_intrusion": [
+     {
+      "car": "A",
+      "wheel": "FL",
+      "surface": "curb",
+      "frames": [
+       190
+      ],
+      "worst": {
+       "frame": 190,
+       "time_s": 1.5833333333333333,
+       "m": -0.003033221322382096
+      }
+     },
+     {
+      "car": "A",
+      "wheel": "RR",
+      "surface": "road",
+      "frames": [
+       195
+      ],
+      "worst": {
+       "frame": 195,
+       "time_s": 1.625,
+       "m": -0.00016800375293829495
+      }
+     }
+    ],
+    "substep_plane_overlap_m": [
+     [
+      0.0035801416650329543,
+      0.0,
+      0.0,
+      0.01181318946095189
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "cross_vehicle_candidates_only": [
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143
+    ]
+   },
+   {
+    "hz": 9600,
+    "sha256": "a738ca36b74a8a4406851c564d8261bf413edd950346fb2d4f7d79a3a44c0cb6",
+    "solid_intrusion": [
+     {
+      "car": "A",
+      "wheel": "FL",
+      "surface": "curb",
+      "frames": [
+       190
+      ],
+      "worst": {
+       "frame": 190,
+       "time_s": 1.5833333333333333,
+       "m": -0.003034028167190894
+      }
+     },
+     {
+      "car": "A",
+      "wheel": "RR",
+      "surface": "road",
+      "frames": [
+       195
+      ],
+      "worst": {
+       "frame": 195,
+       "time_s": 1.625,
+       "m": -0.00016769035557215317
+      }
+     }
+    ],
+    "substep_plane_overlap_m": [
+     [
+      0.003580597145976583,
+      0.0,
+      0.0,
+      0.011814944261097082
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "cross_vehicle_candidates_only": [
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143
+    ]
+   },
+   {
+    "hz": 19200,
+    "sha256": "94f93a4ff6918dcf647d19151944c52b1fe4bdf67920ff7611091c1180215b48",
+    "solid_intrusion": [
+     {
+      "car": "A",
+      "wheel": "FL",
+      "surface": "curb",
+      "frames": [
+       190
+      ],
+      "worst": {
+       "frame": 190,
+       "time_s": 1.5833333333333333,
+       "m": -0.003033478028803216
+      }
+     },
+     {
+      "car": "A",
+      "wheel": "RR",
+      "surface": "road",
+      "frames": [
+       195
+      ],
+      "worst": {
+       "frame": 195,
+       "time_s": 1.625,
+       "m": -0.00016755161615503167
+      }
+     }
+    ],
+    "substep_plane_overlap_m": [
+     [
+      0.0035807987140614728,
+      0.0,
+      0.0,
+      0.011815940542824421
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "cross_vehicle_candidates_only": [
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143
+    ]
+   }
+  ]
+ },
+ "air256": {
+  "phase": "P1",
+  "grants_release": false,
+  "failed": [
+   "4800.solid_intersection",
+   "9600.solid_intersection",
+   "19200.solid_intersection"
+  ],
+  "action": "reject",
+  "measurements": [
+   {
+    "hz": 4800,
+    "sha256": "8a706ac4f19439f601b303893b18ca2402957feb063dfe4bfa0060915ce8e4e3",
+    "solid_intrusion": [
+     {
+      "car": "A",
+      "wheel": "FL",
+      "surface": "curb",
+      "frames": [
+       190
+      ],
+      "worst": {
+       "frame": 190,
+       "time_s": 1.5833333333333333,
+       "m": -0.003034028167190894
+      }
+     },
+     {
+      "car": "A",
+      "wheel": "RR",
+      "surface": "road",
+      "frames": [
+       195
+      ],
+      "worst": {
+       "frame": 195,
+       "time_s": 1.625,
+       "m": -0.00016769035557215317
+      }
+     }
+    ],
+    "substep_plane_overlap_m": [
+     [
+      0.003580597145976583,
+      0.0,
+      0.0,
+      0.011814944261097082
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "cross_vehicle_candidates_only": [
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143
+    ]
+   },
+   {
+    "hz": 9600,
+    "sha256": "9b6a6b10893d54cb2196400fece90f2a4c5134749dd5959cbd62a6186c8301ed",
+    "solid_intrusion": [
+     {
+      "car": "A",
+      "wheel": "FL",
+      "surface": "curb",
+      "frames": [
+       190
+      ],
+      "worst": {
+       "frame": 190,
+       "time_s": 1.5833333333333333,
+       "m": -0.003033478028803216
+      }
+     },
+     {
+      "car": "A",
+      "wheel": "RR",
+      "surface": "road",
+      "frames": [
+       195
+      ],
+      "worst": {
+       "frame": 195,
+       "time_s": 1.625,
+       "m": -0.00016755161615503167
+      }
+     }
+    ],
+    "substep_plane_overlap_m": [
+     [
+      0.0035807987140614728,
+      0.0,
+      0.0,
+      0.011815940542824421
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "cross_vehicle_candidates_only": [
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143
+    ]
+   },
+   {
+    "hz": 19200,
+    "sha256": "1acfd17ecca01ec5886042794b6497ff1bd85157f266adc4a1a0a75f50f50c9c",
+    "solid_intrusion": [
+     {
+      "car": "A",
+      "wheel": "FL",
+      "surface": "curb",
+      "frames": [
+       190
+      ],
+      "worst": {
+       "frame": 190,
+       "time_s": 1.5833333333333333,
+       "m": -0.0030336880490050566
+      }
+     },
+     {
+      "car": "A",
+      "wheel": "RR",
+      "surface": "road",
+      "frames": [
+       195
+      ],
+      "worst": {
+       "frame": 195,
+       "time_s": 1.625,
+       "m": -0.00016748289742504752
+      }
+     }
+    ],
+    "substep_plane_overlap_m": [
+     [
+      0.0035809125517545226,
+      0.0,
+      0.0,
+      0.01181674567166624
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "cross_vehicle_candidates_only": [
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143
+    ]
+   }
+  ]
+ },
+ "rubber": {
+  "phase": "P1",
+  "grants_release": false,
+  "failed": [
+   "reframe.prior.hz4800.roof_contact_and_slide",
+   "reframe.prior.hz9600.roof_contact_and_slide",
+   "reframe.prior.hz19200.roof_contact_and_slide",
+   "reframe.prior.hz19200.one_roll_and_inverted_end",
+   "reframe.prior.4800_vs_9600.A.motion",
+   "reframe.prior.4800_vs_9600.B.motion",
+   "reframe.prior.4800_vs_9600.events",
+   "reframe.prior.4800_vs_9600.loads",
+   "reframe.prior.4800_vs_9600.damage",
+   "reframe.prior.4800_vs_19200.A.motion",
+   "reframe.prior.4800_vs_19200.B.motion",
+   "reframe.prior.4800_vs_19200.end_roll_spread",
+   "reframe.prior.4800_vs_19200.events",
+   "reframe.prior.4800_vs_19200.loads",
+   "reframe.prior.4800_vs_19200.damage",
+   "reframe.prior.9600_vs_19200.A.motion",
+   "reframe.prior.9600_vs_19200.B.motion",
+   "reframe.prior.9600_vs_19200.end_roll_spread",
+   "reframe.prior.9600_vs_19200.events",
+   "reframe.prior.9600_vs_19200.loads",
+   "reframe.prior.9600_vs_19200.damage",
+   "reframe.hz4800.roof_inverted_supported_net_progress",
+   "reframe.hz9600.both_wheel_frame_steps_within_limit",
+   "reframe.hz9600.roof_inverted_supported_net_progress",
+   "reframe.hz19200.roof_inverted_supported_net_progress",
+   "4800_vs_9600.A.roof_node_spread",
+   "4800_vs_19200.A.roof_node_spread",
+   "9600_vs_19200.A.roof_node_spread"
+  ],
+  "action": "reject",
+  "measurements": [
+   {
+    "hz": 4800,
+    "sha256": "b15095fe9f925f40ea3aa1b51c116f79c25f339085a99cf9020dd18eb2975a1b",
+    "solid_intrusion": [],
+    "substep_plane_overlap_m": [
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "cross_vehicle_candidates_only": [
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143
+    ]
+   },
+   {
+    "hz": 9600,
+    "sha256": "c0b10172d09c5b0c9412260fc9f3b0835bf66138e3364e7a4031aec9a2cfcec4",
+    "solid_intrusion": [],
+    "substep_plane_overlap_m": [
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "cross_vehicle_candidates_only": [
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143
+    ]
+   },
+   {
+    "hz": 19200,
+    "sha256": "518e3d2507e8fc3fd49559188ce1475ce74f16b9889cdd4dfb3a429875c5ddad",
+    "solid_intrusion": [],
+    "substep_plane_overlap_m": [
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "cross_vehicle_candidates_only": [
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143
+    ]
+   }
+  ]
+ }
+}

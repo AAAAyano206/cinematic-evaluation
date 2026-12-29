@@ -53,6 +53,13 @@
       "limitation": "历史指标通过仍被实体审计退回。",
       "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/audit/combined.py",
       "release": false
+    },
+    "coupled_field": {
+      "report": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled",
+      "experiment": "独立检验三档刚性轮辋穿入和载荷变化",
+      "limitation": "历史数值闸门不足，渐进胎壁仍失稳。",
+      "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/evidence/combined.json",
+      "release": false
     }
   }
 ]

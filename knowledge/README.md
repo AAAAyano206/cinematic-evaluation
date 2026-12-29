@@ -15,3 +15,5 @@
 [四秒摄影纠偏 · Timing](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe)　绊轮和倒扣分窗盲审，保留 107 帧源尾段供核对。四秒内首碰、顶盖承重和结构压溃缺乏充分视觉证据。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/review/blind3.md)。P1 退回，跨模板待验证。
 
 [四秒轮端与顶载 · Joint](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled)　合并三频时序、有限轮辋实体碰撞与支撑面复查。历史指标通过仍被实体审计退回。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/audit/combined.py)。P1 退回，跨模板待验证。
+
+[四秒轮端与顶载 · Field](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled)　独立检验三档刚性轮辋穿入和载荷变化。历史数值闸门不足，渐进胎壁仍失稳。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/evidence/combined.json)。P1 退回，跨模板待验证。
