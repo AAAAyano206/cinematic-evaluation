@@ -5,3 +5,5 @@
 [控制与结果](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-refit/shot) · [CPU 联调](https://github.com/AAAAyano206/epic-scene-replication/tree/main/contracts)。原始素材与底层运行条件见主仓。审片属于代理判断。跨模板待验证。
 
 [四秒胎面复查与否决](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-tire)。运行 python3 tools/tread/guard.py 对应的主仓实验目录。留出四个转向输入均失去稳定倒扣，加密步长 2 组也失败。该脚本只能退回或请求独立审查。
+
+[四秒悬架实验](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-suspension) · 三档步长、逐步顶载与反事实否决。保留四项拒绝。代理间距、影像、人审分别记录。脚本不会自动放行。
