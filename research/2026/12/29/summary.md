@@ -7,3 +7,5 @@
 [四秒胎面复查与否决](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-tire)。运行 python3 tools/tread/guard.py 对应的主仓实验目录。留出四个转向输入均失去稳定倒扣，加密步长 2 组也失败。该脚本只能退回或请求独立审查。
 
 [四秒悬架实验](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-suspension) · 三档步长、逐步顶载与反事实否决。保留四项拒绝。代理间距、影像、人审分别记录。脚本不会自动放行。
+
+[四秒全程双车实验](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-register) · 区分持续顶载和稳定倒扣滑行，新增逐轮轮辋净空及峰载检查。低高频滚转峰差 0.401°。稳定倒扣滑行仅 0.297 米，旧门伤的跨频率误差和顶载峰差超限。 P1 退回，跨模板待验证。

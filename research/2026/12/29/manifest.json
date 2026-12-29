@@ -18,5 +18,11 @@
     "experiment": "三档步长、逐步顶载与反事实否决",
     "limitation": "保留四项拒绝。代理间距、影像、人审分别记录。脚本不会自动放行。",
     "release": false
+  },
+  "register": {
+    "report": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-register",
+    "experiment": "区分持续顶载和稳定倒扣滑行，新增逐轮轮辋净空及峰载检查",
+    "limitation": "低高频滚转峰差 0.401°。稳定倒扣滑行仅 0.297 米，旧门伤的跨频率误差和顶载峰差超限。",
+    "release": false
   }
 }
