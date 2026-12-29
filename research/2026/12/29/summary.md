@@ -3,3 +3,5 @@
 解码、检查帧序和成对慢放，CPU 演示触发一次构图返工。帧数与可解码性不能判定接触和摄影真实感。
 
 [控制与结果](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-refit/shot) · [CPU 联调](https://github.com/AAAAyano206/epic-scene-replication/tree/main/contracts)。原始素材与底层运行条件见主仓。审片属于代理判断。跨模板待验证。
+
+[四秒胎面复查与否决](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-tire)。运行 python3 tools/tread/guard.py 对应的主仓实验目录。留出四个转向输入均失去稳定倒扣，加密步长 2 组也失败。该脚本只能退回或请求独立审查。
