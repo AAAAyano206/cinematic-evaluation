@@ -1,0 +1,398 @@
+{
+ "cushion": {
+  "motion_sha256": "94679ef7e8cb3bd581452a0fc5014009cc846d2f558234c91a4b4d6e1530a84d",
+  "failed": [
+   "road",
+   "curb",
+   "roof"
+  ],
+  "decision": "reject",
+  "release": false,
+  "details": {
+   "road": {
+    "min_mm": -44.71981635603674,
+    "frame": 194,
+    "car": "A",
+    "site": "RR",
+    "frames": 480
+   },
+   "curb": {
+    "min_mm": -5.9795630348133955,
+    "frame": 189,
+    "car": "A",
+    "site": "FL",
+    "frames": 1
+   },
+   "roof": {
+    "min_mm": -38.01658200248312,
+    "frame": 343,
+    "car": "A",
+    "site": 11,
+    "frames": 140
+   }
+  }
+ },
+ "cushionx2": {
+  "motion_sha256": "e3c761d24706d8d071e79c9a9e5e92641ad9729bc21a566339166539adf5d484",
+  "failed": [
+   "road",
+   "curb",
+   "roof"
+  ],
+  "decision": "reject",
+  "release": false,
+  "details": {
+   "road": {
+    "min_mm": -44.719226032275614,
+    "frame": 194,
+    "car": "A",
+    "site": "RR",
+    "frames": 480
+   },
+   "curb": {
+    "min_mm": -5.980422659789042,
+    "frame": 189,
+    "car": "A",
+    "site": "FL",
+    "frames": 1
+   },
+   "roof": {
+    "min_mm": -37.48538839096331,
+    "frame": 343,
+    "car": "A",
+    "site": 11,
+    "frames": 140
+   }
+  }
+ },
+ "cushionx4": {
+  "motion_sha256": "27098313dcc34f75235635010cef9ddebe7ad052174aa1a428a4ae54fd31856b",
+  "failed": [
+   "road",
+   "curb",
+   "roof"
+  ],
+  "decision": "reject",
+  "release": false,
+  "details": {
+   "road": {
+    "min_mm": -44.71901430899439,
+    "frame": 194,
+    "car": "A",
+    "site": "RR",
+    "frames": 480
+   },
+   "curb": {
+    "min_mm": -5.979163257585185,
+    "frame": 189,
+    "car": "A",
+    "site": "FL",
+    "frames": 1
+   },
+   "roof": {
+    "min_mm": -37.242427808656515,
+    "frame": 343,
+    "car": "A",
+    "site": 11,
+    "frames": 140
+   }
+  }
+ },
+ "cushionx8": {
+  "motion_sha256": "2e505f7926a6c5767f51314d972de42ab04d6e8e44822f1b99695ae46b931520",
+  "failed": [
+   "road",
+   "curb",
+   "roof"
+  ],
+  "decision": "reject",
+  "release": false,
+  "details": {
+   "road": {
+    "min_mm": -44.71879583368321,
+    "frame": 194,
+    "car": "A",
+    "site": "RR",
+    "frames": 480
+   },
+   "curb": {
+    "min_mm": -5.979370258614836,
+    "frame": 189,
+    "car": "A",
+    "site": "FL",
+    "frames": 1
+   },
+   "roof": {
+    "min_mm": -37.13760038110624,
+    "frame": 343,
+    "car": "A",
+    "site": 11,
+    "frames": 140
+   }
+  }
+ },
+ "elastic": {
+  "motion_sha256": "c10566dcc1e604f59bccffe6f7ced8fada7baca51b44628926433dd2c6700c0d",
+  "failed": [
+   "road",
+   "curb",
+   "roof"
+  ],
+  "decision": "reject",
+  "release": false,
+  "details": {
+   "road": {
+    "min_mm": -44.71981635603674,
+    "frame": 194,
+    "car": "A",
+    "site": "RR",
+    "frames": 480
+   },
+   "curb": {
+    "min_mm": -5.9795630348133955,
+    "frame": 189,
+    "car": "A",
+    "site": "FL",
+    "frames": 1
+   },
+   "roof": {
+    "min_mm": -71.5981974034428,
+    "frame": 354,
+    "car": "A",
+    "site": 7,
+    "frames": 140
+   }
+  }
+ },
+ "floor4": {
+  "motion_sha256": "c1ee96522b860f397fcc36f32e4f45d05140b2f93cac8272cf2c9ac49c93a6e7",
+  "failed": [
+   "road",
+   "curb",
+   "roof"
+  ],
+  "decision": "reject",
+  "release": false,
+  "details": {
+   "road": {
+    "min_mm": -44.71981635603674,
+    "frame": 194,
+    "car": "A",
+    "site": "RR",
+    "frames": 480
+   },
+   "curb": {
+    "min_mm": -5.9795630348133955,
+    "frame": 189,
+    "car": "A",
+    "site": "FL",
+    "frames": 1
+   },
+   "roof": {
+    "min_mm": -15.640498448235347,
+    "frame": 354,
+    "car": "A",
+    "site": 7,
+    "frames": 140
+   }
+  }
+ },
+ "floor12": {
+  "motion_sha256": "f3dd0b072a1435b4dc8465beadf52a1196d02e859bbf7cacc4cde5bff50b62b0",
+  "failed": [
+   "road",
+   "curb",
+   "roof"
+  ],
+  "decision": "reject",
+  "release": false,
+  "details": {
+   "road": {
+    "min_mm": -44.71981635603674,
+    "frame": 194,
+    "car": "A",
+    "site": "RR",
+    "frames": 480
+   },
+   "curb": {
+    "min_mm": -5.9795630348133955,
+    "frame": 189,
+    "car": "A",
+    "site": "FL",
+    "frames": 1
+   },
+   "roof": {
+    "min_mm": -9.52936907704067,
+    "frame": 354,
+    "car": "A",
+    "site": 7,
+    "frames": 140
+   }
+  }
+ },
+ "floor36": {
+  "motion_sha256": "1d388acedfff4309c1d2eec0089201a4752855a2ab0bf268e246d0bb118458b9",
+  "failed": [
+   "road",
+   "curb",
+   "roof"
+  ],
+  "decision": "reject",
+  "release": false,
+  "details": {
+   "road": {
+    "min_mm": -44.71981635603674,
+    "frame": 194,
+    "car": "A",
+    "site": "RR",
+    "frames": 480
+   },
+   "curb": {
+    "min_mm": -5.9795630348133955,
+    "frame": 189,
+    "car": "A",
+    "site": "FL",
+    "frames": 1
+   },
+   "roof": {
+    "min_mm": -6.200765889270683,
+    "frame": 354,
+    "car": "A",
+    "site": 7,
+    "frames": 140
+   }
+  }
+ },
+ "floor108": {
+  "motion_sha256": "af285f883f7bb33925c04d5be2dd9a3b9ccfd46524e366f618acfbd44310344e",
+  "failed": [
+   "road",
+   "curb",
+   "roof"
+  ],
+  "decision": "reject",
+  "release": false,
+  "details": {
+   "road": {
+    "min_mm": -44.71981635603674,
+    "frame": 194,
+    "car": "A",
+    "site": "RR",
+    "frames": 480
+   },
+   "curb": {
+    "min_mm": -5.9795630348133955,
+    "frame": 189,
+    "car": "A",
+    "site": "FL",
+    "frames": 1
+   },
+   "roof": {
+    "min_mm": -4.254225461885353,
+    "frame": 353,
+    "car": "A",
+    "site": 7,
+    "frames": 140
+   }
+  }
+ },
+ "landing": {
+  "motion_sha256": "719142b3631e23e4d703e8e61b8ab75460d9df00a9ae3a89881b20f37f85de14",
+  "failed": [
+   "road",
+   "curb",
+   "roof"
+  ],
+  "decision": "reject",
+  "release": false,
+  "details": {
+   "road": {
+    "min_mm": -44.71981635603674,
+    "frame": 194,
+    "car": "A",
+    "site": "RR",
+    "frames": 480
+   },
+   "curb": {
+    "min_mm": -5.9795630348133955,
+    "frame": 189,
+    "car": "A",
+    "site": "FL",
+    "frames": 1
+   },
+   "roof": {
+    "min_mm": -3.2777161696102235,
+    "frame": 352,
+    "car": "A",
+    "site": 7,
+    "frames": 120
+   }
+  }
+ },
+ "landingx2": {
+  "motion_sha256": "b7d0bf37bd5fa7514f7edb466746a8cec9b3f40ab318ceba79651bdb42903ba6",
+  "failed": [
+   "road",
+   "curb",
+   "roof"
+  ],
+  "decision": "reject",
+  "release": false,
+  "details": {
+   "road": {
+    "min_mm": -44.719226032275614,
+    "frame": 194,
+    "car": "A",
+    "site": "RR",
+    "frames": 480
+   },
+   "curb": {
+    "min_mm": -5.980422659789042,
+    "frame": 189,
+    "car": "A",
+    "site": "FL",
+    "frames": 1
+   },
+   "roof": {
+    "min_mm": -3.319066332957645,
+    "frame": 352,
+    "car": "A",
+    "site": 7,
+    "frames": 120
+   }
+  }
+ },
+ "landingx4": {
+  "motion_sha256": "afb70148c6cee2d59f693fb03e7217e84ffb5519aa94bd6c4070bfcab3c35e6c",
+  "failed": [
+   "road",
+   "curb",
+   "roof"
+  ],
+  "decision": "reject",
+  "release": false,
+  "details": {
+   "road": {
+    "min_mm": -44.71901430899439,
+    "frame": 194,
+    "car": "A",
+    "site": "RR",
+    "frames": 480
+   },
+   "curb": {
+    "min_mm": -5.979163257585185,
+    "frame": 189,
+    "car": "A",
+    "site": "FL",
+    "frames": 1
+   },
+   "roof": {
+    "min_mm": -3.340116360574628,
+    "frame": 352,
+    "car": "A",
+    "site": 7,
+    "frames": 120
+   }
+  }
+ }
+}

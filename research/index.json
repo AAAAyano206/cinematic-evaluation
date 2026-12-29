@@ -60,6 +60,13 @@
       "limitation": "历史数值闸门不足，渐进胎壁仍失稳。",
       "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/evidence/combined.json",
       "release": false
+    },
+    "coupled_load": {
+      "report": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled",
+      "experiment": "把两车八轮柔性胎面和顶框节点的净空单独复测",
+      "limitation": "轮辋净空成立，柔性胎面与路面仍重叠 44.72 毫米。",
+      "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/evidence/contact-geometry.json",
+      "release": false
     }
   }
 ]

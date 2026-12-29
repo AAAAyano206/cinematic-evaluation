@@ -1,0 +1,674 @@
+{
+ "floor4": {
+  "phase": "P1",
+  "grants_release": false,
+  "failed": [
+   "reframe.prior.hz4800.roof_contact_and_slide",
+   "reframe.prior.hz9600.roof_contact_and_slide",
+   "reframe.prior.hz19200.roof_contact_and_slide",
+   "reframe.hz4800.roof_inverted_supported_net_progress",
+   "reframe.hz9600.roof_inverted_supported_net_progress",
+   "reframe.hz19200.roof_inverted_supported_net_progress"
+  ],
+  "action": "reject",
+  "measurements": [
+   {
+    "hz": 4800,
+    "sha256": "c1ee96522b860f397fcc36f32e4f45d05140b2f93cac8272cf2c9ac49c93a6e7",
+    "solid_intrusion": [],
+    "substep_plane_overlap_m": [
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "cross_vehicle_candidates_only": [
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143
+    ]
+   },
+   {
+    "hz": 9600,
+    "sha256": "2a34b0a3606a529f05a2e7042d87aaad6e31beee14e1a5087360d01d8864ae6b",
+    "solid_intrusion": [],
+    "substep_plane_overlap_m": [
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "cross_vehicle_candidates_only": [
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143
+    ]
+   },
+   {
+    "hz": 19200,
+    "sha256": "3261167807e65a43b57f5a5e8e8ec333989bfcf2c8019948d4f50a882c2f8ee8",
+    "solid_intrusion": [],
+    "substep_plane_overlap_m": [
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "cross_vehicle_candidates_only": [
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143
+    ]
+   }
+  ]
+ },
+ "floor12": {
+  "phase": "P1",
+  "grants_release": false,
+  "failed": [
+   "reframe.prior.hz4800.roof_contact_and_slide",
+   "reframe.prior.hz9600.roof_contact_and_slide",
+   "reframe.prior.hz19200.roof_contact_and_slide",
+   "reframe.hz4800.roof_inverted_supported_net_progress",
+   "reframe.hz9600.roof_inverted_supported_net_progress",
+   "reframe.hz19200.roof_inverted_supported_net_progress"
+  ],
+  "action": "reject",
+  "measurements": [
+   {
+    "hz": 4800,
+    "sha256": "f3dd0b072a1435b4dc8465beadf52a1196d02e859bbf7cacc4cde5bff50b62b0",
+    "solid_intrusion": [],
+    "substep_plane_overlap_m": [
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "cross_vehicle_candidates_only": [
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143
+    ]
+   },
+   {
+    "hz": 9600,
+    "sha256": "da054080726ed2f43ee9cbccdaa84e42868201b05859bfa21736c0fe3931d06f",
+    "solid_intrusion": [],
+    "substep_plane_overlap_m": [
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "cross_vehicle_candidates_only": [
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143
+    ]
+   },
+   {
+    "hz": 19200,
+    "sha256": "fb6637c4561f5a640033b28608120753363b01dc20d9cd1351488b14291e013c",
+    "solid_intrusion": [],
+    "substep_plane_overlap_m": [
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "cross_vehicle_candidates_only": [
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143
+    ]
+   }
+  ]
+ },
+ "floor36": {
+  "phase": "P1",
+  "grants_release": false,
+  "failed": [
+   "reframe.prior.hz4800.roof_contact_and_slide",
+   "reframe.prior.hz9600.roof_contact_and_slide",
+   "reframe.prior.hz19200.roof_contact_and_slide",
+   "reframe.hz4800.roof_inverted_supported_net_progress",
+   "reframe.hz9600.roof_inverted_supported_net_progress",
+   "reframe.hz19200.roof_inverted_supported_net_progress"
+  ],
+  "action": "reject",
+  "measurements": [
+   {
+    "hz": 4800,
+    "sha256": "1d388acedfff4309c1d2eec0089201a4752855a2ab0bf268e246d0bb118458b9",
+    "solid_intrusion": [],
+    "substep_plane_overlap_m": [
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "cross_vehicle_candidates_only": [
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143
+    ]
+   },
+   {
+    "hz": 9600,
+    "sha256": "2daa4a015d0b09974bb19dc42c4548a22eca79dbec821af90fd5c46b986b2505",
+    "solid_intrusion": [],
+    "substep_plane_overlap_m": [
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "cross_vehicle_candidates_only": [
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143
+    ]
+   },
+   {
+    "hz": 19200,
+    "sha256": "862b47e1049610002809de63f543a5eabcaf34a59646c3e6afb28e031618515a",
+    "solid_intrusion": [],
+    "substep_plane_overlap_m": [
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "cross_vehicle_candidates_only": [
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143
+    ]
+   }
+  ]
+ },
+ "floor108": {
+  "phase": "P1",
+  "grants_release": false,
+  "failed": [
+   "reframe.prior.hz4800.roof_contact_and_slide",
+   "reframe.prior.hz9600.roof_contact_and_slide",
+   "reframe.prior.hz19200.roof_contact_and_slide",
+   "reframe.hz4800.roof_inverted_supported_net_progress",
+   "reframe.hz9600.roof_inverted_supported_net_progress",
+   "reframe.hz19200.roof_inverted_supported_net_progress"
+  ],
+  "action": "reject",
+  "measurements": [
+   {
+    "hz": 4800,
+    "sha256": "af285f883f7bb33925c04d5be2dd9a3b9ccfd46524e366f618acfbd44310344e",
+    "solid_intrusion": [],
+    "substep_plane_overlap_m": [
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "cross_vehicle_candidates_only": [
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143
+    ]
+   },
+   {
+    "hz": 9600,
+    "sha256": "325e3551359c3ae33de0afb8a7c700eefa8d0c7c15416473ac0418158928819d",
+    "solid_intrusion": [],
+    "substep_plane_overlap_m": [
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "cross_vehicle_candidates_only": [
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143
+    ]
+   },
+   {
+    "hz": 19200,
+    "sha256": "f009c720bd078e4a43402aafb48707453ed3b06b11cbded28c48a758918fcc74",
+    "solid_intrusion": [],
+    "substep_plane_overlap_m": [
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "cross_vehicle_candidates_only": [
+     114,
+     115,
+     116,
+     117,
+     118,
+     119,
+     120,
+     121,
+     122,
+     123,
+     124,
+     125,
+     126,
+     127,
+     128,
+     129,
+     130,
+     131,
+     132,
+     133,
+     134,
+     135,
+     136,
+     137,
+     138,
+     139,
+     140,
+     141,
+     142,
+     143
+    ]
+   }
+  ]
+ }
+}
