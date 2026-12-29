@@ -15,3 +15,5 @@
 [四秒摄影纠偏 · H3](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe)　新增四轮局部条件响应与 16 像素错位负对照。Rims 翻滚阶段局部命中 96.2%，盲审整体动作弱于 Edge，两个量独立保留。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/match/wheel.json)。P1 退回，跨模板待验证。
 
 [四秒摄影纠偏 · Timing](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe)　绊轮和倒扣分窗盲审，保留 107 帧源尾段供核对。四秒内首碰、顶盖承重和结构压溃缺乏充分视觉证据。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/review/blind3.md)。P1 退回，跨模板待验证。
+
+[四秒轮端与顶载 · Joint](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled)　合并三频时序、有限轮辋实体碰撞与支撑面复查。历史指标通过仍被实体审计退回。 [配套证据](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/audit/combined.py)。P1 退回，跨模板待验证。

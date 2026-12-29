@@ -1,0 +1,2570 @@
+{
+  "schema": "coupled-offline-regression-v1",
+  "decision": "independent_review_required",
+  "grants_release": false,
+  "full_duration_s": 4.0,
+  "fps": 120,
+  "failed": [],
+  "audit_source_sha256": "0fd2bf90f0a62320d65bb82ced54e803d9fb06636aa85221be09f4d4204ae3af",
+  "inherited_gate": {
+    "schema": "reframe-readonly-regression-v1",
+    "decision": "independent_review_required",
+    "grants_release": false,
+    "thresholds": {
+      "carrier_from_nominal_m": 0.21,
+      "carrier_step_m": 0.1,
+      "secondary_top_axis_tilt_deg": 12.0,
+      "stable_net_progress_m": 17.088894118352364
+    },
+    "auditor_sha256": "b97c4eda7f55755f19ec540f9a9e04ded211bb3aeee96a16a2cf31edcf625dcb",
+    "inherited_audit_sha256": "a55ed3b6b14b527f48f8b2c299e804f93eeffa9de10ee17e1b95225f550e7f3b",
+    "spring_replay_sha256": "9835f7bf500401040b85144c8633ba95f9df1019c747ab45b709d454efffcc58",
+    "recorded_config_same": true,
+    "failed": [],
+    "inherited": {
+      "schema": "register-dynamics-regression-v1",
+      "decision": "independent_review_required",
+      "grants_release": false,
+      "thresholds": {
+        "head_position_m": 0.001,
+        "head_rotation_deg": 0.1,
+        "a_tail_position_m": 0.0096,
+        "b_tail_position_m": 0.033,
+        "tail_rotation_deg": 0.5,
+        "a_all_position_m": 0.0096,
+        "b_all_position_m": 0.033,
+        "all_rotation_deg": 1.0,
+        "a_all_roll_deg": 0.423,
+        "b_all_roll_deg": 1.0,
+        "end_roll_from_inverted_deg": 5.0,
+        "event_window_frames": 2,
+        "continuous_start_frames": 2,
+        "peak_load_relative": 0.15,
+        "sample_load_delta_relative": 0.3,
+        "roof_impulse_relative": 0.1,
+        "cross_roof_set_m": 0.005,
+        "door_change_m": 5e-05,
+        "roof_tail_floor_m": 18.326,
+        "inverted_slide_loss_m": 0.25,
+        "inverted_deg": 175.0
+      },
+      "spring_inverted_suffix_floor_m": 17.088894118352364,
+      "baseline": {
+        "hz": 4800,
+        "motion_sha256": "14f36eee59130b16d28dd830927654f5965df1f5aff00dfaad95b5681d97bac5",
+        "solve_sha256": "a3f70e3cff2192e8ac176d246d034caa19cf4e0f5777ad167d288874255d408d",
+        "events": {
+          "side": 105,
+          "curb": 184,
+          "roof": 309
+        },
+        "frames": 480,
+        "last_pose_s": 3.9916666666666667,
+        "last_window_end_s": 4.0,
+        "head_xyz_m": [
+          23.93157196044922,
+          -3.4270060062408447,
+          -0.0029084288980811834
+        ],
+        "tail_xyz_m": [
+          109.92639923095703,
+          12.966775894165039,
+          0.275526762008667
+        ],
+        "head_roll_deg": 0.28772297276683007,
+        "tail_roll_deg": -181.19859392526686,
+        "tail_roll_travel_deg": -181.4863168980337,
+        "tail_pitch_deg": 0.8251844487374774,
+        "tail_tilt_deg": 178.5448514034566,
+        "load_peaks_n": {
+          "side": {
+            "frame": 111,
+            "value": 13284.0888671875
+          },
+          "curb": {
+            "frame": 184,
+            "value": 206466.546875
+          },
+          "roof": {
+            "frame": 371,
+            "value": 144165.75
+          }
+        },
+        "roof_full_suffix_frame": 361,
+        "roof_full_suffix_s": 0.9916666666666667,
+        "roof_full_suffix_distance_m": 18.32619224961668,
+        "roof_inverted_suffix_frame": 367,
+        "roof_inverted_suffix_distance_m": 17.338894118352364,
+        "roof_supported_s": null,
+        "roof_impulse_ns": 19157.40781617133,
+        "roof_duty_peak_disagreement_frames": null,
+        "roof_impulse_inconsistent_frames": null,
+        "roof_first_set_frame": 371,
+        "roof_max_set_m": 0.02441798523068428,
+        "roof_shrink_frames": [],
+        "roof_growth_without_load_frames": [],
+        "door_first_set_frame": 108,
+        "door_tail_set_m": 0.029962750151753426,
+        "door_shrink_frames": [],
+        "door_growth_without_load_frames": [],
+        "door_post_contact_set_spread_m": 0.0,
+        "support_source": "prior verified spring replay, no duty array in archive"
+      },
+      "runs": [
+        {
+          "hz": 4800,
+          "motion_sha256": "3ecb190fbc1588984b0293a0af5f0c6a973f521dd097a4fc8d34dd110add9916",
+          "solve_sha256": "dc51afc6d3038f3b28212a78fb8000828f466620aec6dfa1f3f80cc38ef7093f",
+          "events": {
+            "side": 109,
+            "curb": 182,
+            "roof": 316
+          },
+          "frames": 480,
+          "last_pose_s": 3.9916666666666667,
+          "last_window_end_s": 4.0,
+          "head_xyz_m": [
+            23.93157196044922,
+            -3.4270060062408447,
+            -0.0029084293637424707
+          ],
+          "tail_xyz_m": [
+            110.70045471191406,
+            -3.5478005409240723,
+            0.19626687467098236
+          ],
+          "head_roll_deg": 0.28772294608640364,
+          "tail_roll_deg": -180.32140639054046,
+          "tail_roll_travel_deg": -180.60912933662686,
+          "tail_pitch_deg": -3.28727485176558,
+          "tail_tilt_deg": 176.6970672659535,
+          "load_peaks_n": {
+            "side": {
+              "frame": 215,
+              "value": 123374.9921875
+            },
+            "curb": {
+              "frame": 197,
+              "value": 1070276.25
+            },
+            "roof": {
+              "frame": 321,
+              "value": 113439.375
+            }
+          },
+          "roof_full_suffix_frame": 317,
+          "roof_full_suffix_s": 1.3583333333333334,
+          "roof_full_suffix_distance_m": 25.238051708084626,
+          "roof_inverted_suffix_frame": 334,
+          "roof_inverted_suffix_distance_m": 22.327216215485393,
+          "roof_supported_s": 1.361875,
+          "roof_impulse_ns": 13552.539046511254,
+          "roof_duty_peak_disagreement_frames": [],
+          "roof_impulse_inconsistent_frames": [],
+          "roof_first_set_frame": 318,
+          "roof_max_set_m": 0.09824817627668381,
+          "roof_shrink_frames": [],
+          "roof_growth_without_load_frames": [],
+          "door_first_set_frame": 111,
+          "door_tail_set_m": 0.010082900524139404,
+          "door_shrink_frames": [],
+          "door_growth_without_load_frames": [],
+          "door_post_contact_set_spread_m": 0.0,
+          "versus_spring": {
+            "A": {
+              "position_m": {
+                "head": 4.656612873077393e-10,
+                "tail": 16.53289686799446,
+                "peak": {
+                  "frame": 479,
+                  "value": 16.53289686799446
+                }
+              },
+              "rotation_deg": {
+                "head": 0.0,
+                "tail": 178.27724293871844,
+                "peak": {
+                  "frame": 479,
+                  "value": 178.27724293871844
+                }
+              },
+              "unwrapped_roll_travel_deg": {
+                "head": 0.0,
+                "tail": 0.8771875614068241,
+                "peak": {
+                  "frame": 297,
+                  "value": 38.29039563024789
+                }
+              }
+            },
+            "B": {
+              "position_m": {
+                "head": 2.3283064365386963e-10,
+                "tail": 15.343488075274026,
+                "peak": {
+                  "frame": 479,
+                  "value": 15.343488075274026
+                }
+              },
+              "rotation_deg": {
+                "head": 1.2074182697257333e-06,
+                "tail": 6.17488916422183,
+                "peak": {
+                  "frame": 244,
+                  "value": 24.556664254424092
+                }
+              },
+              "unwrapped_roll_travel_deg": {
+                "head": 0.0,
+                "tail": 2.10265227158535,
+                "peak": {
+                  "frame": 238,
+                  "value": 4.49621470631984
+                }
+              }
+            },
+            "door_set_max_delta_m": {
+              "frame": 118,
+              "value": 0.01987984962761402
+            },
+            "roof_impulse_delta_rel": 0.2925692673791097,
+            "roll_direction_same": true
+          }
+        },
+        {
+          "hz": 9600,
+          "motion_sha256": "a738ca36b74a8a4406851c564d8261bf413edd950346fb2d4f7d79a3a44c0cb6",
+          "solve_sha256": "d7860899810acd7db9e8d3b61bbd983e5698e58c8fc0eaa46b9c933050792f39",
+          "events": {
+            "side": 109,
+            "curb": 182,
+            "roof": 316
+          },
+          "frames": 480,
+          "last_pose_s": 3.9916666666666667,
+          "last_window_end_s": 4.0,
+          "head_xyz_m": [
+            23.93157196044922,
+            -3.4270060062408447,
+            -0.0029084293637424707
+          ],
+          "tail_xyz_m": [
+            110.70088958740234,
+            -3.548588275909424,
+            0.19625838100910187
+          ],
+          "head_roll_deg": 0.28772294608640364,
+          "tail_roll_deg": -180.32749891928012,
+          "tail_roll_travel_deg": -180.61522186536652,
+          "tail_pitch_deg": -3.314530508205104,
+          "tail_tilt_deg": 176.6693471572014,
+          "load_peaks_n": {
+            "side": {
+              "frame": 215,
+              "value": 123378.453125
+            },
+            "curb": {
+              "frame": 197,
+              "value": 1069980.75
+            },
+            "roof": {
+              "frame": 321,
+              "value": 113769.796875
+            }
+          },
+          "roof_full_suffix_frame": 317,
+          "roof_full_suffix_s": 1.3583333333333334,
+          "roof_full_suffix_distance_m": 25.2383874733331,
+          "roof_inverted_suffix_frame": 334,
+          "roof_inverted_suffix_distance_m": 22.327564910990155,
+          "roof_supported_s": 1.3617708333333334,
+          "roof_impulse_ns": 13557.329703378698,
+          "roof_duty_peak_disagreement_frames": [],
+          "roof_impulse_inconsistent_frames": [],
+          "roof_first_set_frame": 318,
+          "roof_max_set_m": 0.09831740707159042,
+          "roof_shrink_frames": [],
+          "roof_growth_without_load_frames": [],
+          "door_first_set_frame": 111,
+          "door_tail_set_m": 0.010083138942718506,
+          "door_shrink_frames": [],
+          "door_growth_without_load_frames": [],
+          "door_post_contact_set_spread_m": 0.0,
+          "versus_spring": {
+            "A": {
+              "position_m": {
+                "head": 4.656612873077393e-10,
+                "tail": 16.533704136055913,
+                "peak": {
+                  "frame": 479,
+                  "value": 16.533704136055913
+                }
+              },
+              "rotation_deg": {
+                "head": 0.0,
+                "tail": 178.2492505092296,
+                "peak": {
+                  "frame": 479,
+                  "value": 178.2492505092296
+                }
+              },
+              "unwrapped_roll_travel_deg": {
+                "head": 0.0,
+                "tail": 0.8710950326671727,
+                "peak": {
+                  "frame": 297,
+                  "value": 38.32307125523724
+                }
+              }
+            },
+            "B": {
+              "position_m": {
+                "head": 2.3283064365386963e-10,
+                "tail": 15.344052812301362,
+                "peak": {
+                  "frame": 479,
+                  "value": 15.344052812301362
+                }
+              },
+              "rotation_deg": {
+                "head": 1.2074182697257333e-06,
+                "tail": 6.174548536314017,
+                "peak": {
+                  "frame": 244,
+                  "value": 24.558292491745796
+                }
+              },
+              "unwrapped_roll_travel_deg": {
+                "head": 0.0,
+                "tail": 2.102687796573162,
+                "peak": {
+                  "frame": 238,
+                  "value": 4.496276604909194
+                }
+              }
+            },
+            "door_set_max_delta_m": {
+              "frame": 118,
+              "value": 0.01987961120903492
+            },
+            "roof_impulse_delta_rel": 0.2923191992637668,
+            "roll_direction_same": true
+          }
+        },
+        {
+          "hz": 19200,
+          "motion_sha256": "94f93a4ff6918dcf647d19151944c52b1fe4bdf67920ff7611091c1180215b48",
+          "solve_sha256": "273227b768b91a009f1b392f63bd37eb5ac2a0521bc2581d74bd3ce108bfb542",
+          "events": {
+            "side": 109,
+            "curb": 182,
+            "roof": 316
+          },
+          "frames": 480,
+          "last_pose_s": 3.9916666666666667,
+          "last_window_end_s": 4.0,
+          "head_xyz_m": [
+            23.93157196044922,
+            -3.4270060062408447,
+            -0.0029084293637424707
+          ],
+          "tail_xyz_m": [
+            110.70147705078125,
+            -3.5488274097442627,
+            0.19625578820705414
+          ],
+          "head_roll_deg": 0.28772294608640364,
+          "tail_roll_deg": -180.33028563646147,
+          "tail_roll_travel_deg": -180.61800858254787,
+          "tail_pitch_deg": -3.327615443107556,
+          "tail_tilt_deg": 176.65605166640796,
+          "load_peaks_n": {
+            "side": {
+              "frame": 215,
+              "value": 123379.3984375
+            },
+            "curb": {
+              "frame": 197,
+              "value": 1070237.5
+            },
+            "roof": {
+              "frame": 321,
+              "value": 113433.78125
+            }
+          },
+          "roof_full_suffix_frame": 317,
+          "roof_full_suffix_s": 1.3583333333333334,
+          "roof_full_suffix_distance_m": 25.238747701727046,
+          "roof_inverted_suffix_frame": 334,
+          "roof_inverted_suffix_distance_m": 22.327917107214752,
+          "roof_supported_s": 1.3617708333333334,
+          "roof_impulse_ns": 13559.996574178262,
+          "roof_duty_peak_disagreement_frames": [],
+          "roof_impulse_inconsistent_frames": [],
+          "roof_first_set_frame": 318,
+          "roof_max_set_m": 0.09834832698106766,
+          "roof_shrink_frames": [],
+          "roof_growth_without_load_frames": [],
+          "door_first_set_frame": 111,
+          "door_tail_set_m": 0.010083260014653206,
+          "door_shrink_frames": [],
+          "door_growth_without_load_frames": [],
+          "door_post_contact_set_spread_m": 0.0,
+          "versus_spring": {
+            "A": {
+              "position_m": {
+                "head": 4.656612873077393e-10,
+                "tail": 16.533970545702893,
+                "peak": {
+                  "frame": 479,
+                  "value": 16.533970545702893
+                }
+              },
+              "rotation_deg": {
+                "head": 0.0,
+                "tail": 178.24164244064906,
+                "peak": {
+                  "frame": 479,
+                  "value": 178.24164244064906
+                }
+              },
+              "unwrapped_roll_travel_deg": {
+                "head": 0.0,
+                "tail": 0.8683083154858074,
+                "peak": {
+                  "frame": 297,
+                  "value": 38.33964129416369
+                }
+              }
+            },
+            "B": {
+              "position_m": {
+                "head": 2.3283064365386963e-10,
+                "tail": 15.344322569484437,
+                "peak": {
+                  "frame": 479,
+                  "value": 15.344322569484437
+                }
+              },
+              "rotation_deg": {
+                "head": 1.2074182697257333e-06,
+                "tail": 6.174345851987709,
+                "peak": {
+                  "frame": 244,
+                  "value": 24.559258918194953
+                }
+              },
+              "unwrapped_roll_travel_deg": {
+                "head": 0.0,
+                "tail": 2.102702830993464,
+                "peak": {
+                  "frame": 238,
+                  "value": 4.496164333674711
+                }
+              }
+            },
+            "door_set_max_delta_m": {
+              "frame": 118,
+              "value": 0.01987949013710022
+            },
+            "roof_impulse_delta_rel": 0.2921799909311389,
+            "roll_direction_same": true
+          }
+        }
+      ],
+      "cross_frequency": [
+        {
+          "rates_hz": [
+            4800,
+            9600
+          ],
+          "A": {
+            "position_m": {
+              "head": 0.0,
+              "tail": 0.0008998417859528541,
+              "peak": {
+                "frame": 479,
+                "value": 0.0008998417859528541
+              }
+            },
+            "rotation_deg": {
+              "head": 0.0,
+              "tail": 0.039262378017103194,
+              "peak": {
+                "frame": 415,
+                "value": 0.06044739175158782
+              }
+            },
+            "unwrapped_roll_travel_deg": {
+              "head": 0.0,
+              "tail": 0.006092528739651374,
+              "peak": {
+                "frame": 320,
+                "value": 0.05335743779613961
+              }
+            }
+          },
+          "B": {
+            "position_m": {
+              "head": 0.0,
+              "tail": 0.0013550441025978602,
+              "peak": {
+                "frame": 479,
+                "value": 0.0013550441025978602
+              }
+            },
+            "rotation_deg": {
+              "head": 0.0,
+              "tail": 0.0003773312491819611,
+              "peak": {
+                "frame": 257,
+                "value": 0.0018306754602251986
+              }
+            },
+            "unwrapped_roll_travel_deg": {
+              "head": 0.0,
+              "tail": 3.5524987811999916e-05,
+              "peak": {
+                "frame": 327,
+                "value": 0.0004082905658933794
+              }
+            }
+          },
+          "peak_load_relative_by_event": {
+            "side": 2.8051393191755904e-05,
+            "curb": 0.00027609694226140213,
+            "roof": 0.0029043022320153896
+          },
+          "sample_peak_load_delta_n": {
+            "side": {
+              "frame": 225,
+              "value": 14.970703125
+            },
+            "curb": {
+              "frame": 197,
+              "value": 295.5
+            },
+            "roof": {
+              "frame": 320,
+              "value": 3032.7265625
+            }
+          },
+          "sample_peak_load_delta_relative": {
+            "side": 0.00012133968894740914,
+            "curb": 0.00027609694226140213,
+            "roof": 0.026656693127720767
+          },
+          "contact_start_spread_frames": {
+            "side": 0,
+            "curb": 0,
+            "roof": 0
+          },
+          "continuous_top_start_delta_frames": 0,
+          "roof_impulse_relative": 0.00035336286512604575,
+          "roof_set_max_delta_m": {
+            "frame": 322,
+            "value": 0.0006691701710224152
+          },
+          "door_set_max_delta_m": {
+            "frame": 111,
+            "value": 4.0885061025619507e-07
+          }
+        },
+        {
+          "rates_hz": [
+            4800,
+            19200
+          ],
+          "A": {
+            "position_m": {
+              "head": 0.0,
+              "tail": 0.0014490546031547388,
+              "peak": {
+                "frame": 479,
+                "value": 0.0014490546031547388
+              }
+            },
+            "rotation_deg": {
+              "head": 0.0,
+              "tail": 0.05415004949456527,
+              "peak": {
+                "frame": 415,
+                "value": 0.08673769700959447
+              }
+            },
+            "unwrapped_roll_travel_deg": {
+              "head": 0.0,
+              "tail": 0.008879245921016576,
+              "peak": {
+                "frame": 320,
+                "value": 0.08145683604157207
+              }
+            }
+          },
+          "B": {
+            "position_m": {
+              "head": 0.0,
+              "tail": 0.0019688262835988873,
+              "peak": {
+                "frame": 479,
+                "value": 0.0019688262835988873
+              }
+            },
+            "rotation_deg": {
+              "head": 0.0,
+              "tail": 0.0005990985097193719,
+              "peak": {
+                "frame": 257,
+                "value": 0.002899916562550971
+              }
+            },
+            "unwrapped_roll_travel_deg": {
+              "head": 0.0,
+              "tail": 5.055940811396157e-05,
+              "peak": {
+                "frame": 328,
+                "value": 0.0006280572385238287
+              }
+            }
+          },
+          "peak_load_relative_by_event": {
+            "side": 3.571301251101547e-05,
+            "curb": 3.620560579569994e-05,
+            "roof": 4.9310479716588705e-05
+          },
+          "sample_peak_load_delta_n": {
+            "side": {
+              "frame": 225,
+              "value": 23.8935546875
+            },
+            "curb": {
+              "frame": 189,
+              "value": 516.625
+            },
+            "roof": {
+              "frame": 320,
+              "value": 4678.734375
+            }
+          },
+          "sample_peak_load_delta_relative": {
+            "side": 0.00019365919262123572,
+            "curb": 0.00048270247985041244,
+            "roof": 0.04124435959736203
+          },
+          "contact_start_spread_frames": {
+            "side": 0,
+            "curb": 0,
+            "roof": 0
+          },
+          "continuous_top_start_delta_frames": 0,
+          "roof_impulse_relative": 0.0005499653061276273,
+          "roof_set_max_delta_m": {
+            "frame": 322,
+            "value": 0.001024678349494934
+          },
+          "door_set_max_delta_m": {
+            "frame": 111,
+            "value": 6.1793252825737e-07
+          }
+        },
+        {
+          "rates_hz": [
+            9600,
+            19200
+          ],
+          "A": {
+            "position_m": {
+              "head": 0.0,
+              "tail": 0.0006342751257484007,
+              "peak": {
+                "frame": 479,
+                "value": 0.0006342751257484007
+              }
+            },
+            "rotation_deg": {
+              "head": 0.0,
+              "tail": 0.015297474336351672,
+              "peak": {
+                "frame": 320,
+                "value": 0.029198310508298672
+              }
+            },
+            "unwrapped_roll_travel_deg": {
+              "head": 0.0,
+              "tail": 0.0027867171813652026,
+              "peak": {
+                "frame": 320,
+                "value": 0.028099398245432457
+              }
+            }
+          },
+          "B": {
+            "position_m": {
+              "head": 0.0,
+              "tail": 0.0006139141377521582,
+              "peak": {
+                "frame": 478,
+                "value": 0.000613939831440707
+              }
+            },
+            "rotation_deg": {
+              "head": 0.0,
+              "tail": 0.00022181690002080322,
+              "peak": {
+                "frame": 257,
+                "value": 0.0010692580158351414
+              }
+            },
+            "unwrapped_roll_travel_deg": {
+              "head": 0.0,
+              "tail": 1.5034420301961661e-05,
+              "peak": {
+                "frame": 230,
+                "value": 0.00022667690307979818
+              }
+            }
+          },
+          "peak_load_relative_by_event": {
+            "side": 7.661834244384524e-06,
+            "curb": 0.00023990002219133604,
+            "roof": 0.0029534694991956755
+          },
+          "sample_peak_load_delta_n": {
+            "side": {
+              "frame": 225,
+              "value": 8.9228515625
+            },
+            "curb": {
+              "frame": 189,
+              "value": 387.75
+            },
+            "roof": {
+              "frame": 320,
+              "value": 1646.0078125
+            }
+          },
+          "sample_peak_load_delta_relative": {
+            "side": 7.232043335841054e-05,
+            "curb": 0.00036230275990142374,
+            "roof": 0.014467880384004596
+          },
+          "contact_start_spread_frames": {
+            "side": 0,
+            "curb": 0,
+            "roof": 0
+          },
+          "continuous_top_start_delta_frames": 0,
+          "roof_impulse_relative": 0.00019667193756092802,
+          "roof_set_max_delta_m": {
+            "frame": 325,
+            "value": 0.0004159339005127549
+          },
+          "door_set_max_delta_m": {
+            "frame": 111,
+            "value": 2.0908191800117493e-07
+          }
+        }
+      ],
+      "checks": {
+        "settings_equal_when_recorded": true,
+        "hz4800.events_in_order": true,
+        "hz4800.roof_count_matches_peak_windows": true,
+        "hz4800.roof_contact_and_slide": true,
+        "hz4800.one_roll_and_inverted_end": true,
+        "hz4800.roof_damage_supported": true,
+        "hz4800.door_damage_retained": true,
+        "hz4800.spring_head_retained": true,
+        "hz9600.events_in_order": true,
+        "hz9600.roof_count_matches_peak_windows": true,
+        "hz9600.roof_contact_and_slide": true,
+        "hz9600.one_roll_and_inverted_end": true,
+        "hz9600.roof_damage_supported": true,
+        "hz9600.door_damage_retained": true,
+        "hz9600.spring_head_retained": true,
+        "hz19200.events_in_order": true,
+        "hz19200.roof_count_matches_peak_windows": true,
+        "hz19200.roof_contact_and_slide": true,
+        "hz19200.one_roll_and_inverted_end": true,
+        "hz19200.roof_damage_supported": true,
+        "hz19200.door_damage_retained": true,
+        "hz19200.spring_head_retained": true,
+        "4800_vs_9600.A.motion": true,
+        "4800_vs_9600.B.motion": true,
+        "4800_vs_9600.end_roll_spread": true,
+        "4800_vs_9600.events": true,
+        "4800_vs_9600.loads": true,
+        "4800_vs_9600.damage": true,
+        "4800_vs_19200.A.motion": true,
+        "4800_vs_19200.B.motion": true,
+        "4800_vs_19200.end_roll_spread": true,
+        "4800_vs_19200.events": true,
+        "4800_vs_19200.loads": true,
+        "4800_vs_19200.damage": true,
+        "9600_vs_19200.A.motion": true,
+        "9600_vs_19200.B.motion": true,
+        "9600_vs_19200.end_roll_spread": true,
+        "9600_vs_19200.events": true,
+        "9600_vs_19200.loads": true,
+        "9600_vs_19200.damage": true
+      },
+      "failed": [],
+      "compared_settings": [
+        "arm",
+        "bending",
+        "damper",
+        "facets",
+        "friction",
+        "gain",
+        "height",
+        "limit",
+        "mass",
+        "mu",
+        "pair",
+        "pairc",
+        "pairk",
+        "pedal",
+        "rimstop",
+        "roof_c",
+        "shell",
+        "shock",
+        "speed",
+        "spring",
+        "steer",
+        "top",
+        "trip",
+        "wall",
+        "yield_n"
+      ]
+    },
+    "supplemental": [
+      {
+        "hz": 4800,
+        "max_wheel_center_offset_from_nominal": {
+          "A": {
+            "frame": 190,
+            "wheel": "FL",
+            "value_mm": 179.61567183524238,
+            "local_xyz_mm": [
+              -59.75803727349671,
+              62.13430994141689,
+              157.57567730506128
+            ]
+          },
+          "B": {
+            "frame": 242,
+            "wheel": "FL",
+            "value_mm": 58.77287979101793,
+            "local_xyz_mm": [
+              -14.332537964952152,
+              -2.910242420423592,
+              56.92416221137572
+            ]
+          }
+        },
+        "max_wheel_center_step": {
+          "A": {
+            "frame": 189,
+            "wheel": "FL",
+            "value_mm": 90.27979643888305,
+            "local_xyz_mm": [
+              -11.837490850859611,
+              6.052787441676699,
+              89.29546024064078
+            ]
+          },
+          "B": {
+            "frame": 223,
+            "wheel": "RL",
+            "value_mm": 6.459425090113051,
+            "local_xyz_mm": [
+              -6.021084740794436,
+              -0.843313809179902,
+              2.1816353632541086
+            ]
+          }
+        },
+        "B_peak_top_axis_tilt_deg": {
+          "frame": 271,
+          "value": 3.3200342473898496
+        },
+        "stable_inverted_top_suffix": {
+          "start_frame": 334,
+          "distance_m": 22.327216215485393,
+          "net_progress_m": 22.32721401316538,
+          "required_net_progress_m": 17.088894118352364
+        },
+        "teacher_peaks_disagree_frames": {
+          "side": [],
+          "curb": [],
+          "roof": []
+        },
+        "A_roof_window_invalid_frames": [],
+        "B_roof_window_invalid_frames": [],
+        "pair_window_invalid_frames": [],
+        "pair_impulse_by_car_ns": {
+          "A": 7016.0428730345075,
+          "B": 7016.0428730345075
+        },
+        "checks": {
+          "both_wheel_center_travel_within_limit": true,
+          "both_wheel_frame_steps_within_limit": true,
+          "roof_inverted_supported_net_progress": true,
+          "teacher_peaks_match_native_export": true,
+          "all_logged_force_peaks_nonnegative": true,
+          "both_roof_peak_duty_impulse_consistent": true,
+          "pair_load_reported_symmetrically": true,
+          "B_remains_upright_without_roof_load": true
+        }
+      },
+      {
+        "hz": 9600,
+        "max_wheel_center_offset_from_nominal": {
+          "A": {
+            "frame": 190,
+            "wheel": "FL",
+            "value_mm": 179.6180010854958,
+            "local_xyz_mm": [
+              -59.76002417733128,
+              62.13593185201671,
+              157.57693929365263
+            ]
+          },
+          "B": {
+            "frame": 242,
+            "wheel": "FL",
+            "value_mm": 58.77672801452423,
+            "local_xyz_mm": [
+              -14.33287436867503,
+              -2.911842677498777,
+              56.927968878633216
+            ]
+          }
+        },
+        "max_wheel_center_step": {
+          "A": {
+            "frame": 189,
+            "wheel": "FL",
+            "value_mm": 90.28324981251544,
+            "local_xyz_mm": [
+              -11.837995885658037,
+              6.051321596514114,
+              89.29898407628036
+            ]
+          },
+          "B": {
+            "frame": 223,
+            "wheel": "RL",
+            "value_mm": 6.459209831234517,
+            "local_xyz_mm": [
+              -6.020932049920269,
+              -0.8429472008368855,
+              2.181561117814673
+            ]
+          }
+        },
+        "B_peak_top_axis_tilt_deg": {
+          "frame": 271,
+          "value": 3.3201829578124675
+        },
+        "stable_inverted_top_suffix": {
+          "start_frame": 334,
+          "distance_m": 22.327564910990155,
+          "net_progress_m": 22.327562694600925,
+          "required_net_progress_m": 17.088894118352364
+        },
+        "teacher_peaks_disagree_frames": {
+          "side": [],
+          "curb": [],
+          "roof": []
+        },
+        "A_roof_window_invalid_frames": [],
+        "B_roof_window_invalid_frames": [],
+        "pair_window_invalid_frames": [],
+        "pair_impulse_by_car_ns": {
+          "A": 7016.38457553079,
+          "B": 7016.38457553079
+        },
+        "checks": {
+          "both_wheel_center_travel_within_limit": true,
+          "both_wheel_frame_steps_within_limit": true,
+          "roof_inverted_supported_net_progress": true,
+          "teacher_peaks_match_native_export": true,
+          "all_logged_force_peaks_nonnegative": true,
+          "both_roof_peak_duty_impulse_consistent": true,
+          "pair_load_reported_symmetrically": true,
+          "B_remains_upright_without_roof_load": true
+        }
+      },
+      {
+        "hz": 19200,
+        "max_wheel_center_offset_from_nominal": {
+          "A": {
+            "frame": 190,
+            "wheel": "FL",
+            "value_mm": 179.61892647448423,
+            "local_xyz_mm": [
+              -59.76082667808402,
+              62.13651054083791,
+              157.57746158764746
+            ]
+          },
+          "B": {
+            "frame": 242,
+            "wheel": "FL",
+            "value_mm": 58.77784784907334,
+            "local_xyz_mm": [
+              -14.33304420480308,
+              -2.9124962295457024,
+              56.929048888110344
+            ]
+          }
+        },
+        "max_wheel_center_step": {
+          "A": {
+            "frame": 189,
+            "wheel": "FL",
+            "value_mm": 90.28520780623757,
+            "local_xyz_mm": [
+              -11.838228885502788,
+              6.050864561863323,
+              89.3009637323357
+            ]
+          },
+          "B": {
+            "frame": 223,
+            "wheel": "RL",
+            "value_mm": 6.459012343532546,
+            "local_xyz_mm": [
+              -6.02079135638478,
+              -0.8428959675942371,
+              2.181384488026239
+            ]
+          }
+        },
+        "B_peak_top_axis_tilt_deg": {
+          "frame": 271,
+          "value": 3.320263612353578
+        },
+        "stable_inverted_top_suffix": {
+          "start_frame": 334,
+          "distance_m": 22.327917107214752,
+          "net_progress_m": 22.327914884227884,
+          "required_net_progress_m": 17.088894118352364
+        },
+        "teacher_peaks_disagree_frames": {
+          "side": [],
+          "curb": [],
+          "roof": []
+        },
+        "A_roof_window_invalid_frames": [],
+        "B_roof_window_invalid_frames": [],
+        "pair_window_invalid_frames": [],
+        "pair_impulse_by_car_ns": {
+          "A": 7016.479085943573,
+          "B": 7016.479085943573
+        },
+        "checks": {
+          "both_wheel_center_travel_within_limit": true,
+          "both_wheel_frame_steps_within_limit": true,
+          "roof_inverted_supported_net_progress": true,
+          "teacher_peaks_match_native_export": true,
+          "all_logged_force_peaks_nonnegative": true,
+          "both_roof_peak_duty_impulse_consistent": true,
+          "pair_load_reported_symmetrically": true,
+          "B_remains_upright_without_roof_load": true
+        }
+      }
+    ],
+    "cross_frequency": [
+      {
+        "rates_hz": [
+          4800,
+          9600
+        ],
+        "pair_impulse_relative": 4.870065096979499e-05
+      },
+      {
+        "rates_hz": [
+          4800,
+          19200
+        ],
+        "pair_impulse_relative": 6.21697725772216e-05
+      },
+      {
+        "rates_hz": [
+          9600,
+          19200
+        ],
+        "pair_impulse_relative": 1.3469777594363883e-05
+      }
+    ]
+  },
+  "runs": [
+    {
+      "hz": 4800,
+      "hashes": {
+        "motion_sha256": "3ecb190fbc1588984b0293a0af5f0c6a973f521dd097a4fc8d34dd110add9916",
+        "solve_sha256": "dc51afc6d3038f3b28212a78fb8000828f466620aec6dfa1f3f80cc38ef7093f"
+      },
+      "wheel": {
+        "A": {
+          "FL": {
+            "offset": {
+              "frame": 190,
+              "wheel": "FL",
+              "value_mm": 179.61567183524238,
+              "local_xyz_mm": [
+                -59.75803727349671,
+                62.13430994141689,
+                157.57567730506128
+              ]
+            },
+            "frame_step": {
+              "frame": 189,
+              "wheel": "FL",
+              "value_mm": 90.27979643888305,
+              "local_xyz_mm": [
+                -11.837490850859611,
+                6.052787441676699,
+                89.29546024064078
+              ]
+            },
+            "over_offset_limit_windows": [],
+            "over_step_limit_destination_windows": []
+          },
+          "FR": {
+            "offset": {
+              "frame": 223,
+              "wheel": "FR",
+              "value_mm": 86.73187040550168,
+              "local_xyz_mm": [
+                1.812146972376194,
+                13.668962200557244,
+                -85.62880905248527
+              ]
+            },
+            "frame_step": {
+              "frame": 184,
+              "wheel": "FR",
+              "value_mm": 26.515656905584734,
+              "local_xyz_mm": [
+                -20.031108149473063,
+                -17.3006237127874,
+                -1.5884541502150795
+              ]
+            },
+            "over_offset_limit_windows": [],
+            "over_step_limit_destination_windows": []
+          },
+          "RL": {
+            "offset": {
+              "frame": 199,
+              "wheel": "RL",
+              "value_mm": 72.70260820504986,
+              "local_xyz_mm": [
+                21.320484459804057,
+                21.405931090378473,
+                -66.12784811537576
+              ]
+            },
+            "frame_step": {
+              "frame": 190,
+              "wheel": "RL",
+              "value_mm": 20.50141299243271,
+              "local_xyz_mm": [
+                12.397004200096928,
+                4.060884861993519,
+                -15.81554411604924
+              ]
+            },
+            "over_offset_limit_windows": [],
+            "over_step_limit_destination_windows": []
+          },
+          "RR": {
+            "offset": {
+              "frame": 198,
+              "wheel": "RR",
+              "value_mm": 162.80819717294355,
+              "local_xyz_mm": [
+                -44.06826133526786,
+                -64.28342332327641,
+                142.94103293117428
+              ]
+            },
+            "frame_step": {
+              "frame": 199,
+              "wheel": "RR",
+              "value_mm": 89.5605033620226,
+              "local_xyz_mm": [
+                78.10109681293054,
+                29.924466886627087,
+                -32.028561013996146
+              ]
+            },
+            "over_offset_limit_windows": [],
+            "over_step_limit_destination_windows": []
+          }
+        },
+        "B": {
+          "FL": {
+            "offset": {
+              "frame": 242,
+              "wheel": "FL",
+              "value_mm": 58.77287979101793,
+              "local_xyz_mm": [
+                -14.332537964952152,
+                -2.910242420423592,
+                56.92416221137572
+              ]
+            },
+            "frame_step": {
+              "frame": 223,
+              "wheel": "FL",
+              "value_mm": 4.524694172321573,
+              "local_xyz_mm": [
+                -4.25617270082701,
+                -0.5740466848889181,
+                1.42419159432422
+              ]
+            },
+            "over_offset_limit_windows": [],
+            "over_step_limit_destination_windows": []
+          },
+          "FR": {
+            "offset": {
+              "frame": 280,
+              "wheel": "FR",
+              "value_mm": 39.005536336052025,
+              "local_xyz_mm": [
+                0.003857367244286536,
+                -4.580368150526426,
+                -38.73566931898087
+              ]
+            },
+            "frame_step": {
+              "frame": 218,
+              "wheel": "FR",
+              "value_mm": 3.941997141854129,
+              "local_xyz_mm": [
+                3.705950785732437,
+                -0.2966920420858221,
+                -1.310436596054232
+              ]
+            },
+            "over_offset_limit_windows": [],
+            "over_step_limit_destination_windows": []
+          },
+          "RL": {
+            "offset": {
+              "frame": 234,
+              "wheel": "RL",
+              "value_mm": 44.019597323416946,
+              "local_xyz_mm": [
+                -11.770349549216741,
+                -17.744967248650045,
+                38.526613624212644
+              ]
+            },
+            "frame_step": {
+              "frame": 223,
+              "wheel": "RL",
+              "value_mm": 6.459425090113051,
+              "local_xyz_mm": [
+                -6.021084740794436,
+                -0.843313809179902,
+                2.1816353632541086
+              ]
+            },
+            "over_offset_limit_windows": [],
+            "over_step_limit_destination_windows": []
+          },
+          "RR": {
+            "offset": {
+              "frame": 267,
+              "wheel": "RR",
+              "value_mm": 49.61738435777329,
+              "local_xyz_mm": [
+                1.8024716441691346,
+                -4.017047263083384,
+                -49.42164766339874
+              ]
+            },
+            "frame_step": {
+              "frame": 218,
+              "wheel": "RR",
+              "value_mm": 4.668607790094031,
+              "local_xyz_mm": [
+                3.7022774551658255,
+                -2.835231557253959,
+                -0.2247273001858563
+              ]
+            },
+            "over_offset_limit_windows": [],
+            "over_step_limit_destination_windows": []
+          }
+        }
+      },
+      "load_history": {
+        "A": {
+          "curb": {
+            "peak_n": {
+              "frame": 197,
+              "value": 1070276.2897498857
+            },
+            "positive_windows": [
+              [
+                182,
+                186
+              ],
+              [
+                187,
+                191
+              ],
+              [
+                195,
+                199
+              ]
+            ],
+            "positive_window_count": 12
+          },
+          "roof": {
+            "peak_n": {
+              "frame": 321,
+              "value": 113439.37689330337
+            },
+            "positive_windows": [
+              [
+                316,
+                480
+              ]
+            ],
+            "positive_window_count": 164,
+            "loaded_duration_s": 1.361875,
+            "impulse_ns": 13552.539046511254
+          },
+          "shell": {
+            "peak_n": {
+              "frame": 194,
+              "value": 128734.25522665223
+            },
+            "positive_windows": [
+              [
+                193,
+                197
+              ],
+              [
+                278,
+                286
+              ],
+              [
+                317,
+                344
+              ],
+              [
+                348,
+                480
+              ]
+            ],
+            "positive_window_count": 171
+          },
+          "pair": {
+            "peak_n": {
+              "frame": 215,
+              "value": 123374.99549276839
+            },
+            "positive_windows": [
+              [
+                109,
+                124
+              ],
+              [
+                130,
+                149
+              ],
+              [
+                215,
+                228
+              ]
+            ],
+            "positive_window_count": 47,
+            "impulse_ns": 7016.0428730345075
+          },
+          "body_frame_step_m": {
+            "frame": 182,
+            "value": 0.2112287909758694
+          },
+          "sample_velocity_closure_m": {
+            "frame": 198,
+            "value": 0.003570719772498644
+          }
+        },
+        "B": {
+          "curb": {
+            "peak_n": {
+              "frame": 0,
+              "value": 0.0
+            },
+            "positive_windows": [],
+            "positive_window_count": 0
+          },
+          "roof": {
+            "peak_n": {
+              "frame": 0,
+              "value": 0.0
+            },
+            "positive_windows": [],
+            "positive_window_count": 0,
+            "loaded_duration_s": 0.0,
+            "impulse_ns": 0.0
+          },
+          "shell": {
+            "peak_n": {
+              "frame": 0,
+              "value": 0.0
+            },
+            "positive_windows": [],
+            "positive_window_count": 0
+          },
+          "pair": {
+            "peak_n": {
+              "frame": 215,
+              "value": 123374.99549276839
+            },
+            "positive_windows": [
+              [
+                109,
+                124
+              ],
+              [
+                130,
+                149
+              ],
+              [
+                215,
+                228
+              ]
+            ],
+            "positive_window_count": 47,
+            "impulse_ns": 7016.0428730345075
+          },
+          "body_frame_step_m": {
+            "frame": 215,
+            "value": 0.20953163764259158
+          },
+          "sample_velocity_closure_m": {
+            "frame": 216,
+            "value": 0.0007065320745184088
+          }
+        }
+      },
+      "damage": {
+        "A_door": {
+          "peak_m": {
+            "frame": 114,
+            "value": 0.010082900524139404
+          },
+          "last_m": 0.010082900524139404,
+          "shrink_frames": [],
+          "growth_without_pair_load_frames": [],
+          "growth_frames": [
+            111,
+            112,
+            113,
+            114
+          ]
+        },
+        "B_door": "not_exported",
+        "roof_point_data": "cap",
+        "A_roof_teacher_cap_mismatch_frames": [],
+        "A_roof_points": {
+          "first_state_set_frame": 318,
+          "max_set_m": {
+            "frame": 325,
+            "value": 0.09824817817398902
+          },
+          "shrink_frames": [],
+          "growth_without_top_load_frames": [],
+          "negative_set_frames": []
+        },
+        "B_roof_points": {
+          "first_state_set_frame": null,
+          "max_set_m": {
+            "frame": 0,
+            "value": 0.0
+          },
+          "shrink_frames": [],
+          "growth_without_top_load_frames": [],
+          "negative_set_frames": []
+        }
+      },
+      "events": {
+        "side": 109,
+        "curb": 182,
+        "roof": 316
+      },
+      "matched_roof_support": {
+        "start_frame": 334,
+        "distance_m": 22.327216215485393,
+        "net_progress_m": 22.32721401316538,
+        "required_net_progress_m": 17.088894118352364
+      },
+      "tail_tilt_deg": 176.6970672659535
+    },
+    {
+      "hz": 9600,
+      "hashes": {
+        "motion_sha256": "a738ca36b74a8a4406851c564d8261bf413edd950346fb2d4f7d79a3a44c0cb6",
+        "solve_sha256": "d7860899810acd7db9e8d3b61bbd983e5698e58c8fc0eaa46b9c933050792f39"
+      },
+      "wheel": {
+        "A": {
+          "FL": {
+            "offset": {
+              "frame": 190,
+              "wheel": "FL",
+              "value_mm": 179.6180010854958,
+              "local_xyz_mm": [
+                -59.76002417733128,
+                62.13593185201671,
+                157.57693929365263
+              ]
+            },
+            "frame_step": {
+              "frame": 189,
+              "wheel": "FL",
+              "value_mm": 90.28324981251544,
+              "local_xyz_mm": [
+                -11.837995885658037,
+                6.051321596514114,
+                89.29898407628036
+              ]
+            },
+            "over_offset_limit_windows": [],
+            "over_step_limit_destination_windows": []
+          },
+          "FR": {
+            "offset": {
+              "frame": 223,
+              "wheel": "FR",
+              "value_mm": 86.73020577400628,
+              "local_xyz_mm": [
+                1.8119652631418681,
+                13.666775478986203,
+                -85.62747586781721
+              ]
+            },
+            "frame_step": {
+              "frame": 184,
+              "wheel": "FR",
+              "value_mm": 26.51539747461756,
+              "local_xyz_mm": [
+                -20.03001791079995,
+                -17.30148303326906,
+                -1.5885120646351725
+              ]
+            },
+            "over_offset_limit_windows": [],
+            "over_step_limit_destination_windows": []
+          },
+          "RL": {
+            "offset": {
+              "frame": 199,
+              "wheel": "RL",
+              "value_mm": 72.70502374317091,
+              "local_xyz_mm": [
+                21.32255027686858,
+                21.409786877287672,
+                -66.1285895286946
+              ]
+            },
+            "frame_step": {
+              "frame": 190,
+              "wheel": "RL",
+              "value_mm": 20.501317044594508,
+              "local_xyz_mm": [
+                12.396968586837032,
+                4.0610155066955755,
+                -15.815414110112169
+              ]
+            },
+            "over_offset_limit_windows": [],
+            "over_step_limit_destination_windows": []
+          },
+          "RR": {
+            "offset": {
+              "frame": 198,
+              "wheel": "RR",
+              "value_mm": 162.81400777486607,
+              "local_xyz_mm": [
+                -44.06575434359672,
+                -64.29006840428309,
+                142.94543548646993
+              ]
+            },
+            "frame_step": {
+              "frame": 199,
+              "wheel": "RR",
+              "value_mm": 89.57468093092103,
+              "local_xyz_mm": [
+                78.11114631177118,
+                29.942190678529435,
+                -32.02713697956733
+              ]
+            },
+            "over_offset_limit_windows": [],
+            "over_step_limit_destination_windows": []
+          }
+        },
+        "B": {
+          "FL": {
+            "offset": {
+              "frame": 242,
+              "wheel": "FL",
+              "value_mm": 58.77672801452423,
+              "local_xyz_mm": [
+                -14.33287436867503,
+                -2.911842677498777,
+                56.927968878633216
+              ]
+            },
+            "frame_step": {
+              "frame": 223,
+              "wheel": "FL",
+              "value_mm": 4.524802086642027,
+              "local_xyz_mm": [
+                -4.256231096076535,
+                -0.5740974887525896,
+                1.424339444612538
+              ]
+            },
+            "over_offset_limit_windows": [],
+            "over_step_limit_destination_windows": []
+          },
+          "FR": {
+            "offset": {
+              "frame": 280,
+              "wheel": "FR",
+              "value_mm": 39.00645391266698,
+              "local_xyz_mm": [
+                0.003934197479127377,
+                -4.580094123153411,
+                -38.736625681467906
+              ]
+            },
+            "frame_step": {
+              "frame": 218,
+              "wheel": "FR",
+              "value_mm": 3.9416242572060387,
+              "local_xyz_mm": [
+                3.7056655739797772,
+                -0.29638940522369595,
+                -1.3101899706864373
+              ]
+            },
+            "over_offset_limit_windows": [],
+            "over_step_limit_destination_windows": []
+          },
+          "RL": {
+            "offset": {
+              "frame": 234,
+              "wheel": "RL",
+              "value_mm": 44.02148612481405,
+              "local_xyz_mm": [
+                -11.770800438936968,
+                -17.746125483693366,
+                38.52810049796027
+              ]
+            },
+            "frame_step": {
+              "frame": 223,
+              "wheel": "RL",
+              "value_mm": 6.459209831234517,
+              "local_xyz_mm": [
+                -6.020932049920269,
+                -0.8429472008368855,
+                2.181561117814673
+              ]
+            },
+            "over_offset_limit_windows": [],
+            "over_step_limit_destination_windows": []
+          },
+          "RR": {
+            "offset": {
+              "frame": 267,
+              "wheel": "RR",
+              "value_mm": 49.61856478332392,
+              "local_xyz_mm": [
+                1.8020435482737351,
+                -4.015566821735206,
+                -49.422968681648584
+              ]
+            },
+            "frame_step": {
+              "frame": 218,
+              "wheel": "RR",
+              "value_mm": 4.668530035761124,
+              "local_xyz_mm": [
+                3.7019854925732787,
+                -2.835506522473885,
+                -0.2244523748789473
+              ]
+            },
+            "over_offset_limit_windows": [],
+            "over_step_limit_destination_windows": []
+          }
+        }
+      },
+      "load_history": {
+        "A": {
+          "curb": {
+            "peak_n": {
+              "frame": 197,
+              "value": 1069980.7714090561
+            },
+            "positive_windows": [
+              [
+                182,
+                186
+              ],
+              [
+                187,
+                191
+              ],
+              [
+                195,
+                199
+              ]
+            ],
+            "positive_window_count": 12
+          },
+          "roof": {
+            "peak_n": {
+              "frame": 321,
+              "value": 113769.80055405121
+            },
+            "positive_windows": [
+              [
+                316,
+                480
+              ]
+            ],
+            "positive_window_count": 164,
+            "loaded_duration_s": 1.3617708333333334,
+            "impulse_ns": 13557.329703378698
+          },
+          "shell": {
+            "peak_n": {
+              "frame": 194,
+              "value": 128737.36779937454
+            },
+            "positive_windows": [
+              [
+                193,
+                197
+              ],
+              [
+                278,
+                286
+              ],
+              [
+                317,
+                344
+              ],
+              [
+                349,
+                480
+              ]
+            ],
+            "positive_window_count": 170
+          },
+          "pair": {
+            "peak_n": {
+              "frame": 215,
+              "value": 123378.45622261528
+            },
+            "positive_windows": [
+              [
+                109,
+                124
+              ],
+              [
+                130,
+                149
+              ],
+              [
+                215,
+                228
+              ]
+            ],
+            "positive_window_count": 47,
+            "impulse_ns": 7016.38457553079
+          },
+          "body_frame_step_m": {
+            "frame": 183,
+            "value": 0.21122943429796395
+          },
+          "sample_velocity_closure_m": {
+            "frame": 198,
+            "value": 0.0035684446836736798
+          }
+        },
+        "B": {
+          "curb": {
+            "peak_n": {
+              "frame": 0,
+              "value": 0.0
+            },
+            "positive_windows": [],
+            "positive_window_count": 0
+          },
+          "roof": {
+            "peak_n": {
+              "frame": 0,
+              "value": 0.0
+            },
+            "positive_windows": [],
+            "positive_window_count": 0,
+            "loaded_duration_s": 0.0,
+            "impulse_ns": 0.0
+          },
+          "shell": {
+            "peak_n": {
+              "frame": 0,
+              "value": 0.0
+            },
+            "positive_windows": [],
+            "positive_window_count": 0
+          },
+          "pair": {
+            "peak_n": {
+              "frame": 215,
+              "value": 123378.45622261528
+            },
+            "positive_windows": [
+              [
+                109,
+                124
+              ],
+              [
+                130,
+                149
+              ],
+              [
+                215,
+                228
+              ]
+            ],
+            "positive_window_count": 47,
+            "impulse_ns": 7016.38457553079
+          },
+          "body_frame_step_m": {
+            "frame": 215,
+            "value": 0.20953165044042277
+          },
+          "sample_velocity_closure_m": {
+            "frame": 216,
+            "value": 0.0007013999842765205
+          }
+        }
+      },
+      "damage": {
+        "A_door": {
+          "peak_m": {
+            "frame": 114,
+            "value": 0.010083138942718506
+          },
+          "last_m": 0.010083138942718506,
+          "shrink_frames": [],
+          "growth_without_pair_load_frames": [],
+          "growth_frames": [
+            111,
+            112,
+            113,
+            114
+          ]
+        },
+        "B_door": "not_exported",
+        "roof_point_data": "cap",
+        "A_roof_teacher_cap_mismatch_frames": [],
+        "A_roof_points": {
+          "first_state_set_frame": 318,
+          "max_set_m": {
+            "frame": 325,
+            "value": 0.09831740659836176
+          },
+          "shrink_frames": [],
+          "growth_without_top_load_frames": [],
+          "negative_set_frames": []
+        },
+        "B_roof_points": {
+          "first_state_set_frame": null,
+          "max_set_m": {
+            "frame": 0,
+            "value": 0.0
+          },
+          "shrink_frames": [],
+          "growth_without_top_load_frames": [],
+          "negative_set_frames": []
+        }
+      },
+      "events": {
+        "side": 109,
+        "curb": 182,
+        "roof": 316
+      },
+      "matched_roof_support": {
+        "start_frame": 334,
+        "distance_m": 22.327564910990155,
+        "net_progress_m": 22.327562694600925,
+        "required_net_progress_m": 17.088894118352364
+      },
+      "tail_tilt_deg": 176.6693471572014
+    },
+    {
+      "hz": 19200,
+      "hashes": {
+        "motion_sha256": "94f93a4ff6918dcf647d19151944c52b1fe4bdf67920ff7611091c1180215b48",
+        "solve_sha256": "273227b768b91a009f1b392f63bd37eb5ac2a0521bc2581d74bd3ce108bfb542"
+      },
+      "wheel": {
+        "A": {
+          "FL": {
+            "offset": {
+              "frame": 190,
+              "wheel": "FL",
+              "value_mm": 179.61892647448423,
+              "local_xyz_mm": [
+                -59.76082667808402,
+                62.13651054083791,
+                157.57746158764746
+              ]
+            },
+            "frame_step": {
+              "frame": 189,
+              "wheel": "FL",
+              "value_mm": 90.28520780623757,
+              "local_xyz_mm": [
+                -11.838228885502788,
+                6.050864561863323,
+                89.3009637323357
+              ]
+            },
+            "over_offset_limit_windows": [],
+            "over_step_limit_destination_windows": []
+          },
+          "FR": {
+            "offset": {
+              "frame": 223,
+              "wheel": "FR",
+              "value_mm": 86.72925153352847,
+              "local_xyz_mm": [
+                1.8120927508800122,
+                13.666953591953801,
+                -85.62647821172864
+              ]
+            },
+            "frame_step": {
+              "frame": 184,
+              "wheel": "FR",
+              "value_mm": 26.514883515895093,
+              "local_xyz_mm": [
+                -20.029151660421853,
+                -17.30170276821252,
+                -1.5884624470641762
+              ]
+            },
+            "over_offset_limit_windows": [],
+            "over_step_limit_destination_windows": []
+          },
+          "RL": {
+            "offset": {
+              "frame": 199,
+              "wheel": "RL",
+              "value_mm": 72.70568365571552,
+              "local_xyz_mm": [
+                21.322954960851348,
+                21.412152802474328,
+                -66.12841855016627
+              ]
+            },
+            "frame_step": {
+              "frame": 190,
+              "wheel": "RL",
+              "value_mm": 20.501042221629483,
+              "local_xyz_mm": [
+                12.396831065768055,
+                4.060957847933588,
+                -15.815180462364298
+              ]
+            },
+            "over_offset_limit_windows": [],
+            "over_step_limit_destination_windows": []
+          },
+          "RR": {
+            "offset": {
+              "frame": 198,
+              "wheel": "RR",
+              "value_mm": 162.81465599111004,
+              "local_xyz_mm": [
+                -44.057460537326065,
+                -64.29479364043111,
+                142.94660502173474
+              ]
+            },
+            "frame_step": {
+              "frame": 199,
+              "wheel": "RR",
+              "value_mm": 89.57807598629208,
+              "local_xyz_mm": [
+                78.11059544052878,
+                29.954803778130312,
+                -32.02618160108494
+              ]
+            },
+            "over_offset_limit_windows": [],
+            "over_step_limit_destination_windows": []
+          }
+        },
+        "B": {
+          "FL": {
+            "offset": {
+              "frame": 242,
+              "wheel": "FL",
+              "value_mm": 58.77784784907334,
+              "local_xyz_mm": [
+                -14.33304420480308,
+                -2.9124962295457024,
+                56.929048888110344
+              ]
+            },
+            "frame_step": {
+              "frame": 223,
+              "wheel": "FL",
+              "value_mm": 4.524732078402568,
+              "local_xyz_mm": [
+                -4.256178179912862,
+                -0.5740819447269674,
+                1.4242814338807364
+              ]
+            },
+            "over_offset_limit_windows": [],
+            "over_step_limit_destination_windows": []
+          },
+          "FR": {
+            "offset": {
+              "frame": 280,
+              "wheel": "FR",
+              "value_mm": 39.00696573167865,
+              "local_xyz_mm": [
+                0.00397733727308669,
+                -4.579933739138009,
+                -38.737160023913034
+              ]
+            },
+            "frame_step": {
+              "frame": 218,
+              "wheel": "FR",
+              "value_mm": 3.9417052193915443,
+              "local_xyz_mm": [
+                3.7058116299661936,
+                -0.29621053524908625,
+                -1.3100608835444616
+              ]
+            },
+            "over_offset_limit_windows": [],
+            "over_step_limit_destination_windows": []
+          },
+          "RL": {
+            "offset": {
+              "frame": 234,
+              "wheel": "RL",
+              "value_mm": 44.020729072747116,
+              "local_xyz_mm": [
+                -11.770815313438154,
+                -17.74652359046902,
+                38.52704758226433
+              ]
+            },
+            "frame_step": {
+              "frame": 223,
+              "wheel": "RL",
+              "value_mm": 6.459012343532546,
+              "local_xyz_mm": [
+                -6.02079135638478,
+                -0.8428959675942371,
+                2.181384488026239
+              ]
+            },
+            "over_offset_limit_windows": [],
+            "over_step_limit_destination_windows": []
+          },
+          "RR": {
+            "offset": {
+              "frame": 267,
+              "wheel": "RR",
+              "value_mm": 49.61914491721767,
+              "local_xyz_mm": [
+                1.801786696647767,
+                -4.014694688605602,
+                -49.42363132725996
+              ]
+            },
+            "frame_step": {
+              "frame": 218,
+              "wheel": "RR",
+              "value_mm": 4.668712027404098,
+              "local_xyz_mm": [
+                3.702130391843639,
+                -2.8356222808323395,
+                -0.22438546535491488
+              ]
+            },
+            "over_offset_limit_windows": [],
+            "over_step_limit_destination_windows": []
+          }
+        }
+      },
+      "load_history": {
+        "A": {
+          "curb": {
+            "peak_n": {
+              "frame": 197,
+              "value": 1070237.4459131004
+            },
+            "positive_windows": [
+              [
+                182,
+                186
+              ],
+              [
+                187,
+                191
+              ],
+              [
+                195,
+                199
+              ]
+            ],
+            "positive_window_count": 12
+          },
+          "roof": {
+            "peak_n": {
+              "frame": 321,
+              "value": 113433.78339739014
+            },
+            "positive_windows": [
+              [
+                316,
+                480
+              ]
+            ],
+            "positive_window_count": 164,
+            "loaded_duration_s": 1.3617708333333334,
+            "impulse_ns": 13559.996574178262
+          },
+          "shell": {
+            "peak_n": {
+              "frame": 194,
+              "value": 128738.07359652435
+            },
+            "positive_windows": [
+              [
+                193,
+                197
+              ],
+              [
+                278,
+                286
+              ],
+              [
+                317,
+                344
+              ],
+              [
+                349,
+                480
+              ]
+            ],
+            "positive_window_count": 170
+          },
+          "pair": {
+            "peak_n": {
+              "frame": 215,
+              "value": 123379.3945667058
+            },
+            "positive_windows": [
+              [
+                109,
+                124
+              ],
+              [
+                130,
+                149
+              ],
+              [
+                215,
+                228
+              ]
+            ],
+            "positive_window_count": 47,
+            "impulse_ns": 7016.479085943573
+          },
+          "body_frame_step_m": {
+            "frame": 183,
+            "value": 0.21122943637186167
+          },
+          "sample_velocity_closure_m": {
+            "frame": 198,
+            "value": 0.0035680550058308827
+          }
+        },
+        "B": {
+          "curb": {
+            "peak_n": {
+              "frame": 0,
+              "value": 0.0
+            },
+            "positive_windows": [],
+            "positive_window_count": 0
+          },
+          "roof": {
+            "peak_n": {
+              "frame": 0,
+              "value": 0.0
+            },
+            "positive_windows": [],
+            "positive_window_count": 0,
+            "loaded_duration_s": 0.0,
+            "impulse_ns": 0.0
+          },
+          "shell": {
+            "peak_n": {
+              "frame": 0,
+              "value": 0.0
+            },
+            "positive_windows": [],
+            "positive_window_count": 0
+          },
+          "pair": {
+            "peak_n": {
+              "frame": 215,
+              "value": 123379.3945667058
+            },
+            "positive_windows": [
+              [
+                109,
+                124
+              ],
+              [
+                130,
+                149
+              ],
+              [
+                215,
+                228
+              ]
+            ],
+            "positive_window_count": 47,
+            "impulse_ns": 7016.479085943573
+          },
+          "body_frame_step_m": {
+            "frame": 215,
+            "value": 0.2095316760367754
+          },
+          "sample_velocity_closure_m": {
+            "frame": 216,
+            "value": 0.0007014451463550299
+          }
+        }
+      },
+      "damage": {
+        "A_door": {
+          "peak_m": {
+            "frame": 114,
+            "value": 0.010083260014653206
+          },
+          "last_m": 0.010083260014653206,
+          "shrink_frames": [],
+          "growth_without_pair_load_frames": [],
+          "growth_frames": [
+            111,
+            112,
+            113,
+            114
+          ]
+        },
+        "B_door": "not_exported",
+        "roof_point_data": "cap",
+        "A_roof_teacher_cap_mismatch_frames": [],
+        "A_roof_points": {
+          "first_state_set_frame": 318,
+          "max_set_m": {
+            "frame": 325,
+            "value": 0.09834832399479909
+          },
+          "shrink_frames": [],
+          "growth_without_top_load_frames": [],
+          "negative_set_frames": []
+        },
+        "B_roof_points": {
+          "first_state_set_frame": null,
+          "max_set_m": {
+            "frame": 0,
+            "value": 0.0
+          },
+          "shrink_frames": [],
+          "growth_without_top_load_frames": [],
+          "negative_set_frames": []
+        }
+      },
+      "events": {
+        "side": 109,
+        "curb": 182,
+        "roof": 316
+      },
+      "matched_roof_support": {
+        "start_frame": 334,
+        "distance_m": 22.327917107214752,
+        "net_progress_m": 22.327914884227884,
+        "required_net_progress_m": 17.088894118352364
+      },
+      "tail_tilt_deg": 176.65605166640796
+    }
+  ],
+  "history_delta": [
+    {
+      "rates_hz": [
+        4800,
+        9600
+      ],
+      "load_history_delta": {
+        "A": {
+          "curb": {
+            "max_frame_delta_n": {
+              "frame": 197,
+              "value": 295.518340829527
+            },
+            "active_mask_diff_frames": 0
+          },
+          "roof": {
+            "max_frame_delta_n": {
+              "frame": 320,
+              "value": 3032.7221682723175
+            },
+            "active_mask_diff_frames": 0
+          },
+          "shell": {
+            "max_frame_delta_n": {
+              "frame": 278,
+              "value": 643.6815158728059
+            },
+            "active_mask_diff_frames": 1
+          },
+          "pair": {
+            "max_frame_delta_n": {
+              "frame": 225,
+              "value": 14.97084611425089
+            },
+            "active_mask_diff_frames": 0
+          }
+        },
+        "B": {
+          "curb": {
+            "max_frame_delta_n": {
+              "frame": 0,
+              "value": 0.0
+            },
+            "active_mask_diff_frames": 0
+          },
+          "roof": {
+            "max_frame_delta_n": {
+              "frame": 0,
+              "value": 0.0
+            },
+            "active_mask_diff_frames": 0
+          },
+          "shell": {
+            "max_frame_delta_n": {
+              "frame": 0,
+              "value": 0.0
+            },
+            "active_mask_diff_frames": 0
+          },
+          "pair": {
+            "max_frame_delta_n": {
+              "frame": 225,
+              "value": 14.97084611425089
+            },
+            "active_mask_diff_frames": 0
+          }
+        }
+      },
+      "roof_node_peak_delta_m": {
+        "A": {
+          "frame": 322,
+          "value": 0.002155405655024664
+        },
+        "B": {
+          "frame": 0,
+          "value": 0.0
+        }
+      }
+    },
+    {
+      "rates_hz": [
+        4800,
+        19200
+      ],
+      "load_history_delta": {
+        "A": {
+          "curb": {
+            "max_frame_delta_n": {
+              "frame": 189,
+              "value": 516.6069234660827
+            },
+            "active_mask_diff_frames": 0
+          },
+          "roof": {
+            "max_frame_delta_n": {
+              "frame": 320,
+              "value": 4678.733644569118
+            },
+            "active_mask_diff_frames": 0
+          },
+          "shell": {
+            "max_frame_delta_n": {
+              "frame": 278,
+              "value": 1053.4847813360975
+            },
+            "active_mask_diff_frames": 1
+          },
+          "pair": {
+            "max_frame_delta_n": {
+              "frame": 225,
+              "value": 23.89370554371999
+            },
+            "active_mask_diff_frames": 0
+          }
+        },
+        "B": {
+          "curb": {
+            "max_frame_delta_n": {
+              "frame": 0,
+              "value": 0.0
+            },
+            "active_mask_diff_frames": 0
+          },
+          "roof": {
+            "max_frame_delta_n": {
+              "frame": 0,
+              "value": 0.0
+            },
+            "active_mask_diff_frames": 0
+          },
+          "shell": {
+            "max_frame_delta_n": {
+              "frame": 0,
+              "value": 0.0
+            },
+            "active_mask_diff_frames": 0
+          },
+          "pair": {
+            "max_frame_delta_n": {
+              "frame": 225,
+              "value": 23.89370554371999
+            },
+            "active_mask_diff_frames": 0
+          }
+        }
+      },
+      "roof_node_peak_delta_m": {
+        "A": {
+          "frame": 322,
+          "value": 0.003136247052668649
+        },
+        "B": {
+          "frame": 0,
+          "value": 0.0
+        }
+      }
+    },
+    {
+      "rates_hz": [
+        9600,
+        19200
+      ],
+      "load_history_delta": {
+        "A": {
+          "curb": {
+            "max_frame_delta_n": {
+              "frame": 189,
+              "value": 387.75013160554226
+            },
+            "active_mask_diff_frames": 0
+          },
+          "roof": {
+            "max_frame_delta_n": {
+              "frame": 320,
+              "value": 1646.0114762968005
+            },
+            "active_mask_diff_frames": 0
+          },
+          "shell": {
+            "max_frame_delta_n": {
+              "frame": 278,
+              "value": 409.8032654632916
+            },
+            "active_mask_diff_frames": 0
+          },
+          "pair": {
+            "max_frame_delta_n": {
+              "frame": 225,
+              "value": 8.9228594294691
+            },
+            "active_mask_diff_frames": 0
+          }
+        },
+        "B": {
+          "curb": {
+            "max_frame_delta_n": {
+              "frame": 0,
+              "value": 0.0
+            },
+            "active_mask_diff_frames": 0
+          },
+          "roof": {
+            "max_frame_delta_n": {
+              "frame": 0,
+              "value": 0.0
+            },
+            "active_mask_diff_frames": 0
+          },
+          "shell": {
+            "max_frame_delta_n": {
+              "frame": 0,
+              "value": 0.0
+            },
+            "active_mask_diff_frames": 0
+          },
+          "pair": {
+            "max_frame_delta_n": {
+              "frame": 225,
+              "value": 8.9228594294691
+            },
+            "active_mask_diff_frames": 0
+          }
+        }
+      },
+      "roof_node_peak_delta_m": {
+        "A": {
+          "frame": 322,
+          "value": 0.000980841397643985
+        },
+        "B": {
+          "frame": 0,
+          "value": 0.0
+        }
+      }
+    }
+  ]
+}

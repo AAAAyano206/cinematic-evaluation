@@ -46,6 +46,13 @@
       "limitation": "四秒内首碰、顶盖承重和结构压溃缺乏充分视觉证据。",
       "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-reframe/review/blind3.md",
       "release": false
+    },
+    "coupled_joint": {
+      "report": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled",
+      "experiment": "合并三频时序、有限轮辋实体碰撞与支撑面复查",
+      "limitation": "历史指标通过仍被实体审计退回。",
+      "evidence": "https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-coupled/audit/combined.py",
+      "release": false
     }
   }
 ]
