@@ -1,5 +1,7 @@
 # 电影独立评价引擎
 
+[方法改写实验 · 开发1–2](research/2026/12/29/method/)　第二代最差车损误差升至 1.041 mm，开发退回。盲题未启用，P1 不放行。
+
 [四秒顶框标定的独立否决](https://github.com/AAAAyano206/epic-scene-replication/tree/main/research/2026-12-29-recursion)　第四代 25/32 题误差在 1 mm 内，固定回归 29/32。递归改进未获支持，P1 不放行。 [专项复核](research/2026/12/29/recursion/) 逐题检查亲代关系、样本数、错误重算、最差题及命中退步、固定回归和共同祖先移植对照。任一半组失败就退回。
 
 **定位机械状态、画面时钟和构图缺陷。** [五引擎四秒预演与实跑记录](https://github.com/AAAAyano206/epic-scene-replication/tree/main/contracts) · [宽机位画面](https://github.com/AAAAyano206/epic-scene-replication/blob/main/contracts/evidence/wide/preview.mp4)
