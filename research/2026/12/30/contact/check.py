@@ -23,7 +23,8 @@ for f in sorted(d.glob('*/normal.mp4')):
     results[a.name]=dict(width=A[0][0],height=A[0][1],fps=A[0][2],count=len(A[1]),normal=sha(f),slow=sha(b),packet_match=True)
     if (a/'render.json').exists():
         r=json.loads((a/'render.json').read_text())
-        assert r['trajectory']==sha({'rigid':d/'solver/contact1/motion.npz','carry':d/'solver/test4/motion.npz','plate':d/'solver/test4/motion.npz','brake32':d/'solver/new/motion.npz','hard32':d/'rejected.npz'}.get(a.name,d.parent/'2026-12-29-coupled/cushion/motion.npz'))
+        assert r['trajectory']==sha({'hazard':d/'solver/nearestsoft1/motion.npz','near':d/'solver/nearestsoft1/motion.npz','hull':d/'solver/hull1/motion.npz','dense':d/'solver/dense1/motion.npz',
+             'bound':d/'solver/anchorbase1/motion.npz','exact':d/'solver/anchor1/motion.npz','rigid':d/'solver/contact1/motion.npz','carry':d/'solver/test4/motion.npz','plate':d/'solver/test4/motion.npz','brake32':d/'solver/new/motion.npz','hard32':d/'rejected.npz'}.get(a.name,d.parent/'2026-12-29-coupled/cushion/motion.npz'))
         assert len(r['hashes'])==480
         results[a.name].update(seconds=r['seconds'],camera=r['camera'])
 print(len(results))
