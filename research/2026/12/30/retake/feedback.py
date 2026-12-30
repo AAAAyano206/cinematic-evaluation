@@ -17,13 +17,13 @@ def compare(left,right):
             'trip_35_45':float(np.mean(mae[35:46])),'roof_69_85':float(np.mean(mae[69:86])),
             'peak_frame':int(np.argmax(mae)),'absolute_difference_8bit':mae}
 def audit():
-    jobs={n:json.loads((d/n/'job.json').read_text()) for n in ['plain','onset','lag']}
+    jobs={n:json.loads((d/n/'job.json').read_text()) for n in ['plain','onset','late']}
     assert len({j['steps'][0]['noise'] for j in jobs.values()})==1
     for n,j in jobs.items():
         changed=[s['step'] for s in j['steps'][1:-1] if s['changed']>0]
         assert changed==([] if n=='plain' else list(range(6,13)))
         assert not any(s.get('other_changed',0) for s in j['steps'])
-    pairs=[compare('plain',x) for x in ('onset','lag')]+[compare('onset','lag')]
+    pairs=[compare('plain',x) for x in ('onset','late')]+[compare('onset','late')]
     # A single pre-intervention decoded change already refutes exact prefix invariance.
     leaks=[s['pair'] for s in pairs if max(s['absolute_difference_8bit'][:60])>0]
     return dict(comparisons=pairs,changed_prefix=leaks,
