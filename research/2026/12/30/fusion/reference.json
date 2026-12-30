@@ -1,0 +1,251 @@
+{
+  "schema": "fusion-motion-score-v1",
+  "motion_sha256": "b482863b2b8404f0cf2e26c2597ff09ca3624e80060a702e5346cc66dc5b50cf",
+  "reference_sha256": "1d902e95e1b9fb23b72c7a437dc1990d828476ef3874b25784463692c1dee914",
+  "decision": "review",
+  "failed": [],
+  "diagnostic_flags": [],
+  "missing_evidence": [],
+  "frames": 480,
+  "fps": 120.0,
+  "duration_s": 4.0,
+  "hz": 4800.0,
+  "hz_source": "solve.json",
+  "event_sample": "half_open_window_after_frame_start",
+  "velocity_sample": "window_end",
+  "thresholds": {
+    "inverted_min_top_axis_deg": 175.0,
+    "slide_min_m": 17.088894118352364,
+    "door_freeze_tolerance_mm": 9.999999999999999e-05,
+    "peak_screen_ratio": 1.15
+  },
+  "events": {
+    "side": {
+      "first_frame": 109,
+      "first_s": 0.9083333333333333,
+      "peak_n": {
+        "frame": 212,
+        "time_s": 1.7666666666666666,
+        "value": 131052.93445197532
+      },
+      "positive_windows": [
+        [
+          109,
+          123
+        ],
+        [
+          130,
+          149
+        ],
+        [
+          212,
+          225
+        ]
+      ],
+      "reference_peak_n": 131648.8218682464,
+      "peak_ratio_to_reference": 0.9954736593323453,
+      "above_reference_screen_windows": []
+    },
+    "curb": {
+      "first_frame": 182,
+      "first_s": 1.5166666666666666,
+      "peak_n": {
+        "frame": 196,
+        "time_s": 1.6333333333333333,
+        "value": 1317803.2150612837
+      },
+      "positive_windows": [
+        [
+          182,
+          191
+        ],
+        [
+          195,
+          199
+        ]
+      ],
+      "reference_peak_n": 1317224.3072545086,
+      "peak_ratio_to_reference": 1.000439490680203,
+      "above_reference_screen_windows": []
+    },
+    "roof": {
+      "first_frame": 339,
+      "first_s": 2.825,
+      "peak_n": {
+        "frame": 342,
+        "time_s": 2.85,
+        "value": 170012.56809823582
+      },
+      "positive_windows": [
+        [
+          339,
+          480
+        ]
+      ],
+      "reference_peak_n": 164153.47832749842,
+      "peak_ratio_to_reference": 1.0356927543079415,
+      "above_reference_screen_windows": []
+    }
+  },
+  "telemetry": {
+    "cars": {
+      "A": {
+        "invalid_duty_windows": [],
+        "roof_impulse_ns": 18195.121113125242,
+        "pair_impulse_ns": 7846.861600020652,
+        "max_node_impulse_error_ns": 4.547473508864641e-13
+      },
+      "B": {
+        "invalid_duty_windows": [],
+        "roof_impulse_ns": 0.0,
+        "pair_impulse_ns": 7846.861600020652,
+        "max_node_impulse_error_ns": 0.0
+      }
+    },
+    "paired_side_invalid_windows": [],
+    "teacher_peak_mismatch_windows": []
+  },
+  "A_motion": {
+    "supported_inverted_suffix": {
+      "start_frame": 340,
+      "start_s": 2.8333333333333335,
+      "last_pose_frame": 479,
+      "net_m": 22.317783822841058,
+      "path_m": 22.317795301762445,
+      "pose_span_s": 1.1583333333333334
+    },
+    "pose_only_inverted_suffix": {
+      "start_frame": 340,
+      "start_s": 2.8333333333333335,
+      "last_pose_frame": 479,
+      "net_m": 22.317783822841058,
+      "path_m": 22.317795301762445,
+      "pose_span_s": 1.1583333333333334
+    },
+    "pose_inverted_windows": [
+      [
+        340,
+        480
+      ]
+    ],
+    "final_tilt_deg": 178.8087759335468,
+    "final_speed_xy_m_s": 18.527800977692632
+  },
+  "B_motion": {
+    "max_tilt_deg": 3.8268588740739693,
+    "roof_load_windows": []
+  },
+  "damage": {
+    "A_door": {
+      "peak_mm": 9.943907149136066,
+      "final_peak_mm": 9.943907149136066,
+      "growth_frames": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "shrink_frames": [],
+      "unsupported_growth_frames": [],
+      "freeze_start_frame": 177,
+      "freeze_spread_mm": 0.0
+    },
+    "B_door_channel": "not_exported",
+    "roof_permanent": {
+      "A": {
+        "peak_mm": 97.61968291661292,
+        "final_peak_mm": 97.61968291661292,
+        "growth_frames": [
+          342,
+          343,
+          344,
+          345,
+          346,
+          347,
+          348,
+          349
+        ],
+        "shrink_frames": [],
+        "unsupported_growth_frames": [],
+        "support_scope": "roof_node",
+        "final_by_node_mm": [
+          62.03797612309187,
+          73.94939091507837,
+          73.48164294149336,
+          80.68477030495976,
+          85.23463346819025,
+          74.61149998672275,
+          78.47384369376498,
+          97.61968291661292,
+          48.907513800452755,
+          76.1643557628525,
+          74.57810403474592,
+          88.70346368376684,
+          0.0,
+          10.554587643236612,
+          0.0,
+          0.0
+        ]
+      },
+      "B": {
+        "peak_mm": 0.0,
+        "final_peak_mm": 0.0,
+        "growth_frames": [],
+        "shrink_frames": [],
+        "unsupported_growth_frames": [],
+        "support_scope": "roof_node",
+        "final_by_node_mm": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "A_rebound": {
+    "upward_windows": [
+      [
+        347,
+        364
+      ],
+      [
+        384,
+        411
+      ],
+      [
+        437,
+        460
+      ]
+    ],
+    "upward_peak_m_s": {
+      "frame": 350,
+      "time_s": 2.9166666666666665,
+      "value": 0.610466151680901
+    },
+    "no_roof_windows": [],
+    "roof_returns_at_frames": [],
+    "upward_without_roof_windows": [],
+    "upward_without_roof_peak_m_s": null,
+    "upward_without_roof_with_shell_windows": [],
+    "upward_without_roof_or_shell_windows": [],
+    "fully_supported_windows": [
+      [
+        340,
+        480
+      ]
+    ]
+  }
+}
