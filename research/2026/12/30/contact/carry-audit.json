@@ -1,0 +1,374 @@
+{
+  "schema": "contact-motion-audit-v1",
+  "decision": "reject",
+  "failures": [
+    "A.tread_ground",
+    "A.tread_curb",
+    "A.roof_ground",
+    "B.tread_ground"
+  ],
+  "missing_evidence": [],
+  "motion_sha256": "b3030a13703947e135d541083b08a7520633ee23d9e37a806737b2ea1f83c9f7",
+  "scan_sha256": "129b2e6da82e016d1fe331882f2e84a9ea9723785220ef227ab43f867d9aa6c7",
+  "frames": 480,
+  "fps": 120.0,
+  "duration_s": 4.0,
+  "hz": 4800.0,
+  "hz_source": "solve.json",
+  "pose_sampling": "window_start",
+  "load_sampling": "following_half_open_window",
+  "tread_model": "coupled_display_tread_96x5_with_bounded_compliance",
+  "clearance_tolerance_mm": 9.999999999999999e-05,
+  "inverted_min_top_axis_tilt_deg": 175.0,
+  "same_frame_roof_source": "surface",
+  "curb_height_m": 0.37731352270115165,
+  "curb_angle_rad": 0.7926187471506534,
+  "cars": {
+    "A": {
+      "tread": {
+        "ground": {
+          "minimum_mm": -44.71981635603674,
+          "frame": 194,
+          "time_s": 1.6166666666666667,
+          "frames_below_zero": 199,
+          "intervals": [
+            [
+              0,
+              199
+            ]
+          ],
+          "site": "RR"
+        },
+        "curb": {
+          "minimum_mm": -5.9795630348133955,
+          "frame": 189,
+          "time_s": 1.575,
+          "frames_below_zero": 1,
+          "intervals": [
+            [
+              189,
+              190
+            ]
+          ],
+          "site": "FL"
+        }
+      },
+      "by_wheel": {
+        "FL": {
+          "ground": {
+            "minimum_mm": -0.0641992415755712,
+            "frame": 187,
+            "time_s": 1.5583333333333333,
+            "frames_below_zero": 188,
+            "intervals": [
+              [
+                0,
+                188
+              ]
+            ]
+          },
+          "curb": {
+            "minimum_mm": -5.9795630348133955,
+            "frame": 189,
+            "time_s": 1.575,
+            "frames_below_zero": 1,
+            "intervals": [
+              [
+                189,
+                190
+              ]
+            ]
+          }
+        },
+        "FR": {
+          "ground": {
+            "minimum_mm": -0.0480522607651801,
+            "frame": 44,
+            "time_s": 0.36666666666666664,
+            "frames_below_zero": 192,
+            "intervals": [
+              [
+                0,
+                192
+              ]
+            ]
+          },
+          "curb": {
+            "minimum_mm": -7.105427357601002e-12,
+            "frame": 183,
+            "time_s": 1.525,
+            "frames_below_zero": 0,
+            "intervals": []
+          }
+        },
+        "RL": {
+          "ground": {
+            "minimum_mm": -0.06796288679936091,
+            "frame": 187,
+            "time_s": 1.5583333333333333,
+            "frames_below_zero": 191,
+            "intervals": [
+              [
+                0,
+                191
+              ]
+            ]
+          },
+          "curb": {
+            "minimum_mm": 242.26955065891786,
+            "frame": 204,
+            "time_s": 1.7,
+            "frames_below_zero": 0,
+            "intervals": []
+          }
+        },
+        "RR": {
+          "ground": {
+            "minimum_mm": -44.71981635603674,
+            "frame": 194,
+            "time_s": 1.6166666666666667,
+            "frames_below_zero": 199,
+            "intervals": [
+              [
+                0,
+                199
+              ]
+            ]
+          },
+          "curb": {
+            "minimum_mm": -7.105427357601002e-12,
+            "frame": 196,
+            "time_s": 1.6333333333333333,
+            "frames_below_zero": 0,
+            "intervals": []
+          }
+        }
+      },
+      "roof_lowest_node": {
+        "minimum_mm": -29.680427254939023,
+        "frame": 341,
+        "time_s": 2.841666666666667,
+        "frames_below_zero": 140,
+        "intervals": [
+          [
+            340,
+            480
+          ]
+        ],
+        "site": 4,
+        "world_xyz_m": [
+          88.38153442367901,
+          -3.259041432372611,
+          -0.029680427254939024
+        ]
+      },
+      "door_damage": {
+        "peak_mm": 9.952481836080551,
+        "final_peak_mm": 9.952481836080551,
+        "growth_frames": [
+          111,
+          112,
+          113,
+          114
+        ],
+        "shrink_frames": [],
+        "unsupported_growth_frames": [],
+        "freeze_reference_frame": 177,
+        "freeze_reference_requested_s": 1.475,
+        "spread_from_reference_mm": 0.0
+      },
+      "door_channel": "teacher[:,20]",
+      "permanent_roof_damage": {
+        "peak_mm": 94.29070436881179,
+        "final_peak_mm": 94.29070436881179,
+        "growth_frames": [
+          341,
+          342,
+          343,
+          344,
+          345,
+          346,
+          347,
+          348,
+          349,
+          350
+        ],
+        "shrink_frames": [],
+        "unsupported_growth_frames": [],
+        "support_scope": "individual_roof_nodes"
+      },
+      "pose_inverted_slide": {
+        "start_frame": 341,
+        "start_s": 2.841666666666667,
+        "last_pose_frame": 479,
+        "net_m": 22.100689404028664,
+        "path_m": 22.100699329269798,
+        "pose_span_s": 1.15
+      },
+      "supported_inverted_slide": {
+        "start_frame": 341,
+        "start_s": 2.841666666666667,
+        "last_pose_frame": 479,
+        "net_m": 22.100689404028664,
+        "path_m": 22.100699329269798,
+        "pose_span_s": 1.15
+      },
+      "max_top_axis_tilt_deg": 179.4964896071441,
+      "last_top_axis_tilt_deg": 178.07813064985274
+    },
+    "B": {
+      "tread": {
+        "ground": {
+          "minimum_mm": -0.3722148864693034,
+          "frame": 237,
+          "time_s": 1.975,
+          "frames_below_zero": 390,
+          "intervals": [
+            [
+              90,
+              480
+            ]
+          ],
+          "site": "FL"
+        },
+        "curb": {
+          "minimum_mm": 477.2200332713581,
+          "frame": 205,
+          "time_s": 1.7083333333333333,
+          "frames_below_zero": 0,
+          "intervals": [],
+          "site": "FR"
+        }
+      },
+      "by_wheel": {
+        "FL": {
+          "ground": {
+            "minimum_mm": -0.3722148864693034,
+            "frame": 237,
+            "time_s": 1.975,
+            "frames_below_zero": 389,
+            "intervals": [
+              [
+                91,
+                480
+              ]
+            ]
+          },
+          "curb": {
+            "minimum_mm": 1478.108655243986,
+            "frame": 205,
+            "time_s": 1.7083333333333333,
+            "frames_below_zero": 0,
+            "intervals": []
+          }
+        },
+        "FR": {
+          "ground": {
+            "minimum_mm": -0.06831645180267049,
+            "frame": 241,
+            "time_s": 2.0083333333333333,
+            "frames_below_zero": 389,
+            "intervals": [
+              [
+                91,
+                480
+              ]
+            ]
+          },
+          "curb": {
+            "minimum_mm": 477.2200332713581,
+            "frame": 205,
+            "time_s": 1.7083333333333333,
+            "frames_below_zero": 0,
+            "intervals": []
+          }
+        },
+        "RL": {
+          "ground": {
+            "minimum_mm": -0.27910512918220487,
+            "frame": 234,
+            "time_s": 1.95,
+            "frames_below_zero": 390,
+            "intervals": [
+              [
+                90,
+                480
+              ]
+            ]
+          },
+          "curb": {
+            "minimum_mm": 1523.5370825117798,
+            "frame": 218,
+            "time_s": 1.8166666666666667,
+            "frames_below_zero": 0,
+            "intervals": []
+          }
+        },
+        "RR": {
+          "ground": {
+            "minimum_mm": -0.07646368098522711,
+            "frame": 225,
+            "time_s": 1.875,
+            "frames_below_zero": 382,
+            "intervals": [
+              [
+                90,
+                238
+              ],
+              [
+                246,
+                480
+              ]
+            ]
+          },
+          "curb": {
+            "minimum_mm": 525.5058742049243,
+            "frame": 218,
+            "time_s": 1.8166666666666667,
+            "frames_below_zero": 0,
+            "intervals": []
+          }
+        }
+      },
+      "roof_lowest_node": {
+        "minimum_mm": 1258.1799179080506,
+        "frame": 233,
+        "time_s": 1.9416666666666667,
+        "frames_below_zero": 0,
+        "intervals": [],
+        "site": 14,
+        "world_xyz_m": [
+          68.39925543787884,
+          2.5345276111583406,
+          1.2581799179080506
+        ]
+      },
+      "door_damage": null,
+      "door_channel": "not_exported",
+      "permanent_roof_damage": {
+        "peak_mm": 0.0,
+        "final_peak_mm": 0.0,
+        "growth_frames": [],
+        "shrink_frames": [],
+        "unsupported_growth_frames": [],
+        "support_scope": "individual_roof_nodes"
+      },
+      "pose_inverted_slide": {
+        "start_frame": null,
+        "last_pose_frame": null,
+        "net_m": 0.0,
+        "path_m": 0.0,
+        "pose_span_s": 0.0
+      },
+      "supported_inverted_slide": {
+        "start_frame": null,
+        "last_pose_frame": null,
+        "net_m": 0.0,
+        "path_m": 0.0,
+        "pose_span_s": 0.0
+      },
+      "max_top_axis_tilt_deg": 3.835438174553077,
+      "last_top_axis_tilt_deg": 0.35121250944296584
+    }
+  }
+}
