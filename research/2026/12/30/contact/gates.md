@@ -30,7 +30,7 @@
 
 ## 四、最终四秒画面与独立判定
 
-A5 收匿名编号、完整原速、同帧慢放及同步补证机位。**先看原速、独立复述事件，再看慢放定位首帧。** 逐项标记 **通过／否决／不可判**，记最后清楚的分离帧、接触或近地候选、最早明确反应、遮挡窗及可追踪残形。抽帧审片须注明覆盖，实时观感无法判断时保留不可判。冻结盲评和散列后解盲，再查同一事件范围的相对退步。 [本轮匿名预登记](criteria.md) · [Retake 匿名预登记](https://github.com/AAAAyano206/epic-scene-replication/blob/main/research/2026-12-30-retake/criteria.md)
+A5 收匿名编号、完整原速、同帧慢放及同步补证机位。**先看原速、独立复述事件，再看慢放定位首帧。** 逐项标记 **通过／否决／不可判**，记最后清楚的分离帧、接触或近地候选、最早明确反应、遮挡窗及可追踪残形。抽帧审片须注明覆盖，实时观感无法判断时保留不可判。冻结盲评和散列后解盲，再查同一事件范围的相对退步。 [本轮匿名预登记](https://github.com/AAAAyano206/epic-scene-replication/blob/main/research/2026-12-30-contact/criteria.md) · [Retake 匿名预登记](https://github.com/AAAAyano206/epic-scene-replication/blob/main/research/2026-12-30-retake/criteria.md)
 
 | 项目 | 原速主镜必须读出的证据 |
 | --- | --- |

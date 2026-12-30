@@ -1,6 +1,6 @@
 # Cushion 两车接触与倒扣位移独立复核
 
-**Cushion 仍触发几何否决。** 4,800 Hz 档复现 A 右后胎面入地 **44.72 mm**、A 左前胎面入墩 **5.98 mm**、A 顶框低于路面 **38.02 mm**。逐车独立统计还得到 B 左前胎面最深入地 **0.372 mm**。A 车旧门伤在 P177 后保持 **9.952 mm**，连续倒扣承重段净位移 **22.10091 m**。[独立审计脚本](audit.py) · [Cushion 运动包](https://github.com/AAAAyano206/epic-scene-replication/blob/main/research/2026-12-29-coupled/cushion/motion.npz) · [历史几何否决](https://github.com/AAAAyano206/epic-scene-replication/blob/main/research/2026-12-29-coupled/evidence/contact-geometry.json)
+**Cushion 仍触发几何否决。** 4,800 Hz 档复现 A 右后胎面入地 **44.72 mm**、A 左前胎面入墩 **5.98 mm**、A 顶框低于路面 **38.02 mm**。逐车独立统计还得到 B 左前胎面最深入地 **0.372 mm**。A 车旧门伤在 P177 后保持 **9.952 mm**，连续倒扣承重段净位移 **22.10091 m**。[独立审计脚本](https://github.com/AAAAyano206/epic-scene-replication/blob/main/research/2026-12-30-contact/audit.py) · [Cushion 运动包](https://github.com/AAAAyano206/epic-scene-replication/blob/main/research/2026-12-29-coupled/cushion/motion.npz) · [历史几何否决](https://github.com/AAAAyano206/epic-scene-replication/blob/main/research/2026-12-29-coupled/evidence/contact-geometry.json)
 
 ## 4,800 Hz 基线实跑
 
@@ -20,7 +20,7 @@
 - **轮胎。** A 车在 P189 有 1 个离散输出帧出现胎面入墩。B 车四轮均未出现胎面入墩。路面负间隙窗口按车聚合，A 为 **[P000,P199)**，B 为 **[P090,P480)**。这两个窗口包含亚毫米的采样重叠，报告保留其量级。A 右后最大入地出现在 **1.6167 s**。胎面判据沿用该档的旧显示胎面，轮辋净空另由已有刚性检查确认。[刚性与柔性证据](https://github.com/AAAAyano206/epic-scene-replication/blob/main/research/2026-12-29-coupled/audit/cushion-review.md)
 - **顶框。** A 节点 **11** 在 **P343（2.8583 s）** 最低，为 **−38.017 mm**，世界坐标约 **(89.8122, −3.2704, −0.0380) m**。A 的最低节点为负的窗口是 **[P340,P480)**。B 的最低点为 **+1,258.180 mm**，在 P233 节点 14。
 - **旧伤。** A 车门伤仅在 **P111–114** 增长，每次对应上一帧载荷窗的正侧碰载荷，P177 至 P479 波动 **0 mm**。A 顶框永久量在 **P342–349** 增长，每次均有同节点前窗受载，且未回退，末态峰值 **93.832 mm**。B 顶框永久量为零。B 门伤未导出，输出保留未判。
-- **倒扣滑行。** 顶轴倾角至少 **175°** 且逐子步均有顶载的连续末段，从 **P341（2.8417 s）** 到最后保存的位姿 **P479**。A 平面净位移 **22.10091276 m**，折线里程 **22.10092287 m**，跨 **1.150 s** 的已存位姿。净位移超过现有 **17.08889 m** 工程线。B 的最大顶轴倾角 **3.835°**，没有倒扣末段。最后载荷窗延续至 4.000 s，位移计算止于 P479，未外推 P480。[旧承重定义](https://github.com/AAAAyano206/epic-scene-replication/blob/main/research/2026-12-29-reframe/gate/check.py) · [本轮物理门禁](gates.md)
+- **倒扣滑行。** 顶轴倾角至少 **175°** 且逐子步均有顶载的连续末段，从 **P341（2.8417 s）** 到最后保存的位姿 **P479**。A 平面净位移 **22.10091276 m**，折线里程 **22.10092287 m**，跨 **1.150 s** 的已存位姿。净位移超过现有 **17.08889 m** 工程线。B 的最大顶轴倾角 **3.835°**，没有倒扣末段。最后载荷窗延续至 4.000 s，位移计算止于 P479，未外推 P480。[旧承重定义](https://github.com/AAAAyano206/epic-scene-replication/blob/main/research/2026-12-29-reframe/gate/check.py) · [本轮物理门禁](https://github.com/AAAAyano206/epic-scene-replication/blob/main/research/2026-12-30-contact/gates.md)
 
 ## 口径、复跑和验真
 
