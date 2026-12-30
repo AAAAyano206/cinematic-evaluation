@@ -11,7 +11,7 @@ def read(p,factor):
     clock=F(s['time_base'])
     packets=sorted(q['packets'],key=lambda x:x['pts'])
     fps=len(packets)//4
-    assert fps in (24,120) and len(packets)==fps*4
+    assert fps in (24,30,120) and len(packets)==fps*4
     assert all(x['pts']*clock==F(i*factor,fps) and x['duration']*clock==F(factor,fps) for i,x in enumerate(packets))
     return [s['width'],s['height'],fps],[x['data_hash'] for x in packets]
 results={}
